@@ -1,6 +1,30 @@
 {
- "generated": "2026-11-27T20:13:13+00:00",
+ "generated": "2026-11-28T19:08:14+00:00",
  "items": [
+  {
+   "id": "132f7294e2f7",
+   "title": "Where America's Semiconductors Are Actually Made",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGxkVnRzUk9Ta2MtTmlFSURCQnV1YnlnbDdSTXNmdjdtbTMtaktwdXlUUmZDbVQyajRhaGNGa2piYjUyQkQ1VlhDUWxRbHpnRXZhSURBbmxFelRKZVc0djRvTHBINUtNVC1QVWdjXzNuZk5nR25uOVFKRnlfcl9kekNYVzY3X0tNTDhZRWFRcmxhOWhGc1E?oc=5",
+   "source": "WorldAtlas",
+   "date": "2026-11-28",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "6c1b95b964e4",
+   "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUdjZHEtamo1cF80S3dpX1JYaWdORUJDSXhaTzlfRWJNam1CZ3pXdGVtTGJNSGR1TzJBLU5NdVlXR05za21LYWw3WGF2Z2xFTDZBc0xnUWxlZlotRWl3MVdwdUdYWmFHa1JzUEpIcVgwZWswWkU3MzBmM3phOUFYXzN0b2_SAYoBQVVfeXFMTm53MkdRcUtTRHFSVUFocWo0U2JzanlSdjFQNk1qNExfVTdlOERCSm1HU3lLdkZtb0hYM3dRNGVKWlNnSDE4X19UUnJQVUptRzlYWFF2c3lqUHQzOWpsSk4wdWgxY2ZqLW9XdmIwT2FtNUxxaGJBakI1bDhMVU9CNzR6TU1nbl92YnFR?oc=5",
+   "source": "The Hill",
+   "date": "2026-11-27",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-11-28"
+  },
   {
    "id": "5e65cf0206f5",
    "title": "Qnity Acquires Meridian’s Electronics Adhesives Business for $840 Million to Expand AI Technology Portfolio",
@@ -272,6 +296,19 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "4e7410e7ea60",
+   "title": "Top 10+ SAP Workload Automation Tools",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JNUZsenV4aTlTTjU4bkoyd2xMeGhIWl9vbm1vamJldDRBQmJPZkxIZEdYeGl2Z1piM21hNHl3eTlxb2tOcFlxOE9NSWFwSWk3U3pHMnRvcWxVdw?oc=5",
+   "source": "AIMultiple",
+   "date": "2026-11-24",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-11-28"
+  },
+  {
    "id": "8c827c038b1c",
    "title": "WuXi Biologics New Jersey Site Enters Commercial Manufacturing",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUXpucmZkVG1NZmY0UzZGanRFRi1IZzAxMjBzVGZ2WlNiOEk1ZDdyQkdPeWVlMFJ1cVRVLTZlUTd3aEJFTWNRTFF3VTVxdTF3eGs4YlNxODl6bl9FVGM0amlwYWZXZ19TSUVSekpWZjZOdUR1YlBPN21tOVdzVHRRZkVoTDJmalZuSjRqSTZ3QmV6R0Zvby1rSDhPd2Q2MHp3dUNJNUV3ZGdVQmlZWUNiYks4RklIY01Ja1V6Y0RrNXJlZw?oc=5",
@@ -429,6 +466,30 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "ad00f68a4e33",
+   "title": "Creating Jobs in Allegheny County: Shapiro-Davis Administration Secures $21.7 Million Investment from CP Industries to Expand Manufacturing Operations, Creating 78 New Jobs",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNZEtRRXpVMW1sRGZvWXVfd0JoZkU5SUJ0c241Z2luc18yOGtLWlBxUFNyUlAtci0wOTg1UXJkQ2Nxa3V1V01BN2VlWWM3TnBIWktxMVpSSFFuR2UwX3BMaWtJVmFTemtPWjgyczlKZGljRFpjdnp3Z0FpMmpYblpQeTR5MDQ4X0RkM3NVeHdlQTNoc1ZVN05YX1pZZ25lc1o0WEZXRjFYa09zX1l3UGhtb3prSnI3TFVZRkZpZUZHSnBOV1hUSXMxaktmblFydWpaN0dWY3hJRFgwU1VSREJieUV4ekl6Z1VKS2xaTi1ZeV9Gc3F6cDZwZUs4Y1ZpXzV5YnNQN09YQjhYQnJYcUE0Yi1HdnRBTW9xWk90WE9jdnRQZ3F2Y3c?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-11-23",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "7a2440460bdf",
+   "title": "Southwestern PA Training Center Funnels Skilled Workers into the Manufacturing Industry",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFiVGM4NW50Q2NGcE12cHAxOU1uUlJtZUIzbTBpWmdabGFrM2xPM3cwTWtkYnZRd2w3Q0xjRHYtRkJrZFVKd0E2MWJTN2VVNGs0Z0JZLVdERXZXOC00ZVJXQVVVcEdpdmt6Z2RHR3ZjLUxadldWb3hvbTdJYlpEYmpIbEc0VXNZaDJqZm1ETGtuSTlwdlg3aFYyZk82Qlh4RjBkcWJqTVU3cldXZ1VRVHpLRFhzTXc2alo2MA?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-11-23",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-11-28"
+  },
+  {
    "id": "4efa28955f3a",
    "title": "Belarus begins production of a building material not made in China",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4Zkg2SmFpTlV0OXhNbXpDZkFRcmgtVkxaSWg4dzZSV3BybnptSTdoMG85LXRVX2g5VENhOEx3ZWJtZUpncnfSAUtBVV95cUxQeFZaTTlpRFJSMURva19Zcmk0WGpGaVQxWnA4amRxb3VzRGk3QmRMWkhGMmk5a1dNTHcxWTVEb2pyTUhCWVhRYkx0WFU?oc=5",
@@ -480,6 +541,19 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "e3fa8f704527",
+   "title": "GlobalFoundries Breaks Ground on New York 300mm Chip Fab",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdWxoQ01MTDBKdGctQldzaXB1cHEyeXM0ZHlmUHktQ0xSd0Z2Y1p2aWw5RDZOeUVreXpjV3FNNEgwbm1tekNHLXVTd2NRYmFYZFk0ZHgzc3BzU0NScmhhRnp3bVliVVdwNDNyN3pHZ0JjTldueUxFZEI2TTJlcm41X2Q5Q0k?oc=5",
+   "source": "CASRAI",
+   "date": "2026-11-21",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-11-28"
+  },
+  {
    "id": "79ea9db03a80",
    "title": "TE Connectivity to Invest $60 Million in New York Manufacturing",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2FyNW1GYlMtNGRRVEVjSnl4STlULURmQkZUcXZHeWx2VmdxY3JndGVTU05iT2Y2bFN4TERGNVZqU1FPdndaNWdYbnlQRmVwelJjTHRvcURVNUZMeHlEOUhtYm5TZzB4VDN4UXBqWGc5OXRGNGNfWkZuNXRhV2FCNFdabGVzQmZjMDhYRXlDRDUwX1dqV2dLQWppZTZ4Q0VQdlFuRFZlVlV5Zw?oc=5",
@@ -515,6 +589,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "c1ca933532a6",
+   "title": "Wynnchurch completes $17.37-a-share take-private of advanced materials group Luxfer",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzhEZVB1Sl91YklPR1psZFZHZkZ4LXgtNXgxdmlhbmdFUFNHVnYyV3JtcVdYa0cxYi1Lc2lMX3Ftak1kbDZ1TWVCSHVaZHQwcG55SE1QOXc5UnpRQm51VGJCenZfLXNacTZtQkVJM2RCb05TdzZ4NGp4MDBqTDdxOFV6clpUaEFRSmdiWHBNSFdRQUVzR0dUWUMzVVNWTHNHTEdwbVRmaUdQOGNaVmxWTVUxV1lxaXkzUFFLbVNxaWpJQVNx?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-20",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "04dfb2f4fc22",
@@ -789,6 +874,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "586fe3407017",
+   "title": "Frazier Healthcare Partners takes majority stake in bioengineering firm Atum",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1NmcHlnNWZ0am9BYXh4MWgyQVNUM3A4OGo3U3NLYUVVcERTWEJTQzU3NGRyMENnYVFVeVFFaTdaTWJHM0c0dEV4MW85T0J5UzA1UDFxcTVxeUM4a1BNYlpPNGpBNG02MHJ2RFYtNnhiYWE2cWxzUm5YTDluVUdKd0UwRm9nbGtwVjRtdGxnYno2VXh2U1dUMnFha1dOMHlDYVRISy1CNU9Qc3VoZmY0Y2hSUy1pclFNRGxoMw?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-18",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "6df5f75f0e35",
@@ -6132,41 +6228,6 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-10-21"
-  },
-  {
-   "id": "6b997a0c79d3",
-   "title": "Charlottesville reflects on delayed cloud migration after years of ERP challenges",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTzNiNldMY0szaVFPU1hkbnlLWVkyMVdQeXUwQWxvdFZOR0hpSEdHSDAtdVo0YUF4akN2WWRHQjh1STQ1bzV4VWpWTjI4eThHaVdINDkySFg1dVNzbUo4N3pCNkVRdTB2a0h1QXFZb09EV2Nsci1KdmMxTXdjMTQ0Z1FJaGhUWEVzcGhKN0RZOUNabVNtdUs4cVNDQWVOSklScFg4OGJjQzQ?oc=5",
-   "source": "StateScoop",
-   "date": "2026-09-28",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "639155eddeb9",
-   "title": "What ERP Support Deadlines Actually Mean for Companies",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZaGJKaDQxdXJxal9RT0VsSzhzNkRlNGlhMUNaQ2ZZeVU4YVlURXVSUUhlN1NJWERNU3V4VTJTemNnRTNQMTZua3lWd2x0d3ZYVGdRSGlieWljQVoxckVncUpzQVlEamFScHRLT3hB?oc=5",
-   "source": "ERP Today",
-   "date": "2026-09-28",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "bdf8f8a067b0",
-   "title": "SAP Testing Service Market Size & Industry Analysis [2035]",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2V1MlJiRmI4V0M1c2EzVkZwajdDNDVqblNHX25iRV9mTkRXVk43WHRRbTFpbjJwZ1N4WlQwb3V0OHZzZm5tZGQ0SFZFWVpDOFNiVnJGRXF2QkJnUTNZZG9pYWxGV0FlNzIybFlrMVFhZnp3eHE4QlhLcnVrN0YyMFJwVnBqakZqbWQ3eQ?oc=5",
-   "source": "Market Growth Reports",
-   "date": "2026-09-28",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-27"
   }
  ]
 }
