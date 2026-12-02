@@ -1,6 +1,126 @@
 {
- "generated": "2026-12-01T00:20:30+00:00",
+ "generated": "2026-12-02T09:14:26+00:00",
  "items": [
+  {
+   "id": "ac9d29ee88ae",
+   "title": "Output More Than Doubles at PI USA as High-Tech Demand Grows for Precision-Engineered Systems",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5X3NIcWcxUS1tbG9iYjJMakhaeVRBejh4OFVxcTludm93LWFmWTgzTmZJX0k5ZW5fQ2pRQTd6aGxpX3RfVVZfT0xuU01ielcxQkNsRm9R?oc=5",
+   "source": "AZoM",
+   "date": "2026-12-02",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "e9be8928ef90",
+   "title": "J&J adds more color to massive US investment with $850M outlay on R&D, manufacturing upgrades",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEhJdnRoaE9iWjU3blJxRDJFekNkNmJzRzI5NHk2YVowZS0wVVFJR0pocHB2dUxEaWlvQXRoVDZySkRPcjJGTTZLaGNUd3luS1NMRTl6V0xBTnZhNEs0ZDh2MHJkUGhWX1RvV0t0WktIdTlxVjlja0x0Tl9yUHlhOGZhTjZTdlZDY2ZhdEVTbkM2NXJrdUlxaTFhNThSUGl5RVQwaDJ6RWxfTnRqQUFF?oc=5",
+   "source": "Fierce Pharma",
+   "date": "2026-12-01",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "47a8bb19e09d",
+   "title": "New York manufacturer plans Plainfield facility, 257 jobs",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTnJucDNLb19mMnA1YV96ejlNejFKTU02OVlOQ2MzUWhFYlVvZHdGZzZtMUhSODJRUFFIV3poNmEzTktQNzhpdDhKbHN5RmlIbVZqc1RNV1pXQ1pfYUktWEctRkhINmIxTi1zT1ktMmpDU2NkMkFwR0U3YTRnX0JBMDNkRlNEWlFjdGYxbUVn?oc=5",
+   "source": "Indianapolis Business Journal",
+   "date": "2026-12-01",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ff27581a11a3",
+   "title": "Johnson & Johnson Announces $850 Million in New U.S. Manufacturing and R&D Investments",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXo0dzN3X0VXdzRFdmpXRFIzblYtSlBvQTBFeWpFcDRUUUJkY0ZoZ2pEaGFUZ2FMZnUzTkpQdUZOV1BLM2VyRGlNYmtnc3dXZVVJYmhiRWcxUTBVNjd1U0xtS0dZYjAybnFKUlI5eUxzTThEYUJLQVFMTHhYMWY3cEZpMDJydnRyMFlhSThUZnpOUFlzcHJEQ1o5NE5aVzZBVWNVUm5iOXdhYWFlUzJCZ1BKSHVLSDV2eWhuRg?oc=5",
+   "source": "citybiz",
+   "date": "2026-12-01",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "3df39cc97a9c",
+   "title": "Johnson & Johnson adds $850M investment for California, Puerto Rico sites",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUV9INzktd2szRlNsWC1KZHoyLVBUXzF3UzdIeTdEZTlWc3BwQlZFY0R3THFVNlZDWnJDX1pqQU1jZTQ2anZCeEtRS1JoemZTWDBack5OcFVETXpBd1pKODVoWWM5aDF6dzAxSkF4MFRWYVBuaTQ1TG9GdmVLWU56LUU2Zy0waWZYdWFzTU1ySllmT1cyN2pfS2NmaWZUMTJuNjJTTTV6LVZPUQ?oc=5",
+   "source": "https://megaproject.com/",
+   "date": "2026-12-01",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "CA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "67105b16cb4a",
+   "title": "In 2005, a small upstate New York feta maker bought a shuttered Kraft yogurt plant advertised in his junk",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQRjVxeV91WlZXOE9jM3o0ekpsbV9WRW1VZkZ0SmwyNFR5MS1LUkkxUmhFYVhrLXphR0VwUWE5YzN2eFk1UE1SbEVCTTB5NTd6NkR3NTQwSlBwOUJ2SGh2eE10Mi1qQk9YMlFPUEoyUjE5UXkwekJKVFUzSmpEamx6WDlLRnBodmNoZGd0enkybzVFUEw1Yl9SWW9DMDhlejhOazh6S1NmZ1d4Vjh2WEtVc3RqTGNVNGlrakR3aWd2X2tmaTM2Vk0zeHpVQ1o4c05GbjBsSW04cENMdTl0cDNvRWZYN1hqX3dXOVBQNUlYTkkxcFJ5WEtlUGIyUzBnVzJaY3ZORDZwdVBVWW1tOF81bVo1Q1FJUm9hajhqTVB1VVI5TWprLVNkTDRRWm5kWXp6UW5tak5famtYLW9hcDloMEY4UdIByAJBVV95cUxQX1NLZjNfRlBneC0waHBpbDVUczlENEZPU1VtQU44S21RTHlVV09tMFZlNjZZMXpLeXlrMzZKb2RMSG04VFhTckpkamtnNkFTMVBhdlhsOFVvZlA0TVBWa3RrWXpnX1Z2Nnl2cml1a1FvUEVTUEpGNGJCZ2FYckpsNUQ0MnExYkQwVXVXVmx5SFRiSUFEYzNGZGZrMmRXNDFXY21QT05hWVBSTEFma1o1V3JOUExZcklGUjRoa1dfVVFMRmhWY1FfM3ZCaE56d1dnVWt3bVBCNXNGVnR3WWt0M1BtNjBIakRfQVlhZ3Zmdng2VHNmRHZwa25ESnZ1WXkwbWlQbWQ0ekxJNUlLUGxjekpOdV84ZWk5RU1vWXcwTUNnMm82VEJqNV9xOFpoRDJRbUVvUWppblJoWE9IOVhOQk9XSklHbzQy?oc=5",
+   "source": "The Times of India",
+   "date": "2026-12-01",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b1ac254d999c",
+   "title": "McCormick: Reshoring drug manufacturers can bring jobs to Pennsylvania",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWRoeHhwbzBqbjNicDZzcmFHS3ZYLWttZElpQ3g5ZzZYZEduRnJEUDlsNW1pd3dKaC05Mm85Y3hjc2dXb29PQ0lXT09wMzVSdE00ZXdCdDF6aV9ROTVJaHdQUEVyeW0zNEN4RUJwY1paUUJvRWtMd3d1YlV5NmF4cl9DLW1majJhTUFNU1NaNnZjVnJYUWFmYmpR0gGfAUFVX3lxTE9sdDZLdHdRZTl2d0NJS2ZwdVhaaUd1eXNlTUotazlsVklBZmxFT0p0U3JLMGJTSVJ2MjhzcEUwZnZ6dGR4TmZ0TjNuamlUYkdpSUZOTlA3R2dzN0lYSVplTjBlTk1HdkFtc0tnRkdCa3VUZkZVX3VwbmQxbWVUamFGUFdTdjlkTjZZUW5CVGVrTl9nWkxEd3NlUDBZZDNyOA?oc=5",
+   "source": "The Center Square",
+   "date": "2026-12-01",
+   "tags": [],
+   "state": "PA",
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "a030e0154123",
+   "title": "December 1 Playbook: Lawmakers’ Pay Raises Kick In Today",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGZ3RklTd01KZElZWVZMZi1JZGZVUzJFYVNVbmdTeFYwdXlwcFA4VEZwdDVabFM4SklYbGUtLUViQUN3c0kwTmYtTWlUaGNHX1k4RzVxelpSVXFSMTBDTDZ2Z0YtWUNGZmotdVRDdl9telRaOUJSbFAzeDhXNUd0UDZGeTZ1NHN6Y19jZ2J3?oc=5",
+   "source": "PoliticsPA",
+   "date": "2026-12-01",
+   "tags": [],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9321d61eae91",
+   "title": "CVC to acquire Irca from Advent",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDJMcFJpOXlGUGFldWtGcWdyeG8zZG44YW02bDhsRWtPd3NaTTYzVzY3cGQtMG5UQzVsYzFCbFdmQnQwWks0NEFpcXBMQVVZLXZKbldZWEVNWW9nclpmRl9BbklIZThIeGQwVXN6a2tUV09CWEd6a043NGhQVldUTA?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-12-01",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "4eca8ea0a9e9",
+   "title": "CLOs to start the week: HPS raises $570m, CVC Credit prices $550m deal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXMyekZ1R3dVNHlZSG85blNjanBVdGhtRlJVMlFKZ1JlV0d3am5aR0E5T0xXamtCeE5DTHRPbk1ZR1JJREZ1RVptRS1nS2VZWnRJcGJTa2thQVlKSTRDV2xkN05uMThpd0lGcGNHVDdwNkNaa3dNR2NzTWFZOF9PdlQyQ3RWY21aMGZoUTAwVTZNZ3BEdEdzd1BB?oc=5",
+   "source": "Alternatives Watch",
+   "date": "2026-12-01",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
+  },
   {
    "id": "169a8b005e7e",
    "title": "Padel courts and batting cages: Here are 9 Connecticut projects to watch in December",
@@ -72,6 +192,52 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "5a819f4d2301",
+   "title": "Making Moves",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aT0R5c2NyUU5SbU95bXFUNWlkc0JrYzZ1VEVNVFJ0dTE0cVJHQWNIX0JaS3p6akhHQUlkYi1kbXZ2c1RrTnZ4alZkc0lISGY3Qm9lRUVuQ1k1bmV4OVdrRG9Md3Fvdw?oc=5",
+   "source": "Business NH Magazine",
+   "date": "2026-11-30",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "17ecf96e6b98",
+   "title": "The Factory’s AI Problem Isn’t Intelligence—It’s Infrastructure.",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUE4ZU42NW8xTy00bVlLcHlJdU05QW1CS1dveC1xdFNILTUtclZfbTQ3eTU1ZkhhdmUxaW01M3lmNUE4WlNuY3hkR1RfendQNEpEckxNcTZ2SHQtaXRQcVNsb3pUazZVM0xKM3doaTduendXRGZGUlhKMnVQdkZqVHptd0VHbFcxZGtxZTJHeFFzdVFvLTdjMWZCWFpQMUVWMVE?oc=5",
+   "source": "AIM Media House",
+   "date": "2026-11-30",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "825a4a9d2d66",
+   "title": "Exclusive: Jetty Extracts Bets on New York Manufacturing to Avoid Cannabis’ Race to the Bottom",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZlVUUzVCWHNGd1RTdEFkUXhvSVpSVEwwTUdLNWdtaU1xYk5SN3VxdHg5cklJNnBrM2wwdzRTVnZKNjZEUlFUZWtEY3l5MWFOZzhoQ0FjeEJHRTVuNFFtV3NPWmJwdXpvOWdjYnRRMkdVU0ZJMWZEUkwwNXFtT1RVbjI5RzJ0Rk40R0szMFowUEZQYW9PWEw1b3pob056TzRaM1RKVTdGRHRITkdNendrelFiSU81NGJDemRWZjRXSnVoTi03V2l6dTdtUjlnZmNsS2l0ODNQNWtoblk4Q2JCdElqc3Y3QQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-11-30",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "7acb10b8cbe1",
+   "title": "Mayor Mamdani Breaks Ground on Major New Recreation Center, Bringing 40,000 Square Feet of Public Space to the Bronx",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMWltbXhaenVJeWRoeXdlaXVId2lpd2FJVEpTX2VLbnd5Tl9fdTBnamJDVjJwX1FQVkNkUDMtZWdhSlAyVENnQmlPZzcxSUkyS0pVRW1pZFg2RFNISGJsc3VaT1RTRE5Nd2lDYkJOdjZjZTBkbWpYTFd0LVFzNXZORU9iU2VOWEZGMHVtVDBqODhCS1A1MzFkb1oxMkZSVTVIRldlUXJQUjN5NXVkZjlYSw?oc=5",
+   "source": "NYC.gov",
+   "date": "2026-11-30",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "86a50f8107ce",
    "title": "New York faces impending energy supply gap and rising demand",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ044NzFaVlJmOUVaUVhGWi1VMGZCRVhObWZ3RXRkdThZNjFLcTB2a1BxS1hqSF9xeGx4ZW1lMUlTUEJSR19CY0JjclFnX0NaYlZxU0xRZ3dQR2l5ZW1GZlNQUXE1UWZVZndvWGdFNGZoWEM0LWZtTnRvMVJocW9qaURrQTdFZU03eFN1Y3NBSmpkdXNEUVhz?oc=5",
@@ -131,6 +297,28 @@
    "state": null,
    "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
    "first_seen": "2026-11-28"
+  },
+  {
+   "id": "d85bff4d53d5",
+   "title": "New York - Soil Types, Climate, Geology",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00ZkdPTEJmb1hSS2VDaHg0MFBmLTNhT0RIMXRudVN3V2k0V0s4MUViN290bzBKNE8yUkQ2anlrT2lxZUVjbDFyNjlyam84RmZVZEV5WTNvYVBhYWpuQVNIRC1IMA?oc=5",
+   "source": "Britannica",
+   "date": "2026-11-27",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "d0696d976a7f",
+   "title": "Archimed to buy another European diagnostics company following Diesse exit",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQzVmYjdWamw3TGJILTUtMU9rZ0Q0OGRXenM5NVc2NV9vTTQzWF9qenRfWFFhQjd5ZUVpUWJiLUY3STNMNXFLLURlYk1tdlFScEZ4R1hubkhqblhyUm54QnlrLTVHbHVyazRaU1hoMGpYSDJNLVRpc1lZUEpYSGNXVHdRbTNybkUxeEs5dDhJUExLdG81MkRVOEdDeWU1ZWlfX2QtX2RtMU56ZjF2OEVCUnVJSlRsOFBKSEE?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-27",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "5e65cf0206f5",
@@ -193,6 +381,28 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "6c342af84eb5",
+   "title": "PE Weekly: M&A Roundup Nov. 20-26",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rMVhzcUhHVDByOEh3MXduNjItM082dy1mUEhiX1FLdExzTXRBQ28zeEg5Qk42TWMycTNzZ3pNUU1sNk9DdTdsMjhIREZWLVZldjRuY2dpNm80UmI3Y2VScWlFV1laYnc?oc=5",
+   "source": "ACG Insights",
+   "date": "2026-11-26",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b8abe0f32a42",
+   "title": "Motion Equity’s Olyos to enter haircare market with Luxéol; Afendis, Davidson Kempner team up to buy Germany’s Dr Suwelack",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZ3Bhc1VZSkdQbEY1WUpwcmtnTnN1Z0psSUlzbjRDcE5ZVmhjTHRtZGN0VXNlUGF4RWpnNGwwVnNWSTAxdVNsMmxqLVNWQk1sQ0ttaGswaHphNTRMQ1A5S2p5NkpMM2JDX1F1TjZwaDlkVHZEbVF5VlkwbFV3MjQ2X29iT2JWRkJIc1ZXcXJidW81WldEdG1yaldSRDFVUGROVm00bnZTX2VycjR2V3RvREtqYWUxYjIzLXhYeWYtSU5KU3V0UUN5TVk3bHdncHd1VkZZLUdkNHJiUjFHNEktU3pMN3kwYUJZc21kaldlUW50U3Vt?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-26",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "976850579b81",
@@ -392,6 +602,76 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "a5a2e25228fb",
+   "title": "Capitol Meridian to invest in aviation services firm RH Aero Systems",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUFWSjl1VTFUWURCdG01QWxTQkVaaEEydElCa2duLVlkLTRpNHIxbUJPQ0dvNEdVNko0Q3hnU0JkUmxkVnB4UWRmSW5GTTdGbEgyUktPY2haMUhiRTFLc3ZuekRuS1NQelJYT3Q1eGc1b1ZiUGg0MGdNeHhMRUttQmh4RlVLZzFlUk9VWmRYZVlRRGQ1cmZWSXN0bHNrYWxBcDhvU2pwNGdjczdFTllPWHNB?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-25",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "5e6d623210db",
+   "title": "Coalesce-backed Miller acquires ACE Environmental Services",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUlpLXpJYzJfeGhsb2pjOTJvdTZ6a2hrc3RCbXpYd0dLMHJ2V3hJdl9VREs3SDI3Uk5SVGhpeFdjWDBuVlJkTFVjeUNRc081bXZaU25zYzlIQVZzR3ZsNzJkQ1dSNzZYV2I4WHJfb0d4U2tzRG84YmZBSEFWRjdfZXBjdFVYaUlTZTkzemtDMkNwcmlKa01sd2VhdWpuWEkxTVlCbw?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-25",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "eedec5d83caa",
+   "title": "JFLCO-backed Trident acquires assets of manufacturer Custom Alloy Corporation",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVhXSk9Ia0x6aWFwRUJiWEJLZzVMSFRHbjgwLXpBSjFFczZxUXhKcnhrVmtvc25vZEFQYlFkVFUzeGpWby1wdkV0NnpLMy0wSW9YeVRLU3hiT0NtWU42V0FBUWRKSWJhVm1XOENpNzFnakdZZ0FXeThtODFUTFB1Wlo1Wjd4MFNZQlVmb3NjVnpzWl9ER1ZxTjBlWnFYbERwbkQxWFYyWlhydGlDeG5EQTdZd2dmWjhPY2dDWFBn?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-25",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "5bc7600f14b2",
+   "title": "L Squared Capital-backed CogneSense scoops up manufacturer L&J Technologies",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY01DLVI4ZHQ5b2lVaUNvRWZ3SnRXcEFFV1gzb2JDZEdFRW8wUzdaeHFNWnV2R3lqeEttbEhwMzI3X0ppQ0pzNWt6SnE2eXdXbnVERUJ3UDdjM09YREhJbmI4ZllEaGdJNzMtWFYxT0JxZlQtWGVfaVpRd21DMXJONFVRNk0wMEVSTzB6UG9KNXR6RlkzZlE4X3hOaTdRSWdxZzJpUm9GLXdMMHVUdkNRVE9WUUJaM2t5SFE?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-25",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "1e6d47c080a8",
+   "title": "TDR Capital, I Squared Capital win bidding war for Applus Services",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3VFQXJfbjFFNVZGamdHOGxia3FaN0FZZWNnMVhVcGJwNHhSdmdBQ1kwVnZpcFNIWlVwTm8zLXFUZEJtRTFsSUxvSUN4WS05dm9pM3gtYVBSVVhRbnNfUDBLcFRvOGZoR1B0ckd6RXQ5NWgzY3dJUU9ibWR0c3RnZGtuQVphQnBjeUxxVUlObUdyS1V5WUtvQmowbWxzN3BuazlybHFpOG00OS1hekE?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-25",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "dada2bcf2882",
+   "title": "Primary Capital-backed Metamark snaps up Fleet Design",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNzFpMm9OSThOdE9zb1A0eVZkRGJJUm44WFVhS1o5VFVRYzV0dTB0UzZtbmJydDYyd2RsN1czb3lwU2F1b3JpU2dTczhuUldZMkl5b2lPelc2V04xalZaYlFBb1pKM25tRTJYU25FWE5iYktLcTZWRWxPdkZkVzNldnJ6aDV3WkNXRlYzNi13N3JHSjgzSVZSZkRWVEVXUQ?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-25",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "02b5a622c8f0",
@@ -785,6 +1065,30 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "47af523e932b",
+   "title": "Phoenix Tailings to Construct $375M Rare Earth Plant in Rochester, New York",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNGpiNjNxMEpiYmQ5MloxRUwtaGRTQ0dmOTVZaU55TGVqVlBrRzNhVWRzSGpvNTkxUXlrOUhkYklDLXJlWTJFd1paUS0zRkNoNThfNFVzRHRwT21BV2hJRVNZOVotamFpdE4tZEJCRld3OGFoalRrbWNlV1VsWnBsclQxWUEycng1OXFmbmdXZ3psdEgzaGhYeVVjV0Z5YmZ3ZG84eHVNYXIyeWxmaFZWNQ?oc=5",
+   "source": "Construction Review",
+   "date": "2026-11-23",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9dd92d933e00",
+   "title": "WuXi Biologics' U.S. Site in New Jersey Completes Commercial PPQ Campaign – Company Announcement",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWdmQ1piSWdIN2NkakgydzJJYU42ZklRNTBhVU1PVW1HQTVQQzJ2dkM2YVdkXzd4SmszZmhkam9HU0xtdDNjNWN0V1JZT3d1eVZFM2xpNHpzRUJOc0lkQ0FGUGxYRGtOeTY1OUhLSW9XM2VSSmlSTGNrcFpLamlXZGhUUWtYcU9XSkVTdV9uMmFjekFTOFBxUA?oc=5",
+   "source": "Financial Times",
+   "date": "2026-11-23",
+   "tags": [],
+   "state": "NJ",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "4efa28955f3a",
    "title": "Belarus begins production of a building material not made in China",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4Zkg2SmFpTlV0OXhNbXpDZkFRcmgtVkxaSWg4dzZSV3BybnptSTdoMG85LXRVX2g5VENhOEx3ZWJtZUpncnfSAUtBVV95cUxQeFZaTTlpRFJSMURva19Zcmk0WGpGaVQxWnA4amRxb3VzRGk3QmRMWkhGMmk5a1dNTHcxWTVEb2pyTUhCWVhRYkx0WFU?oc=5",
@@ -930,6 +1234,28 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "6bf350ff6780",
+   "title": "WNY manufacturers rise to meet surging defense demand - Buffalo Business First",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1lGZ0pudV91X2JRV1BMX25QQnplSExrSkc3LUkyNXZnRWRMRndONnlSZURCSnJSMXpVeTBldWVMeW1STGVmNXhOVHFLSkFFQzYyRWRGQ0xGRVVHN2R5YlctRlRpVnZHWHlFTjVPUlkzeC03WU1PSHVEYTRfZEtXNGZZdkpRYWpKY3JIRWFCYkNJTEJnYUFr?oc=5",
+   "source": "The Business Journals",
+   "date": "2026-11-20",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "22b804f48023",
+   "title": "US equipment maker Heller Industries to export reflow ovens from India, make chip packaging gear",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbjRKZGpYV0VpZkZFLTBDTHN6ejlxMzN5YjRDRnFXeWJDb2VUVF9lUTZaT2xkY0ZCaGYzcUt1c1hlOGVjYUpOTVZoRElRN2ZoSzk3MkVWeVRzYjlhS3I2M1YyS3VMeDhHak93Zm1WdjB0cElDbXZTZWgybHVud0kyRnByTVRJSmt5ZTlDWmp0WVl2eFpmZmFnaG94NF81RTFqSC01LUtlbWNicGNlS3V1T3BKSW5RcWdqUUh4ZF9vVmdrb2xHNUQzN2JkS0ZxRFNsS0U1UTk4Ml9iTjI3bVdaZFFnbnFRejDSAewBQVVfeXFMTlVSbXRVanp3eWIxQ2w3S241MUVrM2thU2NmcW91SDlwV2RlbDJ3OTltYkpSNi14RUlFR1ByenBVQm5RbWRpRm5yTGQxOE44MFo5M0REWFpEcjhfZ3lhSHdOYkswZ3pZNFo5eHBSUU9pQ2I2NFZaTWw4VUt5UGhGTEpKdEUyaUFFZGRySWp5M1Z5TzZ1di00d2NNajdyODJkN04taldUM3d6ZTZJYVpvZDVMV1VCM3N0MjRrU3I2d0xUcUFnNnlCdjJVcDd6cWczVndSUzlEVnpFWWFMN1kxTjlYLWpFWmtENWU1SnI?oc=5",
+   "source": "Moneycontrol.com",
+   "date": "2026-11-20",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "04dfb2f4fc22",
@@ -1118,6 +1444,17 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "6dd4845e817e",
+   "title": "New Cornell technology speeds food, wine testing. Jobs could follow",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc2xxbmdhQWlQQXduX24tb2tnaThTZVFrRVRsWUpWaWIzbU1aOWxrUXNiaXJZRFBuV1BHUEdYanl5WGlPTFoyV2hmSS1IRllWbHB3ZGhGMll6RUtxUEhobTRkU3FYaC1KZ3lRVnMxYmJPdmsxTllqaGpjUzQ2N01Ta1B4Qnl0SGR6U0JiWGhRSEJsRmxCWlkyMVFScm9uS05ocVR2Vk81SFlYNmxJRm5HQVpST1U1enRwZG1RV0MyZlMwd3BVWTZjeTM3ZjlLZ0w1S3JOTUhOa2VwX3d4NEdaUE5pWFdBbWJteHc4dzBR?oc=5",
+   "source": "Star-Gazette",
+   "date": "2026-11-19",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "87d788b78c13",
@@ -6649,41 +6986,6 @@
    "state": "VA",
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-10-21"
-  },
-  {
-   "id": "bae67c87bfbd",
-   "title": "CBA Unlocks 90% of Core Banking Data via AWS [2026]",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hMmRuaDZTQm9XQVlDdDRpSHBQTWZPTHdrcmNZeTFla3RFM3JaU2J3aGJaYkpCb28xNmEzdDJfdmtuWnBHNVB1WjFPQksydDVYU0huVGp2VVctT0Vhdmt0bjg2M0VFcEtNcng0UmRSTUhLQXFydlVrNGhR?oc=5",
-   "source": "tech-insider.org",
-   "date": "2026-10-02",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "05885dc641d2",
-   "title": "'The Watcher' Finally Begins Production on Season 2, Four Years After Being Renewed: Returning Stars Revealed",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWGI0Y2w4a0ZqVV9IRTg1NkxJSVNlUnFZN0xoOG5oZGNlTHlkSzFaQUhmQ0FuTmxYOHdDQl9oRFN3UmZQU20yR044amt3MGdETDVVWHRqQlliTFVvVURiMklLTzdQUk10bG9CWFFJaDdQcE16M1RLa0NZMGUtZFZUdkdDRzNNZlVDTlJKZndDOVF1MFJ0b0JRSlVrbUlhQWp5QTJiVUdZTC02WVZWUDY4eEQ4bmEyRzJlcF80Y3hQNFN3Y3ZvV21LX0JqZl93aXBlOG9YLWVPeG9fTHM?oc=5",
-   "source": "Just Jared",
-   "date": "2026-10-02",
-   "tags": [
-    "plant opening"
-   ],
-   "state": null,
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "ea137f7c73f7",
-   "title": "NY governor says Cornell rape accuser was 'failed' by people obligated to protect her",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2Q1aS1RN1VLSEl5WTJrczVzZFFPYWhhSG1ORzFqdV9UaDNXQ0dNZzB1b3JuRzU0dmV6cUFqWHhqM2ZHbGhHbWJwejQ4S3NUYWtEdVM4SWk5WW1wNXVxN2NEOEpGdlBNd3puRjlDNkY2eTVyT3QwM0UyYXB0VUhOa0FOWUpHalJRcVd1N0VZV3lZbG51RTRRMnUxa0MzWVFLRWhSSHhjZjZJZUMydGZYZ21RT0w2Tk52U2Mw?oc=5",
-   "source": "WSLS",
-   "date": "2026-10-02",
-   "tags": [],
-   "state": null,
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-30"
   }
  ]
 }

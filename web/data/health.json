@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T00:20:30+00:00",
- "calls": 4856,
+ "generated": "2026-12-02T09:14:26+00:00",
+ "calls": 3794,
  "sources": [
   {
    "name": "Augury",
@@ -125,42 +125,42 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4249,
-   "note": "4,000 of 6,452 boards checked today, 1165 with matching jobs, 47 unreachable. index from CC-MAIN-2026-39 is current."
+   "jobs": 4302,
+   "note": "3,185 of 6,452 boards checked today, 1177 with matching jobs, 45 unreachable. index from CC-MAIN-2026-39 is current."
   },
   {
    "name": "HN Who’s Hiring",
    "kind": "aggregator",
    "status": "ok",
-   "jobs": 1,
+   "jobs": 4,
    "note": ""
   },
   {
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 67,
+   "jobs": 61,
    "note": ""
   },
   {
    "name": "News: groundbreaking facility jobs (Pennsylvania OR \"N",
    "kind": "signals",
    "status": "ok",
-   "jobs": 6,
+   "jobs": 10,
    "note": ""
   },
   {
    "name": "News: \"S/4HANA\" (migration OR \"go-live\" OR implementat",
    "kind": "signals",
    "status": "ok",
-   "jobs": 9,
+   "jobs": 7,
    "note": ""
   },
   {
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 11,
+   "jobs": 30,
    "note": ""
   },
   {
