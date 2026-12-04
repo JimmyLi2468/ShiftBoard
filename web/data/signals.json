@@ -1,6 +1,92 @@
 {
- "generated": "2026-12-03T13:34:44+00:00",
+ "generated": "2026-12-04T19:57:23+00:00",
  "items": [
+  {
+   "id": "731faf46ee37",
+   "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say: Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWlliblBzOWRneDdiTVV5TGZzWkViNjY5b1ZIbjBoT0dlNXVUMVVXcFFkcl9ITzhKcVVMazFFV25rYXRJTXFHdDZIX2c5NVV2c25td1djbGlUOUhtZFVfV3U5ei1sM0hnZXJodFVIRlExSThvNXpJb252aWMxX01hMThVMHFweHdiM2RWX0NIS2pyaGo4N1ZPNFJ3QdIBoAFBVV95cUxOZHRZRGM4dmZDTHBXVWt1Y0xFaVA0NFliZjJ4WGZaY0dIOGNMMmMwaERsMFhKNGcxdkQwRDdtcW9TQUhYU1VYakpGX3EzdlBPTV9tcDFXSkhzQ1c1eGVvel93NGE5RGNnOTJkb2ZHemstcVZQSVMtTUhRRExRNHlWMC1id19HQ2NSQ1k4ZXZna3JIamxLSENFX281VkJLWTB0?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "32d698652899",
+   "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "e04f3f987db2",
+   "title": "Micron competitor walks away from $45 billion deal to open chipmaking plants near Utica",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSE9YVEJTWDZUSEFKT3Z3V1k1QmZUUmlYaWVGVjlMOGZsdk5TRnRGSFF5amNwNkJYT0dmU1RZQUNHQkFteHF4Y2puUEpwOHNhSUIzWTlYc2N5RUdpSldlczdCd0ZTLXRXdlZmeFVna3JwZEl2czNKZFVvd29xeURPLUlSU0Frc205Ukdubk8yaDF5c2xlTnNMVkJERUF6WExSSENITnc3dHJTRjYzMFV5SFlEU0RERUE0Q2F4STZvTjZGN3Rxbjc0QjhDRQ?oc=5",
+   "source": "Syracuse.com",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement",
+    "plant opening"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "8a705cddd14e",
+   "title": "New Brunswick-based J&J invests over $850M in California, Puerto Rico",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaMFhOMGc2MjlzVGJBYmxXdkhzeGNzVXVDN1RRM3hFTFFqa2gxeXBJVDVVVXBTRkhVVWFmREhDTmg0ZFlKclVBMElIc1JUZkV4NzRqRXBLNTZVamcxRHdIUXRtZkV5SVFDdUVuR19XcGdJdmtC?oc=5",
+   "source": "NJBIZ",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "CA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "89c6e5afc154",
+   "title": "Pennsylvania food-packaging plant closing, affecting 34 jobs",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZjJPMVJwQWZGQWlzZmM2RUsyUHBHTlRqRVgzQl9HTFBhb1VreG9sWmhkMHRiRE44ZUpVSGt0UVYtVUZFUU9LXzRqcTA0N1JqQzNvUGM1VGZsNGMwTlV1TlR3QVh6bEZfZHNacEpwem1sTzFFNEYwSUlyallITlg2blYwdVRrQUxBS2dHbFp3WkR4bVRnUE5oY0VCd2ROeDRIZ1N6MFlIZHgxdnpQcHZ1ZUtfQ2xsanM0QTV0b2Rnd3lEX2pC?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "e48a94fc1687",
+   "title": "SK Hynix’s Solidigm Drops $45 Billion New York Plant Plan",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kMnJiNmhKd0Z2U24tam5RRGdvVlhVdFpVY0dnRUpzRnNyUWltaGdBZ0pkMlk5WGZtWlNKaDVsYWNOVlhyWHgzY3E3MXROSk91UlFXMTBaM2Q?oc=5",
+   "source": "www.tokenpost.com",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "40d8e001ab0c",
+   "title": "Samsung Taylor Fab 1 Set to Begin Operations by End of 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3VEI0S2dqaXZMTEFYcmRUNktPQW11Vl9KSlB1dXMwV1FJY0taRWtzUUhDX0c0QVJJLTVaT1BBSTFfeWJCUEZJbWEwelA0R242SlpocTJ6YkQ?oc=5",
+   "source": "www.tokenpost.com",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": null,
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2026-12-04"
+  },
   {
    "id": "17cd8d6d4c13",
    "title": "Acton Manufacturing Expansion Signals New Technology Jobs",
@@ -35,6 +121,115 @@
    "state": "NY",
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "9d29956aebf4",
+   "title": "US Steel challenges Pennsylvania county’s $2.4M emissions fine",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcF8xQlVoZW51c3RremxpYVpIV2FuTkxKQThxeFM0Q0d1ZVM5Tk55bXVDSE1TZTZMT0txTklIRl9BcE1NcWRaNXFKRkNjcGdpZjh3MWU0STY1VllVcDZpU1pXdWVKQjlHV0hPdzNEYm1qS0c1OEJ6WThKQ00zU29LNjNlM1pUUEV4V1RjYkxWblUzMXM3RU1ZZkpRR25LWmgyaTBrUUJDNE5YaGVNSWY2dQ?oc=5",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-03",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "ad22752e7734",
+   "title": "Northrop Grumman to Develop New Manufacturing Process for Artillery Propellant",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVk3M2E5eERWWmRTMjRJS1ZrNXh5OU8wSElaRjJSYWt4MFVuejFiLW9yOERpaERNSEdIWmxCNjZqenZScWtKeWdqN00zYzFzczNYdjFSYk5LNUx0T3Mwc01faGFMYVpsQV9zbHJKWkh5Y1hpRW10SnlvRllWdTgwZ0VZZHdhWnVSRnNXcnlnWmotQllxRnpxaFlRVzJxNUhTc1NlYzZrLWVoc2k5dGVqMlNQamxSU1JqQ2tIajFLMnlZZXRIV09VOTh6ZVNnbHNxekpJUWhabW9iXzdfMVFDX192b0NxUQ?oc=5",
+   "source": "Design and Development Today",
+   "date": "2026-12-03",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "91f11496f488",
+   "title": "Epoxy Floors NJ Expands Heavy-Duty Resinous Flooring Solutions Across New Jersey, New York, and Pennsylvania",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX0xKWjFDbFN5Tl9pQS1yc19YdmRpcVB0akpvVXJ2T2xrQWdzMXFkTkpMbkZ6cVlMZ2ZaOURzT0pfUzQyU3dDM1hpa0xYbnB2dl80MTBKNzB1NXdQNGM1SnZTU3JpLXNaUWUzSTJjcUVldGY0dDR3WVZhbnVwWVMxeXBCMzIxOWhZYXQzbmJSU244MVBuNXlnTkNOcFFPMU16dktJTTNwTmUyVGZJX1Z4QUZMM1oxZ1Z6YlJocU1TM0N1UVU5MG45NE5MbkszM2Y3aW9GaDRhUzNfcy1VVEtmOXpSOTR5VTA2?oc=5",
+   "source": "EIN Presswire",
+   "date": "2026-12-03",
+   "tags": [],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "ff2d6fe95a31",
+   "title": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFN6MDdDTzNSd0ZUaUdvd2xyMHM5eFY0dGZMXzlJNnlRWElaOG9DSEh2Q1FDcGJPdTA1NUpYQk1zeXZYS3hVVWNiTF9aM3A4TGJsUEtPQnlWOWR1YmRUamhaZnRQZHJMOVlmMVBkb2RlSC1sZ1J2M0E3MENGOW9aUzdTOGw5VjV3UE8xeHd3b1c2QdIBpgFBVV95cUxPSVJQeWNERTd2czk2a1NLUVZWNUd5TmJ2UE9FTWNkMnV4NU1SWDVhSmttUy03WTQ1cEZFQm5GcmZqeTd4THQ5dkVNRHJFUzMyc2J1SU9MODdDb3RMLXBScWdZMHVKc0pzMURUdXlaUjc4UjJfTkJXendFRlpNQUd1UDZqdGxLcDJzeFJzbXFNU0RSLXE5QXo4UlFiRHZpOXdfWWhDekpn?oc=5",
+   "source": "WAGM",
+   "date": "2026-12-03",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "68c0a043abf4",
+   "title": "PE Weekly: M&A Roundup Nov. 27-Dec. 3",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MUGxocXNHOWIzRUZmNTJpbHBsRnlKRHBrR3A1MXBrdXpxcjA2aUlEYk90amJfZFFwdFlLaU9ZRlA3U1dQWEtjOUZSc1ZFZ3BRdnlJTUZfUWlDX21YcWRnS21HTW5FREFGRE1PMm1ha1VRMURpMDhscw?oc=5",
+   "source": "ACG Insights",
+   "date": "2026-12-03",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "5804d4cc22c0",
+   "title": "Deal Roundup: GIP, EQT seal $35.1bn AES take-private; Lone Star completes CHF2.3bn Capsugel carve-out",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZEZLNWg4NXg4OTN0NnFZYlBmWThHOGlfc1ZXVW5QTFBaOWJNa1dLanh5TURRbjJ2d1NkVmYwR2psUE5oU1U0SHo5cklHXzdMV1dXb1h2MTJQWk92VVBGVEV5WlFIc2hJWmo5VE5tS3RXMTV4VUpiTkRkLXk2SUMtV3VXSmU4eE1ERnUxNHJWTnhmcXJxTkVWSFVUcVBUa211MkpQSy1zSjVaWkdZbXdZVjhRN203VENYT0dzS1ZBQS00NGROemFvZ0RzdGk0Vmd5Q0Zhb2thUmg2QUNHTjdXaWxxcTJWZjluWlVVRlZSMUw0T0NRWXRnMXdpUDgtNUlHeTNXZ0Nn?oc=5",
+   "source": "AltAssets Private Equity News",
+   "date": "2026-12-03",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "a3dc3a7cf6eb",
+   "title": "Bain Capital to exit Harrington in $2.05bn deal backed by CD&R",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUDhOWTFTYmtvUUZOaU11cGlDZnZwVHN2dGRxam45Y1YyVFpWX2NlTWE3RnRTNHdkVjN3VDVqVFNINHMtWUd1Q0ZkWU5aRU9rcW16TlY0d01rTzNFbHZxMHZ1T0QtSjk3WGR5MjFWMjk1RC1jSndRSkw2TVFkQW9mdlRHTkktVTNmanlfYU5DYjJqMTQ0TTNmYVJCOTA?oc=5",
+   "source": "Alternatives Watch",
+   "date": "2026-12-03",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "1c4a36a42b35",
+   "title": "FSN’s InstallatørGruppen hits $695m valuation in IPO; Phoenix to sell UK pension investment platform to Motive Partners",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNLXU5Rjkzbm1HWVlNNDNHLVlodkhXdFhfVHJZRGI3WDl2NkduTjZ2WVYxdy1kZjZCRlVRWnV1VU1nWGgzSmRkVWFGdDhOUF9PczAzTHEtY2xYTHRZMm5DTjFZcmpFNjFKenJoVEZSVE12REhKRHBMdU45LXNJUk5vUjJBaVFMQjYyNnBaa0YwbENiaWVFS0R1cW5YNWVCLUo2a2ZMdXZmV0o2QjE0Z3o5eTVXQlB6anJUUnJWN09PNnBWQnB5bU0zR1lLV1RFcUpoeU5ueDYzSUgtbndFa1RkejlKNURCWUx4SUlpQWJLVTNNQQ?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-12-03",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "36a758038f75",
+   "title": "SMOORE Seeks Finance Director for IPO Carve-Out Preparations, Requires U.S. Listing Experience",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHdiNmFGdDJyQi1GR2tLeHlhQXZnb05ubWE2VE5oOEpHamVkazZEMzJLc2U3M2k1WlNfVGVzVzktNENwblZPbEpUVE13VkJzUHI0RS05UG1vMUl4WU9GSG55NHNwTjkxYzJuTm9GZUx3ZGp6SXlhOVlKaFFJa3c0aEJ1aWlqc3JlSHduUFZEU0VjdmdXbUV6N3dwbnVrbi1ETnpLcnFVR2huNElXZEdLTjRfSkw1OHprWThDbw?oc=5",
+   "source": "2Firsts",
+   "date": "2026-12-03",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "ac9d29ee88ae",
@@ -95,6 +290,104 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "385d754cc56a",
+   "title": "Johnson & Johnson Invests $850M in US Pharma R&D, Production Plants",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORWMzWlo2aWttNXZneE53YUYyNERoT0RyeTZseDRmczhlUV9jblF3SjJ4RGtTa1Q5ODBPTUFGM0FqMTNRTFBwSTQtVDBmZG5hLWhuTk1fV2N6WkdNc1dpTGs2VU1jb0NBaUpXYXcwSXBadnl0TWsyOGc5UjQ3UnktbXpKRjRtOEU5TVJ5MzVSb3Q3ZkNDRGZGeS00dUowZ0U?oc=5",
+   "source": "Thomasnet",
+   "date": "2026-12-02",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "8dd41d3937aa",
+   "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnE3UGRkdGhTOTc4dnNDbTNfS2k5TFBmNjdxWXBySmF1OVB3UVNJcFRPSUcxNktDb2hBa0JhMllWcVBjeHFJdjVtcG1XVUdtQTRucTdNQUNKc2ZxSHJzNHg2MFZKVzJETTByYXlSdDN1NnA3NktxT3JUODBYd3pfMEQ0eVpKSWZpb095eUJqTkt4V2M?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-02",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "e771961db19f",
+   "title": "Johnson & Johnson Expands U.S. Footprint With $850M Investment",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJjWVh5T1FkbmsyeWpfVDMwVEg5S0Z6TTNwLWhHT3lHNzVZc2c1eUtpTGJuMWY5eERfRzJCWTVLbVc3NVZHUGdHWE80OWVIMzZva3lFYTBYSnAwcENHYW83Zzg0T3pBNTlVOXVST3Zoc1RFMmRUbklFVXh1NDdXeFpDQ0J6S0gwWjNJTktqd0tmRmlVV1BWcHZwSDF2dHdjR28wblM1R3RXa3lJcEJSN01UdmpFOHNuWXlUR0FPYndRTENYYlgzNmgzajZBSFBTdmtyNGNyUmM0RHN1WjlyS2hVUDEzUQ?oc=5",
+   "source": "Business Facilities",
+   "date": "2026-12-02",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "dde451f79577",
+   "title": "Employee ownership starts to pay off",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUW5QdHBXSjlrUkxrNUlnTnRWQ0NMMlIxTmlTOHBobkhtdmJVd0VJUGJxNGppVnpoNEVLd1ZodG0yWDR2bWVlTDV0NnRqcEN0T0xQMVRvRFoxOExDUnBrSUx1WHBpdFYxTlpORjltdndKTWVBTjBDaUZ4bUVWNlE2eHI2dVEyc3M?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-12-02",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "9822dbd3f27a",
+   "title": "Canada: Nordic Capital completes BWXT Medical majority acquisition, forming nuclear medicine group Altevum",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLTJYM2JndkRoOE5YM2w5V1dqbGNkaHU4Z3NHY0ZrMVpvamc5cWZ1NEJaQ3dFeGItbERlUk5RMDQ0RXVINGVrNWpVN01XemFpb2N4Uko2WW03d3hhMUFUWU45RWpqeEhMRmY4MGNSeUdLVEUycnZBblo3ZkpzNUtRQnZ0UEhSTzhFNEVEWmg0c0JwZURIcHJqY0tNWE5hN3EyYWVET0VGVWhkRDZubWFSM0p5SFFWa0FIdFluV0NkSjdRTVE1U1ZCVUNFcl9xOHFnNWFFU0hJM3o2WGg5T3NJaC00NXJ2Vlp2YlJtM0VRc3VuSGEwNmVLeFBR?oc=5",
+   "source": "Investors in Healthcare",
+   "date": "2026-12-02",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "5c8676854104",
+   "title": "UK: Splitstone Capital completes carve-out of MWI Animal Health UK and Nordics from Cencora",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYTh0U1VzX1VEU29mbGJDdEZiQWlaQmMxSmpzaFB0SmROckhZVFZhS3ZacHpyLWVTZE15U2NWOWs2ZDV6YXduRGJIMzQtcFJfOXo2YS1qYlBpRkdqTlllZXlhN01WVjhuTFo5bm9sRWhWaEtobXVoTl9rUl9jbTdtanlNWDVTcTlnc1NnMGVmVjRWYXZkOXlNbERBbnZxQlhXb2JBNXQ5SE52ZmY2RUdyWE9hSEJ4ZWh3SVBoalRUYnNLaW1VN1Q3c0hzaEhEdEZTdXRST1R6MHhnYy1oc2d4NDkzYUxueVE?oc=5",
+   "source": "Investors in Healthcare",
+   "date": "2026-12-02",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "69a8325846cd",
+   "title": "Yellow Wood buys Nestlé's supplement brands for $1B",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOFlxREs5NjZqV0hIQWZyT005MTJwSXNvR1pXTk5WNFBkQTJkSVNraTBaanhsSlpzVnpJdEVmdGNiRUNBM2ltT3QzU1VaXzFyR0R0QzIxVVBxQlY2YWFRT0JsYVhlQWhITDBqV2RsclJTLWFXWGd0WDg3MnpBaDBnMm9kTUxrSUlOLUFWTg?oc=5",
+   "source": "Dealroom",
+   "date": "2026-12-02",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "232762969faf",
+   "title": "Wynnchurch Capital Exits Logistik Unicorp",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkJOUkdqMGhiS1hkMHlyekRsRmJjMWdORXlIbmxDNmY1cEdJb3VUcTdqTUtadk84dUZJMW80b3FfTmROZVN3cUpSVkQ4ZGQ4WW9yanVjMzdwYmFlbkJtNGJlZ2lwNnRKMkJBWkpVVDVhblBLdnpSSVpkeEt6WTFrWUZ1YTNERHZ1LTZPMDRJMEFjcEVDZTBydTg5SmUyVEU?oc=5",
+   "source": "Business Wire",
+   "date": "2026-12-02",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "e9be8928ef90",
@@ -241,6 +534,30 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "5a7114cd08ba",
+   "title": "Platinum Equity closes take-private acquisition of Cision for $2.7 bln",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFJRREtOdGNZTWZEYjNMRlpidjh0Z0t3UHVrT1RNaGdET3ZpLTRjTFUwVWw0NUs0NTJ2NGRrSndzeDVMZzExa19UNEhMOGZlMHJJRFBybC1WeEdMbU9JUkVDaXI4bldUSFgzOXI0aEF1QVZaNGlzLWdPclZDT3VmZE9wTTcxbHQ5RkRISFJwMGpaaF81VXZVTEg0UDZaU0hHd1ZjR1ZDMUpJSWVfalRZRGwyZw?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-12-01",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "5b04001d7257",
+   "title": "Korea's Chip Lead at Risk as China Closes In, Engineers Warn",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcHcyNkJGbXZFNFFIM0QyWVpYY0VZZ1pUVUhCb1h0cmVfN1kwYmVGQjJXSWxmd2ZuSi1RN1NDOXBMUlhodXB5My1mR1M4N1BVTkFCTXV5WkN5azRSYXBpcVNSam5RTC1DNHkzemU0dl9uS0drbDhuQi1RYkpJMld4dG5sQUF1YkNBSTREVDhTWWVWaEEyLS1xRzBpR28tZE1SOHc?oc=5",
+   "source": "Seoul Economic Daily",
+   "date": "2026-12-01",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "169a8b005e7e",
@@ -537,6 +854,17 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "26d4e07b3c7a",
+   "title": "Blue collar in focus: HIG’s industrial and infrastructure maintenance group Coriant makes add-on; Mutares sells part of crane manufacturer F.lli Ferrari",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQbTh2N0twM3U3WVI0azJuNDc5dUJnWFBEZ1Y2YzV2ckx4MThoLVlXa1N3OVV5cVJZUDZueklYcVFnMGJ3ekpTOE1vLVVIWTFJSk1qUVFBU3d3X1NSV2FQTlhJVmU5SkZkYzc2QjhVVWxPZ0NoejhSZmdjbnVndk1GMGFNSTdtckhmQmppSlVsUWtiVlhjanJuNU12cXZkM0RJNF9lVDVOM1JxbzB2eDBkNDNRNEdheldISk5XS0txRFNiNVhjZVRFbjdudlRkSGVneXR0UmpVM0NkeHo0YUNHa0lvVU94Y18wV2VBb2xOTHR4YlU0cGxCOEg2eF9Tb2EyeExuN1lMSFNfSHNuaEpNZERMcVJMSmZZZHcwQmJ3?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-26",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "976850579b81",
    "title": "Wood recycling startup Cambium expands in Maryland with new production facility",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV081LWZRR0tmVmM5LUV5RGljNndOSDdNeUhvcHBNY0NBSlFsYWY4QUx6SURKNEwwNnpWdnVWZGxCWmVyOVhRSzRxVzE0UXBfUHlqVzRsbVBucUFERF9jR2w4SU9NbXE2eUFPQ1Z2NS1mempncXJMbXRUdjNfZ2NDdENVXzJ0VmdQVm1ucjQwQjRiM04zcVhj?oc=5",
@@ -819,6 +1147,17 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "a48a96bb5082",
+   "title": "Three Hills leads €105m investment round in Mech-I-Tronic",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlAza1ltbHM1aWtTODhUdUZhM2Z3N1lJUGg4Z3RDZWdaX0ZSNEdIWUZJQXhjR3lMQm0yWmJGQl9HOVpSWlBQalFtZDlUbGxpX1ZGNlJpdHdpSjY0RG83Qi1xblNJSzRab1J1ME0tSzZjbkM5eDUyc2J6ZWpZMHFRczlvUWpEQzM2T1dHaFdETmNwZ2JJekZEbVd3TmZHTGZQWnBJ?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-11-25",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "02b5a622c8f0",
    "title": "WuXi Biologics’ New Jersey Site Enters Commercial Manufacturing",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZG82R3B4RkVKMWlibVZ3RG9rRjZMT041Y1czbUVaTzdnODlxRUROQm1zb2VId3I4bGpPTm5VYjBxZ1h1Zmotd0pUbkZhcnNLZ0RnUTBtTmlrWS15QWgyOUpvNHA4RzdWUXY1dk92ZmtuczNmTVBvU2xrUlhrVXhnc0ktYmNwU0I2WEJyWWw3aHRlLVNZbnNEMHM2SVh6Nkx5Wl9fblFvZVhHUQ?oc=5",
@@ -1014,6 +1353,32 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "56fc31086132",
+   "title": "Gilbane breaks ground on $74.5M Empire AI New York data center",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRWd4NFFJczVLYXdBS3RsUkRnaU4wc2thamNuT0RnV0RqdTJwdmdsbVBpUWV5akhMcmhiWmRSZ2lDRmFTaU1GWWVXYk1keGZvQThtdWdESlF0emdYRWdvbTdhNFdqUVJkd3QzMVlBS2YyRUhnUzFtbkVUajE5OF95eDhKNW9samM2TG5tdg?oc=5",
+   "source": "Construction Dive",
+   "date": "2026-11-24",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "356ba646bc8d",
+   "title": "DRT Aerospace, a GenNx360 Capital Partners Portfolio Company, Acquires Duke Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRTZDQkQzVWQzOWlkRU91WHRkN29Gc0U0c0p3VVZtc2hXMlE3OW9VUlYtUFpCYWIySjZCUDFrb1R4bWJFTW1hekZVUlFGZmFEVnY1UGFLek9pZE1YREZOOEZzcU9ENVFFbHJIcC1hU0Y2NEhGVVBSOW5uMFRxRVJSTFFiRUQwbm9vZW9BQzczZ01ZYlFnN2lEaERSMS1IVjVjVmRGSWIyMFJ2QTc4UG1vdjlPREp3N09ZOFE0eHU4VmxHN3c1Mk56WWo0RG93R1ZjX2pjaTRsN0RnbkpR?oc=5",
+   "source": "Business Wire",
+   "date": "2026-11-24",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "8c827c038b1c",

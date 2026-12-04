@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T13:34:44+00:00",
- "calls": 2354,
+ "generated": "2026-12-04T19:57:23+00:00",
+ "calls": 2350,
  "sources": [
   {
    "name": "Augury",
@@ -34,7 +34,7 @@
    "name": "Formlabs",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 21,
+   "jobs": 19,
    "note": ""
   },
   {
@@ -48,7 +48,7 @@
    "name": "Xometry",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 5,
+   "jobs": 9,
    "note": ""
   },
   {
@@ -62,7 +62,7 @@
    "name": "Bridgewater Associates",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 1,
+   "jobs": 2,
    "note": ""
   },
   {
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4398,
-   "note": "1,770 of 6,452 boards checked today, 1179 with matching jobs, 1 unreachable. index from CC-MAIN-2026-39 is current."
+   "jobs": 4205,
+   "note": "1,769 of 6,452 boards checked today, 1167 with matching jobs, 4 unreachable. index from CC-MAIN-2026-39 is current."
   },
   {
    "name": "HN Who’s Hiring",
@@ -139,7 +139,7 @@
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 57,
+   "jobs": 29,
    "note": ""
   },
   {
@@ -160,7 +160,7 @@
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 13,
+   "jobs": 38,
    "note": ""
   },
   {
