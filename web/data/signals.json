@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-04T19:57:23+00:00",
+ "generated": "2026-12-05T19:30:45+00:00",
  "items": [
+  {
+   "id": "e2df5c1528fa",
+   "title": "\"SK hynix scraps plan for 60 trillion won NAND plant in New York\"... Investment uncertainty grows",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYktQSEtLdXl1TnhzSnpOUUZvUHFpcDNpSjI0ZHR2dVNJdVBvWUh0dzNKWmdEa1oxN1AxamJLYkFFUkV5OVpzbnRCenZwMGM1RTFfdzdBejlMRzlNNEZOcENtSlA?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-05",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "1be7ddd0afa2",
+   "title": "Snack manufacturer closing more factories, affecting 222 workers across three states",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSEV1ZE9TOFM3OFhVZjFMWXhoYWJEbXdXbGRhb0llTjFVYkdnZzl3b0ZEclZPbURlbFE0VkpEYUFUOHEzVk1LZm5CMTAzX2ZZTzdaRGdJbzBVVk05YlltZVd4RXVidmpIcVVLRUhIemJBeG42QW9YMHlwQ3ZrZ21MRHVRa2xmYy1NaWVUUHg5TktMdFJ4akdieTlRWHpqSTY3WnlERHdFRlN1UG9pdGhjUXcxdGxWSnNsOWNLeUo0NlJvREJqblEtWDB4MW9wUGtnYTkwdHlpOXVQT1d2MFB2YV9Da2c?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-05",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "83c3ecea26fe",
+   "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-05",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "AZ",
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "1d20b9f61e2d",
+   "title": "Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After Groundbreaking Ceremony for New Arizona Facility",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNbFdSazdSOEJ0TzhDUkN2SmhPWVVUR250eDdFWEQ1dnB5dlN6Z1M5UVljLUVtRkkwUXNMdzltazdEem84MWM2N1VacUlDYWpjR1g2Rl9BZlNWTVp6eFhZQmh1dlhMRUlVcDdQVXZaNzJFTXVZWkN5RDFIeGh6cmQ0ZDRTOEllYVdPcGQxTE9YbVlUclBWbUpKcHdrbEl2dFJObHlUbzkxMjV6Qng2YVdhbTZuTlV1UmFueVN0WW5Nc2RHVmplNE9lZU8ySFhUYmJCUkdqdlRWbF81d245dVZMaWNaN3hBNWZEWW5yX1pkNVFlN0hSdlVMblNYeXdmYjdZRUR0LTB6TjZrNjZrUnlNOGRSV3dLMFJXQlVQZC1LWHJ4dWRSbkFheHVjclpnbEo2SUxjZQ?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-05",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "AZ",
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-05"
+  },
   {
    "id": "731faf46ee37",
    "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say: Reuters",
@@ -86,6 +134,189 @@
    "state": null,
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "554605730fb0",
+   "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "ffde70b3b9ad",
+   "title": "Trump Attends Semiconductor Groundbreaking In Arizona",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUM0OWgyZUViTVdwWmRYU3VjMXVXeEhYQ1RGbkdKc0N2QUwzXy14UFkyTEtyX1RzZzJ2dTcxX2QxVS11NHI0aDJrZ19pZWhpX1FEU0VxMDViS1ZfN3lvZEVvLXJwUWFBZVh0MmFJa1FmQkJWTUxPMk5XVEZiaTd5V1BadlNiTFl6dlIzSjdaN1E0bGUyN0tBTUhtRjZkZw?oc=5",
+   "source": "Z100 New York",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "AZ",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "68e8f74d35f5",
+   "title": "SK Hynix Unit Solidigm Reportedly Scraps $45B New York Chip Factory Plan After Earlier Regulatory Hurdles",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWEF0LXlWdDNYYWdZQlJYbk1vSGdTR0hqQUNacU0wUW1TNE96MmdOQ2txOFZGbllMblUxRmEzZDgzMThmNDRfOElBcXlCTExFVzRrekl0TVNIZVBSa2hQcVVMREJEZUpqTTR5NERWdGhkb1hpX05vUnlrdVR2SUpOVTZNaE1aRHdyMU1xN25nV0JKblZiczB3T3Zn?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "813730e741f0",
+   "title": "$45 billion NAND chip factory project in New York abandoned by SK hynix, market regulations blamed",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYUZBSE9ldnRuZlQ3aG13TVhyMjFFelBycG9za291X1hMSFhsR3hxWEloY21meTdWdDdEOTJZbDZCTXl6STJNOVB6UlE5NTBlWUotdm9QRTlOYUppOGFoRW1JN0lZUllCcm9ldFc5TEZ4NWdqRUJ1bml6eVJYdjhReG9Rd0FpcFpzZ2ZoQnBXYkhrSHFNMGdPYXdMNFVRbGZVNXlhN3J4RWFGSzdmRUt6Wkd2NU1QNk9Gem9qMGJtbzhneFZzX0lhN01xTnZRUVE?oc=5",
+   "source": "Construction Review",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "2b329fee59f8",
+   "title": "Shrub-devouring moth spreads beyond New York's 34-county quarantine, leaving plants 'scorched'",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWl9Wd3VlVER0MzdrRlB6X3ljLTI4T3JXbTMxREw2cmZBaW10UGQtUTBmZThBZzJsa09MTU5nSFl5T05ZQ1VOcC1Nc01DdTU4Tl90eG9Fc2RnQm1EbzRiTThtWFFWT3h0ay1XTHh6cEZxeXdpOFo1ZjZERVJtNEtTRlhDOS1weGF0X2ZUcVRYSm5xemFkWVVr?oc=5",
+   "source": "The Cool Down",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "84e2f0da8f51",
+   "title": "SK Hynix cancels $45B chip factory plans in New York amid export delays",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUxHMGVIX2FVaVh2S0hINUo3Nms4emg3YVUwbGpOa0pCWTN1ZWtjSXhhbnVpTmliVVhkVjFYd3JoYlRrOS1vcWVOeW84dGluUzh2dGllYWVfUDVvTmJnLVN0WDgwRkt0Z1BjV2Z2NWtvZDU4TXRMcXc1X1dVMXlWN24xQUNCSzg1Q2RvRGljc3RMNFdQVk8tVE1Wa3dHY3c?oc=5",
+   "source": "Crypto Briefing",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "4b67acb0299b",
+   "title": "SK hynix Scraps Plan for 59 Trillion-Won NAND Plant in New York",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DaDFxZmtNWjZrWXlrQjRvRjJxN3d2cVR4Y3NfVGdORGFhTWFzVG52SDdVTnEtODI4dXlISlRhZ3p5RV9kaXo2REZMU2FmMHJDLVhyc3hHT00?oc=5",
+   "source": "파이낸셜뉴스",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "50b8315f0e1f",
+   "title": "SK Hynix subsidiary cancels $45 billion New York plant plan",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd1RlcFNxT3pRVE15djRpWmRFTUpLbTZNYTNwSW1VTjdHREw0M0dHNWJjaGtLZHNuQWZCY3l0SDEyRlliTGFTOUgtMjN2cFRFLVBRYm51c01GRXUwdVAtc3FUSU9adU9ZWHZrNE5xY24xRm9BcHhXWVBFZ2ZTeUhTbXE3QXlOeUtEU0JfY1luNUwyZWdxRVBVTmt5eFQ5cDBMdE9Pam1LSzZDV1N0QWJnS2t3bTNVamY0Q19mODRpbGxTd0NmWHZr?oc=5",
+   "source": "UA.NEWS",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "da9efec5670d",
+   "title": "SK Hynix Drops New York NAND Factory Plan",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94anlVeGlBU05fdFpWbkVteHBvbmZLbHJZT1R5a25Ha0ctbmNjUjNacDhmYXlWUC1vNDNNMXpBZlRoRlJqd3ZLa1dxR3ZnX2NRVjBZUGxjNzhfZlk?oc=5",
+   "source": "bsinews.id",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "9a759a68109f",
+   "title": "SK Hynix subsidiary Solidigm abandons $45 billion New York chip factory plan amid US-China tensions",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOakxIb3FhZ055X183Nk11VmNBM282VXp6eGxKZFlmOFoyeHJ1NWgwYUdZdk9uaTI5QUtGd0ljV1dTMHBLOF9QSWN5M0dxSEpGRlp1SjlYaFRJaFpJRmdvcmlMRExyQl9rWnBWVkIxMlY0eDBGTjUxMTEtUGktYnRRTXVGWmFBX2dlQjdDUEJILWk0ZElfbldEOHJwdmw5ODB4cVNIc2ZnYVM5VG1NczdsRUs1dmxiN3p6cDJpLWVTN0J5SFBlRXpkV2t2bkFybUplS2FCaUw2NWhtZ0JKZkg2M1lwWU1tUQ?oc=5",
+   "source": "Business Upturn",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "65df263c8e33",
+   "title": "SK Hynix subsidiary Solidigm abandons $45 billion New York chip factory plan in major US semiconductor setback",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeVRyTHZaYUc2bjNxdmduX3Ztemxzbjg4Nl9OX1pEYWxnVUYxbU1lLUUya0dqYk0xeUlVU1pnWGJXOHNVODVpZHBuUGp2bHJwM1kySTJDNjFlOHIzUmxVN2JjbGdPVW1QU0gyYXN2aDdIR1JuQlQzVTloUFZPMnNDRTVtQVgwTlZwNnVucGVaTWc4aUFCb2hhNVQyMkc5RTY3Y2ZlUXhXUUhYLXBOT3FoWGFHV3V2WGlzTTJPV180U1hEY2ZucWNoR2tmdVBxYjN2SmxpZFRPRklrY1p3T3VnaXdXeGFjMGN1Smk4WEhwSkktcTNt?oc=5",
+   "source": "Business Upturn",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "e77d1704a8d1",
+   "title": "SK Hynix Scraps $45bn New York Chip Factory Plan Amid US-China Trade Tensions",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMUlkdk9HWkxqZEVDMGRUVjVDcTFhMWMyWUE3RktfWkpKSTFqczJMVUZEcVJ5RjZIUjI2Yno1Wk95MXg3dlRjc2dpa1ZpM3JyMmdiQ1pjc0hvQUdBYWVvTjFYckMwNXk3ZmRoU00yTmRnQ1RDaGdscGg2djQzQWRVTTJlUTY?oc=5",
+   "source": "Brand Icon Image",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "6ddd221644b0",
+   "title": "SK Hynix's USD 45 Billion New York Plan Hits a Major Roadblock",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTZJRE02d2daSUN1Y0gzVm5lVG56UHZ3ZldWUmJLUHNKTkNHRk1zeXRGdGowN0tTY0hiclpib1pUYUlUUUtGaV9CSzNLaWdNWHNJMmRwd2VxaGMzTlU4U2k0YkZOZTd1dUhxNWNDUng4WldvSmtuMnhQbE02OTRWbUt1Y1lfTGdlZ1ZnTThwSE9OSXJBbEFqaDNQZi0tai1S0gGuAUFVX3lxTE5RaEpqaWtONVJvZWg4eHpka281MmxhVklTRjgyZjBxZExxbXJvNE1USS1PN1lzMUdpaDJxWXJUSGQ2SlM3NzNSNDdEZnotOVFXdmNBYVRCaVJlQWhwamo0Z3JHU1QtMXhhUWoxRGJYWkNqSk95X01pX0F3bGNnaGMxSjVWWjBvVEZqRFZ5bzY5Y1I4Z0hLbUFBem9EWnBORlpiR0pxLWJzSDB1Nmd1dw?oc=5",
+   "source": "Analytics Insight",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "01cdd4fd1e3f",
+   "title": "President Trump in Phoenix for TSMC groundbreaking",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYTFEtdGFhTGdlRHhNcFFsUEtLQzAyMUhnMG8zRlZhZ2RJVUcxMnU2RWd5aU5wYkdla04zTmR0T3pLVDNkT0RlMThfNW1idUlTRXJGRFQ1VElzeGxYXzk3NEhRN2xMcV9KX3RJZkdXMWpTN24z?oc=5",
+   "source": "FOX 5 New York",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "810cfb1231ab",
+   "title": "'Seismic shift in global power': Trump visits chip plant in Arizona for groundbreaking",
+   "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNRVh3U1Bhb2dCRmhETDhxcTVGTVBDaDdseXk2TGRGZ0ppTXgzX2pmZFh4SVMwYUlYUEgwbjdLbG5taTN6VFZqNjZNa1pjYjMtWnRGUVJNY3VuLWZDNGdkYVVtR09GZXlVa2dpTElLTmp2cWZLd3RkOFFqOXRubXB2SlgxZmFKZ0lUdWhvQWlDT1BJcnpHWnJwZmpra0hjUHRaVFFETnliR2x5dXhyQldVSDZ0Zl9MMHdzbzR5R2hpS2p3elE1aElZZlh4enJRV2cyTzcxcjVsem12UkJvLWp2UXQ5Q0M3U1lhUFoyM2dtOVBTYlNBanBtQ0toekJJcEVtUElNMmRpSXozM2FCeE1GTFNBbTA4VmNRa3l2UTlMX0lRTEUwOGNsVUhKa2Nnb042TWJVNGpmNFVDa3lKdDQ0V1djV1N4UVNiR0RmYU9RVm82Vl8tRVR2ZjVaS2didERnVjUyR0tRUVcxS3JZYnFzNGQ3a0lMc2RZUWMzdXZBT21Yc3E1VC01dVhpcVlETWc?oc=5",
+   "source": "NBC 15 WPMI",
+   "date": "2026-12-04",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "AZ",
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-05"
   },
   {
    "id": "17cd8d6d4c13",
@@ -388,6 +619,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "188e90bac6cc",
+   "title": "Chemical Leak At South Windsor Food Plant Sparks Emergency Response",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWldGNllGbGdGVGtIT1RLVndYY0loUmxBMFpkTXFRVlZlQWRGeUpFSFY1RlFMT2dVcERHZFMtbWRtVHVKYjRUaUZtLXNQLS05MUpwWkduMG5reWtvQXltSll3bTZOZmJIZlZ4UnRFR1NfYkw3VGtuaGVJNklydWhRZHVvMnp5VVQ0S1BxUkdiMjRGZVByM3hMS2JfNi1UU2RRT0RBUjlkUUJLcGZncmd1WlJ4MFgxSm8zaTlUanNnMWFxWVBy?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-02",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
   },
   {
    "id": "e9be8928ef90",
@@ -1158,6 +1400,17 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "33074188d861",
+   "title": "Pre-holiday layoffs hit over 7,600 workers in trucking, logistics, manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVhEc191cjl3djljUnJzN1Q1V2MwVmk0WTlaZE5Od0tBbGRaMHFDTG5yMTY4TWtIbThKLTdWMHNsYlNMY2ZEWVJ0QV91R0I2YnFWQ2xIODNIT1RLZTVtdWFleHZaSVNCeGIwT0ZmSkxwYkxaOFJUMzltZUs5RHZFVW5kZFFiMWlSUDVUbE9rZUZxdmx5LXBFbk05aGtkWGVtcWJxNVJ4XzJmZ2xUazhKYg?oc=5",
+   "source": "FreightWaves",
+   "date": "2026-11-25",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "02b5a622c8f0",
    "title": "WuXi Biologics’ New Jersey Site Enters Commercial Manufacturing",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZG82R3B4RkVKMWlibVZ3RG9rRjZMT041Y1czbUVaTzdnODlxRUROQm1zb2VId3I4bGpPTm5VYjBxZ1h1Zmotd0pUbkZhcnNLZ0RnUTBtTmlrWS15QWgyOUpvNHA4RzdWUXY1dk92ZmtuczNmTVBvU2xrUlhrVXhnc0ktYmNwU0I2WEJyWWw3aHRlLVNZbnNEMHM2SVh6Nkx5Wl9fblFvZVhHUQ?oc=5",
@@ -1630,6 +1883,30 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "fbb911d76cc9",
+   "title": "Grown Rogue Signs Definitive Agreements for Planned Acquisition of the Licenses and Select Assets of PharmaCann New York",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRmQ2aUwyMW1keS1zU3JBMG43RTZ6clBpak44bFhtQU9pTmUzMmx1SVREZUVsTGtpc0RNSTViN1Z5OGxEcVZoVVZuUHFRWVRlX2tZMWVTVDNraGhOcEhxTWxtY2YxQ2dVdVFNd0FaMzBMalFBbXF3ek5rLVdNT09QUkV6NGVDVTAwWk5TWjZjMFJKTDRidDI5SUp1WDF4RmlTNHhUVm9vRWpraTcwVTlvSE55bzlKeG00alNaOWJacEdDZTBJeWdROTVzbFVSZGlhdEtMdW1heHNlQnQ2ZEROUkdGMlU4WkxIWW9WNHVSR2JtaC1kVV9YY2NJSS1uSEZqVkxKdS1rSWU4a2o1SlE?oc=5",
+   "source": "TradingView",
+   "date": "2026-11-23",
+   "tags": [
+    "carve-out"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "0a08b57f9ffb",
+   "title": "Top 10 Aluminum Die Casting Parts Manufacturers Ranked for Smart Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZXVKQ1RMVE1Ld2dnVkJ3ekpLRWlXOGJyTjVMVXBtNG9xdk5Mc21jbTNvUGVqR3BPSWlfcGd1ZWdfaDNtd2ZjMGdsY21sazRYWHdqb1czaEp1NTRvNTM0OS1uY1pZR1RSWDI4NThzNE9lUGN1cUxfdmZhQkdCQXAwQ2VnSmF1dm92bDBSNWdmRlZ4WUhSTmpiQjlWSGM1SjBRd0NINk9fMzhpd3RTSllyY0Vya1lpQnQ1Y3J4QW1qaGl5bFV5YmlDLUZKaw?oc=5",
+   "source": "New Jersey Herald",
+   "date": "2026-11-23",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-05"
   },
   {
    "id": "4efa28955f3a",
@@ -7576,20 +7853,6 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-10-26"
-  },
-  {
-   "id": "438981ea8e54",
-   "title": "Traditional Medicinals begins production at new manufacturing plant in Virginia",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2pnRWt0MGNiZDlTZFV1MVVHMjJEaExiaWNicHhFREwtN2hhVWJ5U1ZNNDQ4dnRvYlZTaWU4ekNqOV85RGo0UEJsbXpnaXNNVTNGN3NkVmM1YlJXZ3JSTVdRa2ZQLU5XSXpla0dHdDF3azlCRGMxeFVqbFdDVEk4dnpyS1BxWkkwbFN1QWNQdzZ0QkdQS04ycG9JNWpPVVdobE9xWFZyclBnZDgx?oc=5",
-   "source": "Chain Drug Review",
-   "date": "2026-10-05",
-   "tags": [
-    "plant announcement",
-    "plant opening"
-   ],
-   "state": "VA",
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-21"
   }
  ]
 }

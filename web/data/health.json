@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T19:57:23+00:00",
- "calls": 2350,
+ "generated": "2026-12-05T19:30:45+00:00",
+ "calls": 2448,
  "sources": [
   {
    "name": "Augury",
@@ -76,7 +76,7 @@
    "name": "AQR Capital Management",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 1,
+   "jobs": 0,
    "note": ""
   },
   {
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4205,
-   "note": "1,769 of 6,452 boards checked today, 1167 with matching jobs, 4 unreachable. index from CC-MAIN-2026-39 is current."
+   "jobs": 4164,
+   "note": "1,844 of 6,527 boards checked today, 1164 with matching jobs, 35 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=boards.greenhouse.io%2F%2A&output=json&fl=url&page=2."
   },
   {
    "name": "HN Who’s Hiring",
@@ -139,35 +139,35 @@
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 29,
+   "jobs": 58,
    "note": ""
   },
   {
    "name": "News: groundbreaking facility jobs (Pennsylvania OR \"N",
    "kind": "signals",
    "status": "ok",
-   "jobs": 7,
+   "jobs": 10,
    "note": ""
   },
   {
    "name": "News: \"S/4HANA\" (migration OR \"go-live\" OR implementat",
    "kind": "signals",
    "status": "ok",
-   "jobs": 9,
+   "jobs": 8,
    "note": ""
   },
   {
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 38,
+   "jobs": 25,
    "note": ""
   },
   {
    "name": "News: plant \"begins production\" (Pennsylvania OR \"New ",
    "kind": "signals",
    "status": "ok",
-   "jobs": 5,
+   "jobs": 3,
    "note": ""
   }
  ]
