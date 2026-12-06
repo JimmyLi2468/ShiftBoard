@@ -1,6 +1,41 @@
 {
- "generated": "2026-12-05T19:30:45+00:00",
+ "generated": "2026-12-06T19:34:36+00:00",
  "items": [
+  {
+   "id": "e8262521e642",
+   "title": "Bechtel to build $100bn semiconductor plant, biggest in US",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONlNyQ0FhQ3RJNEp6MXRlakFsUmFkb0hPNFM0Y2tzVXlTQ3dpZmEyVjFPR1B6dmRjR2RXbUZsS19ibndIcUo2TjNyWkVCZURta1d4WDczSHNjbFFBVFVCVXFOX3VNWUFNY0hWb25XS0Rmejh4OFA0ZUd0ZGdvSU1jbTVYOWE5NjRqU0gwX0piQy11RkhscTYtS2oyckxLeUU?oc=5",
+   "source": "Global Construction Review",
+   "date": "2026-12-06",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "6e1b42f506ae",
+   "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSjhMejZUQnF6dExjTzVjS3IwNEZsbm1hV1lZdkJqTUhJakI1Y3VSOC1lWDcyUGgycURZUGg0Z3ZqWU5QREJTcld5VDM5ZHFQU183S0djUkVpajdZQUtfaU9aY0ZXUTdmUFdhQUJhNXNwSUhvcEZJSG5yNlJfcFozQjM5Y3pTbjRCSFBQNHpMVzg?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-06",
+   "tags": [],
+   "state": "TX",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "d11189a5cb80",
+   "title": "Tariffs, TSMC and a Shelved New York Site: The Forces Reshaping SK Hynix's US Footprint",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLThNNk9ZMS1vRm9feEY0cmVjSWZnT0dueW5qTUlEc1V3X2kwVjQyNTA5ZTBvalpMV2dCNEl4bjFEeG9rYk5mVTQ3YjBJdEFFODQxc1V0eGVGN19HZy1BZ01fWDdpUW5SYWJVWlkyVDZLMVRVd09IR1lHWnpCOWxFUGlJb0Q0dXpTdTlMQU5nYS1qbk03QUthTnBIS1ZKUGFzRVk5RVhBek9NY2RLSFBTMnY3Uk5wN1JrS3Q0X01iWVhfeUZzemsxeTFuaDVfWVJIQ25VMUFNdnVKbVVIcUgwWVJ5dTlmTVVDTXVzRjFn?oc=5",
+   "source": "AD HOC NEWS",
+   "date": "2026-12-06",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-06"
+  },
   {
    "id": "e2df5c1528fa",
    "title": "\"SK hynix scraps plan for 60 trillion won NAND plant in New York\"... Investment uncertainty grows",
@@ -48,6 +83,19 @@
    "state": "AZ",
    "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "30f3c02c2624",
+   "title": "Solidigm Pulls Out of $45 Billion NAND Fab Plan in New York as Tax Credit Deadline and China Export License Stay Unresolved",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aWkJlcmo5azVXeXN4Skg4XzdOczlQYXp2WHJDQWJCN3ljTFhDOEg5ZzZ5UFRZQW5vRGV3c2Fud2h4THczdUpoMWZ5RzRTVUhVUl9VcU55S29PWUhXVWR2TUotVmozMG93UUtJMl9KT3BrYzhE?oc=5",
+   "source": "XenoSpectrum",
+   "date": "2026-12-05",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-06"
   },
   {
    "id": "731faf46ee37",
@@ -319,6 +367,17 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "06e216589e6d",
+   "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-04",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "17cd8d6d4c13",
    "title": "Acton Manufacturing Expansion Signals New Technology Jobs",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWU9tUFVEb1RQeGZ5cDNmcXljYURrSXpuU18zRTVmd2IxYnBjNF9ScnB3OHVZcXZJc2dycmwtMEJtbjIzbDZRYXk2aDVPWWJHdHhzRi0tVHZYUFhaU2ZDWURnX2RxMHk2YVluUHdYLWs3VEstVlhtWFFVM1NXc0lJU24yX01vRDZ4MFN6dGlraXZaYmxOeF9RVWlXTdIBrAFBVV95cUxPWEl6TEVyOG1QdDUwZ0JWOFAxUlFZSkRnZnJaX0c2czAwTGY1aU9WN05fUUJ1Y1E4dWhGWEFMYzlGVGRlaEc3eGJkUlVrVURLdzRLaElsWTVKTC1WYXJVNDc3dlhtZzdSWFpyZXFoemtiZ1RKTVFBR21vMGtRX1hYMkJiRGVUbVFCaFRPc1JJcldPYnZfZjhWdlY1eGtmU1h5N0ZVbXlzQ2NpWHdI?oc=5",
@@ -461,6 +520,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "70721e93452b",
+   "title": "Layoff Tracker: Heron, Ardelyx cut workforces as part of strategic business changes",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
+   "source": "BioSpace",
+   "date": "2026-12-03",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-06"
   },
   {
    "id": "ac9d29ee88ae",
@@ -630,6 +700,17 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "a1230a713027",
+   "title": "New York seeks sites for semiconductor supplier parks - Albany Business Review",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLODhEbF9JVUVzUVdDdWZLTVZvLVVldko4ekNFTU5IWHRON2RNSjdhaXNEbmtvdjFsTC1lYnI2NDJva0NnVW5xS25oaVE1UXpmaG9EdGotLTRQRDNKTy1PS1RRcExhM0YzX0tUV2R1dEx5ZXp2Rm1nd2ZR?oc=5",
+   "source": "The Business Journals",
+   "date": "2026-12-02",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-06"
   },
   {
    "id": "e9be8928ef90",
@@ -1411,6 +1492,19 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "aa4a30377e03",
+   "title": "Major Business Expansion Announcements 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUlUSUNiY2xVRGx6THhtTkJKZlRHeVBIQnlRR1hGVW03TTN5Y3oyWEdNcHZhZTI1dFFTLVpKSklESWVTa1dmMnB4RnEyV0dVNEtGV0VOUWZGd3U0Ulc5NVVOTHlGcEdybFNKUko5SVVwbHNLRE5oSFExUy1uTWVVM0g1QTI5R1pSdlFz?oc=5",
+   "source": "Intellizence",
+   "date": "2026-11-25",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "02b5a622c8f0",
    "title": "WuXi Biologics’ New Jersey Site Enters Commercial Manufacturing",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZG82R3B4RkVKMWlibVZ3RG9rRjZMT041Y1czbUVaTzdnODlxRUROQm1zb2VId3I4bGpPTm5VYjBxZ1h1Zmotd0pUbkZhcnNLZ0RnUTBtTmlrWS15QWgyOUpvNHA4RzdWUXY1dk92ZmtuczNmTVBvU2xrUlhrVXhnc0ktYmNwU0I2WEJyWWw3aHRlLVNZbnNEMHM2SVh6Nkx5Wl9fblFvZVhHUQ?oc=5",
@@ -1907,6 +2001,17 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "f5bba70a6a9e",
+   "title": "Permira notches eighth strategic exit this year; CIP raises €1.7bn through rated notes",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHpwWUlpNlF0LXEzRFFyNWM4eW1rMXY3eEVRcWs1Rm0wUFNIZVd2WTA5OFZjM1ZTUVlhZkZDNTVtUGVBX2QxTTdMRlVlWGxIeE0zR0tLNVFxMWF6QURMVG0xbU9uclB4UlFUQnY5Qm02SFpPNEZROGdlYnFDNnV2enNqTzdQdTNQa3ZoaXBFVTcxTVpIQVFZ?oc=5",
+   "source": "Alternatives Watch",
+   "date": "2026-11-23",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-06"
   },
   {
    "id": "4efa28955f3a",
@@ -7796,63 +7901,6 @@
    "state": null,
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-10-24"
-  },
-  {
-   "id": "90f62fd2facd",
-   "title": "A new tech chief will lead ScottsMiracle-Gro’s AI integration",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNejNuemh6V0ZEdUJjX0h5bThmbXMzWUdfTWRVOHJIeXk1YkNjaTh2clBvLTh4a1JSUVBrYTF1VlFMLUtmSkdLaExoSVpwSjl4MDRjV09yQzZRUlpEVXVRTU9EVGZKWE4wR1EyUkpTSUdDeTUxV3hIaWdOVFV1a2Y4LVdLbzUyUDJvVlFFSlVnYWp4ZzZhR3hoSFhGdUltdjBhcE1Ld1hJdGkyempXb0g1MHpvYW9CWnBJSk5teWR4RQ?oc=5",
-   "source": "Stock Titan",
-   "date": "2026-10-06",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "9a0d33bf79c9",
-   "title": "ScottsMiracle-Gro Names CIO to Accelerate Technology Transformation and SMG 2.0 Growth Strategy",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWklrcng3SnVBM1poSUlyYThxQVdlbGVldHJncktNY2xMdHNzWmx5MG9CY3FtNE00Nng0OE9DcE9vTzFyUmJQbHRZem1LdjFENDdRV0MwQ0tSdjFMZFN0NTI3aFJXU1lOTHdVckdMRlRUd2YxcC16eVE1S3JEM1MyZjhTY0w5Q0w3a29TMmdwSXdvNmhwby1jbm5hTkR1XzhWSnhUZWJGb2tUSGxLMk1JcE9aZ2ZVcXF1SnNrX2FZcTlnQ0JWTlgySDk5UURucU9uSmtvcnp2cHluSHdRVXhmck1BbUJLYjBUamQtM2I1a05LS0pIX1FnTE1ZSnXSAYICQVVfeXFMT3BNT05yWk5kQTZ4enJVQ0VOelMzTUczQ3dqWUlham9pYS1CYjlNZ3NFYUZtaVN5aHNCUmIzekY5UmpqM0ItUUQxYjFLZU12dTI2eVVseWRmbDNpYkNvZTJXc3Z6c3Z0UzJMMW0yeHIxd0ZqWDkzNlZubGtqSUtJMnBKaW5KTzhyOHVLSkw2ekI1WndteWlXYW1SRXc5MGtCVnJuZUs3ZHZBS3VCbF82eTExcVpIbTQxRGJhdTNQbDVDTHI5SWJIZm1zaDRtalpvcUY4SkpzS3BuZGpJeVk0dDBKdmNzNml4ZUNxWjQwcjc4SUFFVTBwaC1wZU5uUU9BMTRn?oc=5",
-   "source": "The Manila Times",
-   "date": "2026-10-06",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "9dd3b7811e7d",
-   "title": "Edinborough Products enters new digital era with Group-wide transformation",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMXRqY0FVeERsREgzbGh6YndnbkdDTEJsYnRuc0t1UnVlTjhjSTRJczZFXy1xbU9NU3ZpXzlJSDFtdVRONXJuRkM2dVVaYW52N2JxcVhtNlhLY3lPMTZMRmFNYUNWLWk5TmdXVEJkUFViQTlPcnAyZ25HclRzaERWcE52NWsxUnFMbHd3N0Y0anZtMFc1NFNZQzRKaVZHWlFkU3VLaktKallVaTcxa1ZkTg?oc=5",
-   "source": "Daily FT",
-   "date": "2026-10-06",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "1482b4fbdf16",
-   "title": "Tailored Bottling Solutions Begins Production in Detroit, Investing in People and Opportunity",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOFdveUtkMzA2LXJORzZQb0xxcG42MnpZbFkzUjI4RFBiQ3hOQzUybTBfR0d1MHREZDVjekhYcXhQS0ZQQkVVbElCc3dZNlNjV3VOZ0xBbVFYZFhNM3hkMjNDOXVTUjlUWWdqeW4yNVJOV0ZVSW1aMGpMOVl5ZkJuUmM5elkxOFpvcDBDbWNDN29JZTdOYU9ERGJGa1lheHRYQXFzRkVxUUR2aVo2THl0VlBhSlZvMXhQVUpiZU5XUHkyTVhQNC1oZ3VzWmQ3bG8?oc=5",
-   "source": "EIN News",
-   "date": "2026-10-06",
-   "tags": [
-    "plant opening"
-   ],
-   "state": null,
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "b96c35b0bb2c",
-   "title": "Best ERP Inventory Management Software in 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13VXk5c0Y1eEJiOVNaeU9EWTEyd3Yzb1RoZmJWUldRUTZrS0hlZkk4bF9IclpxdmNhR1RUbnpEX2FKclJuejREZnRLUG44TGp4eEttMVFMdkhSd0Izbm5hY0pHRzhDQlBERUJ4cnNyejk?oc=5",
-   "source": "ClickPost",
-   "date": "2026-10-06",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-26"
   }
  ]
 }
