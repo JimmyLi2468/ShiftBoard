@@ -1,6 +1,128 @@
 {
- "generated": "2026-12-08T00:50:04+00:00",
+ "generated": "2026-12-08T22:43:32+00:00",
  "items": [
+  {
+   "id": "152132ba4f69",
+   "title": "Philadelphia robotics startup Burro raises $30M Series C to bring manufacturing closer to home",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0JULWEydDg0TU9SeHBNVTZvYjRSMHZmY3pZbG1QWk90ZkxCRTVVbXB5UEhsQ0k5LWJZdHE0cFloZGlVSTNuTXZ5UUlYV3dVRlVYRUlWTFZBeks4YlE5TFE5UVR3S1hoZ2FMSEozZkdGbjNmU2tpbUpXZEdLMjlGdDJrQllMdi1HVnpPYnhnbXdPU011N1prOHU5bUhiQjd2dWhXbnZ3?oc=5",
+   "source": "Technical.ly",
+   "date": "2026-12-08",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "bb212857f7cc",
+   "title": "Farm Robot Maker Burro to Open First Factory in Pennsylvania",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQekwwdzdTNVJsWWYzeHdmUnZNeGNLZkc2MWxoU2V2Vk9DREd5dGE5S0NTR0M1WF9wU2Q4MVc4NXN0ZDlMa0ZEVGdtRTh1SVJMbF9mb1hiR2xmaF9VekNEUm1hOGxYSjVubVZSSHVybWh6Yk5QUlpEODRjSTEtazdDdGpJWEJ6dXRLeGVKbGpvZGhncVNycnJsRENRTmJCMmZJa1BLN2s2OHZLRWUwZWZzdEM2cXlVemc5dGc?oc=5",
+   "source": "Design and Development Today",
+   "date": "2026-12-08",
+   "tags": [
+    "plant opening"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "510da6595df3",
+   "title": "Thule closing Connecticut facility at the end of 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZHd0ZnRiVHBOLTFHbGU1RERXaDM1SU8tT25zWE81bWhqbVRyTzdjdUVVQ1Q5eVBjcWVFMkg4cE53MzV2TW5TcGw2NndFRm5FMWxvU2FDeEhfNW9jNmo5YnhWdUxiZndNcndKSF9URUZDTHBaa0NvaHNwMXZDWFVUdkxmRGo5UkxxZjJoVXgzZ0hoZG94Tk8xamU3N3pRYWN6MHZ1U1lzNDE?oc=5",
+   "source": "Bicycle Retailer & Industry News",
+   "date": "2026-12-08",
+   "tags": [],
+   "state": "CT",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "0825db762725",
+   "title": "Food ingredient manufacturer to invest $9.5M, create 21 jobs in Chesterfield County",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM2hzWDZqU3VLc2dKV0cyYU5DUzNHZzZvc0lTWDhxNExHZTRyTEF5a1dHblo3R0pDVjI4a0F0SzZwYjFZQnA4aWFBcXZ1SUloS3NkQkkxTUQzRjNLOVJUbTFBakMxb0QzX3o4c1NYUWk3YW9XZTdKRzkyQ2xFelNSSGlEYTBnRFBMVDE2ZUp5bk1mSlhCeWNRR0FCVS1OclZVMVhYUXpVdXhZTkJlR0NONG15Z1hYZHRLaFRneGliTTM2Q3h4aFVWa3o3T0l4YTN3T1HSAeYBQVVfeXFMTWo5NmdZc1MwbDRCV0xmd2wwMC14X0FGWU1QMThYNlpKYTFiVWpHOWJDbTBKeEJzTGx5UXcyVUJWdEhuN1R2dXhQQzE4UGRXcTZ5NXRTMWlRMmFJU2R0a05KeDk0SWhfR2JlYnZPNGltcDBJeXY1X0FJRzBiWTJjS3VZMWdQLWpIbVFMWW5sMGI3TURhb3RITU1PZjJ0OW16MmFEbnJyZ0dKS1JHQUgzdDVYcHNWM0s0MnBDLTBJSkVXckRQNFRTaU5BWE5vQ0o4ZS04T2RhMmZQMXROTUkweVhQQnd4QXc?oc=5",
+   "source": "WSOC TV",
+   "date": "2026-12-08",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "31c95001d0db",
+   "title": "Factory Growth Hits 11Th Straight Month As 154 New Industrial Manufacturing Projects Planned In November 2026",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX1pGRV9rMDZ2NDBIS3llU3NrbHRrc2V1QkxWWjQzT0hIbjVuOTNBYXo2OHFKVlBiVlVCUmZCOVNKVGtxR2lpSUF6dDVDeHFHMDBjNi00dWROWldPZVRYemFpRWtmYWpJZmNTR3o5RTh6VTZad0Q1TTdqZlZ1bHk5NjV6YVExUzFwamJieFBSVHllbWs4TXAwLWkyd2hEWFktM01qaUREbG5leWJoTDBRMEJoMm5feXhkQzI3WjBhSGdjUnBvNFQxdi1fSWtZTVNxalBZNzZn?oc=5",
+   "source": "MENAFN.com",
+   "date": "2026-12-08",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "22bf3a59f63b",
+   "title": "Burro Raises $30 Million to Build Robots in Pennsylvania",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQkJaeDlUbVNwcE5TX3ZNQnZ3ZXFLbWtIbUpTOHV5WThQUDkyWkxGSmRuNEVZRHRVRExKMlpaZWxmLVNPVGpXT3l5SFZfdmNJZVRwUURaU0VHMFNDUkZCenh6TzE4UHRjSHZwbWw4TFZOZWd2aWljNTVYSUpiM1NLd2pXSDR6T3pFbmNmamx4Yw?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-08",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "6822382652a6",
+   "title": "Landings and Rensselaer Polytechnic Institute Partner to Develop Pioneering Vertiport",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWpfemNkRmc4OGlLRnBRYnQyYUw2SmFyZmdwNGVvNEZ3eHNDY0h6REJ3X0dwY29kUmlvN2Nfa0VYakRvYnlMZ0ZraklrTVptOHRnS0tjdlZWV1F3QjVxc0lpeUhIbnZGNm9oY3FTeVlHUUw0T3pfbVdQdTFlTlNlN2RkNHFrY2dKSE5mYzFEMUQ3YThlMXdJTVVSdHpSZ3BuVjlQdnV0VGVmUG9yTnhnRTdwY2lmVnplV0F0dGszZDdKQ2M0TEJMUXIzTWV3S1ozNXkzd2YzdW4?oc=5",
+   "source": "The Detroit News",
+   "date": "2026-12-08",
+   "tags": [],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "37a4c6d40e52",
+   "title": "Hochul, Global Foundries Break Ground on $21B Chip Plant",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONVFrRVpsUU5HZXltcTV3RlNUWVhtUUpKZkNRWEhfUUp1SFdaSDlhd2cxYjFLQ0NZWGNfalRnczR0WHpuMGE4M1pNR21kZXFrVENYbGl6TjJHb0s3U0hWa3dWdl8zdU90WnlfdGdBRXpWMkVQYjB6T1VSZDhzVU90aXdHUUlIMnJzQWZ2QkRPTHBPZl82Q3JOeEhHVk5WUGh5Y1FQcWhqY2NaVWRM?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-08",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "7d5442870e06",
+   "title": "Landings and RPI Partner to Develop Pioneering Vertiport, Aiming to Fill New York's Advanced Air Mobility Gap",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT2hZSGFmN1hUZzA1M0NxX0ZWYTQ4b1hlWHhfRGtDSzJzSnRkekVqMFdaRl9XckZuQ1Bfdk5IOXY0bTFNQzNHWlJoY0oxb1JldWtwRUlpME1ENi0tdi1NS2syQ3ctVjEyNHVjRFRuRjRibkRlUlEyUHdGTlJhdEtsTHlyT3EzZ0NRNGltbVlsVWw0YmwyVTlLRGpKLUFFM1hjTVdzb01hT2ZKQ1hQaHh5YXVaRU9WTDc3eEljcXgzWWwxX0hEd2lZQjMxdWhxVTVFU2RuR1B2TEtlYzQ?oc=5",
+   "source": "citybuzz -",
+   "date": "2026-12-08",
+   "tags": [],
+   "state": "NY",
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "cc9bad96ab73",
+   "title": "JJO's private equity owner acquires Paula Rosa Manhattan",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWlY3X1pZM0tQRGd1ZVY1T1ZqY1hsQm40dW5udjBFdFhoUEc3Tl9mcmM5Q3gwSWpMQ1ExOGg0dllYcUZHLWlVSXRtblRrN2gwT1VoUkZpbmxGeUVMM0tLZVQtM3h3VTZWWWhNc21fb0V5OUpVMU1UR1lwWW5HY3ZobzhGaXI4aENJQzJCWkpuVQ?oc=5",
+   "source": "KBBFocus",
+   "date": "2026-12-08",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-08"
+  },
   {
    "id": "e0ef2d7a98f2",
    "title": "Solar Atmospheres expands Eastern Pennsylvania manufacturing facility",
@@ -109,6 +231,28 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "3892116eacc3",
+   "title": "2026 NJBIZ New Jersey Businesses Power List: A – C",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pdHZNQTdwVHhPdXpEUnVueHYxcW1MSTRBWDVLNG80RVNoaE5MdXJDMjgzeS12X1VweHZLZVlkekZMV29QQnc2XzA2WGhXbTlHQnljLUpvQjdQbEZBeGxZYXcxdEc5NUlkelVudWh6bW94WWR5?oc=5",
+   "source": "NJBIZ",
+   "date": "2026-12-07",
+   "tags": [],
+   "state": "NJ",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "c3aed2eadf79",
+   "title": "Organic grocery chain closes 2 New Jersey stores, leaving just 4 locations",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTVhWVGpTcDlvSU5rcURiUHJobERYNThQZUFUbGhHWkZHTF9nQlJRWDlnVVotVWhkU3RmTU5DMmRhSm93d2JrVDgtbWVHVFluVmhkUnBxdTViblJTUm16SEtKM2lfaW96RWxVZUk4eWtlWFNrUUxkRk1ZNUlqZmM4b0pqeFo2WmxXVVVpMWZlQ2JreHVRY0VReWRLWWFvRG5PUXdpaVEwUFFFLThUMFd6VGk4ajBUS3RseTJFUkdwRmNCX204cjc1U2Zjb0ZMR2RRZElBTlFRVQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-07",
+   "tags": [],
+   "state": "NJ",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "e8262521e642",
    "title": "Bechtel to build $100bn semiconductor plant, biggest in US",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONlNyQ0FhQ3RJNEp6MXRlakFsUmFkb0hPNFM0Y2tzVXlTQ3dpZmEyVjFPR1B6dmRjR2RXbUZsS19ibndIcUo2TjNyWkVCZURta1d4WDczSHNjbFFBVFVCVXFOX3VNWUFNY0hWb25XS0Rmejh4OFA0ZUd0ZGdvSU1jbTVYOWE5NjRqU0gwX0piQy11RkhscTYtS2oyckxLeUU?oc=5",
@@ -183,6 +327,17 @@
    "title": "Dirac Map Tracks 965 U.S. Factory Projects Announced Since 2021",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxWWlhYklUclpYTnVJWHhHLWNxZktESlhQTFBwZERuZDdJX1NUeE1rblQzbjFMbm8zWlV5Z0JyNXJYVnZZODNJWnoxODhld18wNWQ1ejNDWlY?oc=5",
    "source": "TOKENPOST",
+   "date": "2026-12-06",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "596b41ccc47c",
+   "title": "What Taiwan Can Teach America About Building a Chip Industry",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG1zRVB4SzJkZEJJbVV4cXFiNVdCUTJiZlNDRU5Hbnh6Q2w0N19UU2Y0U1hVT3NWMGxaME5mR1BrN1puYkFpVXdmQlpKQ2ZOUk5YZmhrVVIwbGprRzRTX0FSS0U3aWpPbjNzTVF3UjlnUFFGcWQwYmwtZnpHVEc0aDZsMk55UQ?oc=5",
+   "source": "The New York Times",
    "date": "2026-12-06",
    "tags": [],
    "state": null,
@@ -747,6 +902,19 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "d85ec6d86d33",
+   "title": "Rock Hill could land 1,200 jobs in new $1.5B HQ project at former Panthers site",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ga0FPSjM3VmtGeWlkd3RqbDE3UnYxMUNyVUlMcWlSMEZaaDcwZnowT21PRlZYdnY2dGthZGFqc0xfWmpKS3YxckU4UzVoQmIydThDaEc3bGpjTDI3bEpHTmFuZDZvTkc0TWNSS2Z0UjJZd9IBckFVX3lxTFBBSWJBVXFISkJULVFFLVVIVDZQd3JwZERwZ1lNSVBLUHZsTnJsVV83cERDbVptQXFSeU9CT1lGSG5XMEU0VThtMjVlVkFXRVh2X2Y2U1lpOTItQU5qSk5jR2d5bklkejlYNU9aY2NuVTFBZw?oc=5",
+   "source": "Rock Hill Herald",
+   "date": "2026-12-03",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "ac9d29ee88ae",
    "title": "Output More Than Doubles at PI USA as High-Tech Demand Grows for Precision-Engineered Systems",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5X3NIcWcxUS1tbG9iYjJMakhaeVRBejh4OFVxcTludm93LWFmWTgzTmZJX0k5ZW5fQ2pRQTd6aGxpX3RfVVZfT0xuU01ielcxQkNsRm9R?oc=5",
@@ -1121,6 +1289,17 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "da9bf7a41724",
+   "title": "Micron progress report in Upstate NY: 600 workers, 3 million tons of gravel, 1,800 piers",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDdZOVcyMVU4ZHIzbzZvWmdUb3lLcnlqWVNPTkEwc1o3dG5ER1gxVllpQnFRT2lwdjV3NXNYTFpPcnctemZzRTZJb1hScUszcVFGUVp3SlRkdVo4RXZoSmZzd25BVkZYZU5UdWotaTYyQjEycnh4TjV1b2pmU0FUSzM4b2RHRUpuMmZyV3JzU0U3YUtqMWhNa3o3dEFldTRydVhkU2J6bk02MVpxQmRrWlJ4S3JGVXNzVVR5azFpTzc0c2pBTm81NA?oc=5",
+   "source": "Syracuse.com",
+   "date": "2026-12-01",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "169a8b005e7e",
    "title": "Padel courts and batting cages: Here are 9 Connecticut projects to watch in December",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEhxOWV4WXhpSGl6cjZobXJqRUxHQ2gyYU9jSzJoWmpkNkpFemppMEdWdkJEOFAwRklDaVJjZDl3cUVMbUVzYTQwYmZuc0tLYlFSbkFhVFFydU9YcTFrYVhUcElYcmlTZDNlc3BHRUh4dEZsZzhJZzFoaVdkU1I2LVdORDB3S012M2RTaUdBTnZoRzAyb0tTT3J3SQ?oc=5",
@@ -1246,6 +1425,17 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "975ad6c75089",
+   "title": "Rooted In Agriculture, Built For Industry",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWG5BVjZuTkJYOE0wSkhSaHNHWXJQcDBTbHgwUUx0SUstVXE1UmQzMUo2MHAxdGFZZ091MUp6cXRBZ1FoZFV0YXhBbGRsemp0S2FlaWxrUEQtY3R3MS1IVHllRFlJZE1BM01jUEpwSEpvWWZKbjYzSEhTbVFyRGVLeENtX25uZC05QmQ0TVd1RGdnXzBkRnR2OG1LaWtzQmd6SFYzeHJyV3A2WHFOaE8zTXpBZTNGSkVQckE?oc=5",
+   "source": "Business Facilities",
+   "date": "2026-11-30",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "86a50f8107ce",
