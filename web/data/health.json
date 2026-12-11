@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T01:45:15+00:00",
- "calls": 3830,
+ "generated": "2026-12-11T04:47:43+00:00",
+ "calls": 4623,
  "sources": [
   {
    "name": "Augury",
@@ -48,7 +48,7 @@
    "name": "Xometry",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 11,
+   "jobs": 15,
    "note": ""
   },
   {
@@ -76,7 +76,7 @@
    "name": "AQR Capital Management",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 0,
+   "jobs": 2,
    "note": ""
   },
   {
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4109,
-   "note": "3,216 of 6,527 boards checked today, 1176 with matching jobs, 60 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=boards.greenhouse.io%2F%2A&output=json&fl=url&page=2."
+   "jobs": 4840,
+   "note": "3,500 of 8,246 boards checked today, 1431 with matching jobs, 300 unreachable. harvest paused: 400 Client Error: Bad Request for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&showNumPages=true."
   },
   {
    "name": "HN Who’s Hiring",
@@ -160,14 +160,14 @@
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 15,
+   "jobs": 16,
    "note": ""
   },
   {
    "name": "News: plant \"begins production\" (Pennsylvania OR \"New ",
    "kind": "signals",
    "status": "ok",
-   "jobs": 6,
+   "jobs": 9,
    "note": ""
   }
  ]
