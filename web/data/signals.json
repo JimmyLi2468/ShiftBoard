@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T04:47:43+00:00",
+ "generated": "2026-12-12T04:25:40+00:00",
  "items": [
   {
    "id": "7c9eb5d05b05",
@@ -11,6 +11,153 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "a6648d0b4810",
+   "title": "Curium looks to revamp its manufacturing operations at home, cutting 25 jobs",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOazc0blllOVdkSTN4eVVFcVRPZjh1OUwzNktlU2lIeTlEc1dxNlRSSWxLUmJ1UG1xZ3pJM3M4RlpwMTY5ZXBUT2Z0Z2Q4YTdOUnBsZVNESVAzY1gwdUdId3JkRWRTSWgyb0ZEWHdzaDlzYl9rTk5BNVM4MXNsdFllVFlYUm9vRWVVaDM5d0FXSWROMjAzYTd5dnloMWExdGJhcVI4bDlTbXJ2NmpETmxPQmJR?oc=5",
+   "source": "Fierce Pharma",
+   "date": "2026-12-11",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "13cbda533b21",
+   "title": "Thymly Products invests US$9.53M in New South Carolina manufacturing plant",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS0Y3b2RNcDNMMEE1ZXp6M25QYTM5Nl9KY21rUkx5ZnBrdE8wZ0dpRnFuTGUyeHRJMU83N2RZNHdBcld4bENybWRyTDdJWTlZTkNwczBGcGVZOE5vSjNWN3ZHVk9FMjQxR3N3a3RxeTRiX2VwbmlKTGR4LWJNbWtRbXVqNnh1QnBNNVB5M1NQMUExMUFobnZQWTFTNUpwdw?oc=5",
+   "source": "Milling Middle East & Africa",
+   "date": "2026-12-11",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "SC",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "b42baf4df7a8",
+   "title": "Amid Industry Cutbacks, Door and Window Companies Continue to Invest in Growth",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZE5zNzZUc3ZqbWJ6bkp2YzNlLXJqRGdmLUx1X0xXOWJFVmszOWNISF9FdENjSXhNS3h5WDh2VGZEb2xMUmszYW5sWFhZSy1HeVJESENFcTNZWHNoTkh5UVZjQ2llbldGWjRhRjVmZFNZR0xvX1pvcjNHWkVZdnlZVklOdkFTd2ZWTE1qZWtsQktLZHkwWng3Q3ZZMTNUZXAtaEIxUDV1eTByaXBKanA0SEN3?oc=5",
+   "source": "Door and Window Market Magazine",
+   "date": "2026-12-11",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "8df05b0d6470",
+   "title": "Vesalius begins US manufacturing of peptide APIs at Celularity facility",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTVEdGNjYVJiZERVZ2l1NHpyVklxdGhhcHNTNVFhc3Y3NHJBOENGTHN0bW5hQ0U4Sk1ZWHQ3b2pvX0gxRTIyY1VDYkFoTVFBYkxwY1o4M3N2dlMxT1dSaUZ5Z2draWlqUHpRWnBpRTBhbkR4ZGdTS0VqaF8zRnZiS1puanVuZU5FaWhjRERjS3JKeXJW?oc=5",
+   "source": "Manufacturing Chemist",
+   "date": "2026-12-11",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "045eef1d3e23",
+   "title": "Chemical Company Pleads Guilty to Environmental Crimes, Faces $11M Fine",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWRxU3NOXzJuSjY5QU9mYVdEUU11NDRVaUVBTzQzRlBmX0R6OUtqdWN5RUZEXzlWSWEtcFByUGl3Z1dfcjB0OTZSRlI4aXlrVnRJZWFVRmxueHhiTHB3aEdkZ1pDUTRXWFBaSW5WNzd3LW82dW85NVRybFJOY2FBdWt2RlZqLWxWWWRCRUJrcnpSWTduOHBSZm1nNHdjY3hfdktMaU04YzNYMk5ObG54ZzdR?oc=5",
+   "source": "Manufacturing.net",
+   "date": "2026-12-11",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "1b88d3ff7f5a",
+   "title": "Thule consolidates production with Connecticut factory closure but plans for new US head office",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQREppOGc5YjFyR28tZ3p6aVVCNERiYVF4UWlBSlF4b3ZRZjI5ODVmYkQtLXBWOUVGeHBGbXRuU3ZPV2ltWjlMMXdkczUwZ1B6X0x2ZjdjZ2NQWUQ5WDZJRWhGYU1tU1d1V1Q1akVfN2R2Nmc1dHVIWUFQYk16ZGF4YUFPTkFDaTNoUEp4d0VYNXFuX3BYY3RtQ0FVLXZsWi1xbG5NVW9sUUFjNVgwTWctODJtWnFRSi1YYmc1VndQY0RqUWc?oc=5",
+   "source": "Cycling Industry News",
+   "date": "2026-12-11",
+   "tags": [],
+   "state": "CT",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "e9d39e8b5877",
+   "title": "UBE to Build 4,000 TPA PCD Plant in the U.S. to Boost Supply",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd19XZ05OcGs5Uk02WlFEWTZhb29RcWRWVkxRLVphVWpldmY3SEhfQ2F2OXdhSVduejAtVWRiUG1hSHhoSlVpc2pBMlVqd05uWHNUNnlVaTd3ZTlNV1FneTB5Y2gzYlFzQ193R1JjLWxSQThHRXdRdUozSzYya3BnUXd2dTZSbU9JWHJNaTdVMGtDYWl4QWZ0Umw5OC1UNU1LOFJERWR2akl5amJ0Q2c?oc=5",
+   "source": "ChemAnalyst",
+   "date": "2026-12-11",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ff1c5107ae23",
+   "title": "Pharma firm breaks ground on facility, up to 200 jobs planned",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSTdBUjJKY1VQcUprMkR4aWlpVjV5NWFzZXlkT2d1OV8wdjFIeU5jQWY3Q0RubjZnWmMtUzZyMUpkdTVUd3ZydGFudjlfaUdyd1I0Z2NwTHUxSk1CNXkyVFFHeXg0czNPVGNwV3RfSGJDZlNuNnpIU3ZIV01HeklBYnBoQXJqTzI4eHVNRW5kWmRPUXdFLXY1QUs2YlZCb0NNVzRfSGJsaw?oc=5",
+   "source": "The Business Journals",
+   "date": "2026-12-11",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "7c20fba6b3b1",
+   "title": "SAP’s Deadline Just Minted a $1.35 Billion AI Startup",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUNmcUFYTnozemdLOTR2eGZUelpqcjFZaEI3UUtUV0FHZXVsdjg2TVp1R29vVU9GNmFwOVh2bUtiSnFPMVV3ZzJORzExMFJnQzJONzB2d1laclJFdXVwQmpuMnQ1SF9mdGh3ZmRTZzUwUFB3dkRNcHVqTXdtRFRhU2gyYXRhbEZEUXRJ?oc=5",
+   "source": "Business Model Analyst",
+   "date": "2026-12-11",
+   "tags": [
+    "plant announcement",
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "7490c60f0854",
+   "title": "Primer: Toshiba Corp (6502 JP) - Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb21qeng2MXJVdjd6YWF0aVlteXpzZTZubnUxa1FQaXo5MUtmWjRBNUhIbGtKQXpyWjRVdzl4QjdSa3pha1hZcGFSOFc5eFRtdUtoNTE2dkJsYTZXbHNscXNqVEJSRlpQaTNzMmFxX0tCdmJ1V0tWaEtESklKMVRyTUxzOHZ3RTAtYm93OXljS2hTM09ZWU05bmFlVHVVRV9aZzh4NmhR?oc=5",
+   "source": "Smartkarma",
+   "date": "2026-12-11",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "5fd92cd8ff66",
+   "title": "Samsung SDI Begins Production Prep for 3 Trillion Won ESS Battery Deal Built at Indiana Plant",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZDNHeUJUOFVrdEhkU0hDN3dtM2h4djVsQUVHZndHVmI2TnN1dnlPQkVoTWEzVHFmTkt4ZTEwU2wwaGN5eE5CYTlWNjZzcS05aEh5TWJhQjRreXI4Q2h5UmRxR1BDdU9qN2JRekNKaGVOQTNhcnNwR1N6MWk4bGRZSlo4cUZCNkE?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-11",
+   "tags": [
+    "plant opening"
+   ],
+   "state": "IN",
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "0e376a576dc6",
+   "title": "Nissan to Spend $1.4 Billion on U.S. Plants for Hybrids and Body-on-Frame Vehicles",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVBiUlhxLVlCZTh0NTlWZW1MaHFwUE8xR1RCRTIySEN6M2ZjLXVMT1VxU3BTMFlZaFQ4WnIxbEQyd3NTY1VLdHBNblUxV1UxZFBTbHRDbFpuU1Zmbm1BVUNfcC1qXzlyTlFFaXJSS2RlWHR3OWY5cG16aHdDYzZKYy04T3Y?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-11",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2026-12-12"
   },
   {
    "id": "4d89f8c6e30b",
@@ -217,6 +364,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "e0149e2a67c7",
+   "title": "PsiQuantum and GlobalFoundries expand silicon photonics partnership",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUVXYXRsZkFaUVhNbGh3SVFNdUJFVjBwdzJaZ0I1X3dwSnVIWERkNElqUVB5N0tPMXBGVTc2NHBmZFZfa2lieXd0X0V0RXlTRFNBR0RnZXNETDhHc0lvekFQcE1Yai1PYlI3M1ljYkVGY08wMlhrcThYUlJhNWNIM2hVWkI0UDQzZV81SmJRd1lsNmNtSHhfVkdKMVdLZm1xb1VYVXljQ1RWVDVlVEZR?oc=5",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-10",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-12"
   },
   {
    "id": "3cda831af75c",
@@ -8464,104 +8622,6 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-10-26"
-  },
-  {
-   "id": "7b7b0db9b897",
-   "title": "Manufacturer breaks ground for Hagerstown-area plant",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWTNub3Y5SWZVWlJMNDNSb3JHa0VidGlXVXBUOHo2Zl9JZXVmSHR4NmdNWVc5OXZSS3diNDRtSFI1TC0wR19oejJCMFM3dUswNnp6YzIyOWFYRl82V3N6Q3pCQkc3ZFU1ZFZocHI5MWN4ZjBBODc5aExoMVN3Z3hKdVdkYjlkQjV1VGx1RlhQMV9YbUg5cEE?oc=5",
-   "source": "Maryland Daily Record",
-   "date": "2026-10-12",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "10e298bdf48b",
-   "title": "California plots jobs boom with first manufacturing facility of its kind in 50 years",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnlHNld0LVF0bjJaRlc4cmlDQklpSE54WHVYd0JSOU1Od2ZHbmFPbi01M09pempnN0ljSWF4UmhjMzIxUmtRc2x0bjREaExUM2l6WmNUNnd1OXBCWGxrTFZVdDlYSWEyZ2xnQ19oUTA5OXNWZHBqOEQ0Y1MxMWZZbXRmRnZkQUktTGoxZzZSYXphcTZCa3JRQzVqMkpEYUpoVzRUYm1EcWs?oc=5",
-   "source": "New York Post",
-   "date": "2026-10-12",
-   "tags": [],
-   "state": "CA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "a7788e0353e3",
-   "title": "One Equity Partners agrees $725m deal for DCC Energy’s Nexora tech division",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUk1Wm4weTJLOXdxTnFjckVpaVk3X1Y3M0t3ZVo1UjlTZ2ZLb0dkdG04LXFUamlZVDUxLTRGbTNMNV8td3FwTFVVYUtIa2h4RXkyOGhhSnV3QjBsYXN5TUljaV9sYW5jdGZsbGlaWThMWmdHZm0zR1BlcVRlZnZQb2thZVhoWlZVQUlHRXJoMmpKdzAxNF9DY2pwNmw?oc=5",
-   "source": "PE Hub",
-   "date": "2026-10-12",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "1ebff7f6e144",
-   "title": "Hovione’s Pharmaceutical Manufacturing Facility Expansion, New Jersey, US",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzN4TTd6cW40dkhndjFYRlNSb1U3YzdrTGljX0lfWWdsZnVvdGd4bDNLcEtpYXFoNXFqUkEyRGY2U3UwckdHUTdzYTdxZ2xiR1U4Z3QyaVN2cXVRd29PaXpJV2sxd05UWi0yVlBLSkI0bl9vSnhac05JN1Nxdmw5aEpxVWUtYjBjdFI1bW15ajZGR1BETG5mel9n?oc=5",
-   "source": "Pharmaceutical Technology",
-   "date": "2026-10-12",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "NJ",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "7c15d853533f",
-   "title": "GSK pledges $800M to add biologics production capabilities in Pennsylvania",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0RYZTdCYlBpdFpPdTRzN2lqWE0wd3dtanREU3NiaVhnQ1RpRVhndkxrZ0FYY1owRUVrYWZPQ05MbHdTV2o1SHJRdWc2c3RhVVVMYlEzSG9yNkx3SUJhNTB3VkhXeHRQdTdMVF9heVZBX0xtZWlhdzQzS3V0dnJCelVqaDZUTGNiODZXVVVYU0g2bGtPRW56WlJMeFdpc3ZvTTZRaTJPbkg5cms?oc=5",
-   "source": "BioSpace",
-   "date": "2026-10-12",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "7f08cd3ee32a",
-   "title": "GSK to invest $800M for new R&D, manufacturing hub in Pennsylvania",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdWhVVE9zNzNrTmlfU19kYXgyQmx2alRiTk5qZWVZdDBwODhZRFJnRkxaYUZTZ3ZfVVIybzI2VFNtajlBLVBHRlNvRGNnekVxdVl6aTZXOHZCcGFGU294N0c1Unpra3RMem5PTkFteVQ2dWZYQm9TVXRrYk5KSjBRaU9aSXlnRmxsNmNGTHB2YUs?oc=5",
-   "source": "Endpoints News",
-   "date": "2026-10-12",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "293a40ed6486",
-   "title": "Best ERP Software Vendors in 2026: Pricing & Features",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hdWFOaWktbUozRThsNGV0UGxTeEg3em95ZXpiZWxlc0M4bXpybG5HZGNId2lWazRjdmpCUW9idlYxX2loUVJZNHVYYi1QVTZ5aV9sNjdWekNXLVF0NTdHS2l3aw?oc=5",
-   "source": "TechRepublic",
-   "date": "2026-10-12",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "32c7dedea2ca",
-   "title": "13 arrested in connection with Roanoke County illicit spa investigation",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcU9TZTVoOHRtRlFneHVmdUtZamR0SDlOMzBpamZUVktuTUJzNkxMemUySEdGYmJ3c05fSzdCclBVeXFIbUJ0SnlQZnZNQndvUnRkbmszUTFUakFZRm1WcUpiZmVfd1dQUE9ZaXFaajM2SFJxaGk1anBnaUcxaWt1d2pFeVcwNEZRZWZSNWJrZXA0bS1zdHNhbk1LRnB1Uk5Pb3ZtNEotaWVPNU1xUVdQVHhLVzVaUQ?oc=5",
-   "source": "WSLS",
-   "date": "2026-10-12",
-   "tags": [],
-   "state": null,
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-29"
   }
  ]
 }

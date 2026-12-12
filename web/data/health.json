@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T04:47:43+00:00",
- "calls": 4623,
+ "generated": "2026-12-12T04:25:40+00:00",
+ "calls": 2712,
  "sources": [
   {
    "name": "Augury",
@@ -55,14 +55,14 @@
    "name": "Hudson River Trading",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 2,
+   "jobs": 1,
    "note": ""
   },
   {
    "name": "Bridgewater Associates",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 2,
+   "jobs": 1,
    "note": ""
   },
   {
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4840,
-   "note": "3,500 of 8,246 boards checked today, 1431 with matching jobs, 300 unreachable. harvest paused: 400 Client Error: Bad Request for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&showNumPages=true."
+   "jobs": 4814,
+   "note": "2,096 of 8,299 boards checked today, 1411 with matching jobs, 6 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=job-boards.greenhouse.io%2F%2A&output=json&fl=url&page=11."
   },
   {
    "name": "HN Who’s Hiring",
@@ -146,21 +146,21 @@
    "name": "News: groundbreaking facility jobs (Pennsylvania OR \"N",
    "kind": "signals",
    "status": "ok",
-   "jobs": 14,
+   "jobs": 13,
    "note": ""
   },
   {
    "name": "News: \"S/4HANA\" (migration OR \"go-live\" OR implementat",
    "kind": "signals",
    "status": "ok",
-   "jobs": 9,
+   "jobs": 10,
    "note": ""
   },
   {
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 16,
+   "jobs": 14,
    "note": ""
   },
   {
