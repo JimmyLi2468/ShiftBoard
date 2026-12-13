@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-12T04:25:40+00:00",
+ "generated": "2026-12-13T03:12:12+00:00",
  "items": [
+  {
+   "id": "5ee9975be489",
+   "title": "Startup Spotlight: Organizely grew out of software built to run a New Jersey keyboard factory",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ3Vmc2hBV0tEUm45SURKZGhzR1R4WkJxMEFkOXB2Y2hkWnFYMXNwTXpfWWFJTUZOaXpVNzRzRkROcTBrbG51bVhPdDZyZUdtUVdVdnVuazNrbjlBTU9BVlZYZC1DUmlFN3YyLXFreVBMWWVjLW82R0M5aVc2Y2hoN2lpbTc5anctb3RTWmJMcUd4cWtDY2lLd21uSEJtTkJ3RXJTZlBSdXJUWUM4ZVhMOG5R?oc=5",
+   "source": "RuntimeWire",
+   "date": "2026-12-12",
+   "tags": [],
+   "state": "NJ",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-13"
+  },
   {
    "id": "7c9eb5d05b05",
    "title": "Healthineers, Unhitched",
@@ -158,6 +169,17 @@
    "state": null,
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "a5fa872bc1d9",
+   "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-11",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-13"
   },
   {
    "id": "4d89f8c6e30b",
@@ -2073,6 +2095,17 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "379e85b6749f",
+   "title": "Elon Musk’s SpaceX, Tesla near blockbuster merger as Wall Street analyst says $500-a-share price could seal deal",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOHdXNnFjRWctcWdaTDFpcFVKQ1ZfS1p5eDRoX2FNM2N5WWhneDRHQlRQUkI4YUNYWkJiMV9YaU5GeHlOYzFNd096ZTh1MWpFbGZiSzcwSGg2MkFnT0N3ZmdWVERUbkNtLWRTbndrQng0dGs5WVNnUkdvaFZWLVJFV2RvdXo4WFJmXzc0UWlXRENCTjg5M1pkaF9qeGZHdy1jaFdFblpmRVNVZ3phb0JkNmdwTmJWbVVEZ09YSjd0bm9hZXJzTktMM01RODRtZTdJVTZFUEk1b1FBcTY0cnIwYkZ5bw?oc=5",
+   "source": "New York Post",
+   "date": "2026-11-30",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-13"
   },
   {
    "id": "86a50f8107ce",
@@ -4146,6 +4179,19 @@
    "state": "PA",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "bcfb134ade31",
+   "title": "BMW begins production of high-voltage EV batteries in South Carolina",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaHhwWmdpSUktNy1nUEQ1dWkxVXVkcGo5RmxCVlZvQWZ4dDdsSEFmRmVPalJEMWJVcVIzdUF1c1ZVUkNxb20ycWplLUc5YzFIVmlIVDZkWVY3YnVmb01mdW9tMjM3MGk1TG9fa0gwVkhZdE5YSDRZbkxISWVKc2lKV3FJNTNjTEdhME5rbG0zbHNsRXo4?oc=5",
+   "source": "EV Infrastructure News",
+   "date": "2026-11-16",
+   "tags": [
+    "plant opening"
+   ],
+   "state": "SC",
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2026-12-13"
   },
   {
    "id": "76d90593b8d7",
@@ -8378,250 +8424,6 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-10-24"
-  },
-  {
-   "id": "4cdda879863b",
-   "title": "GSK to invest $800M in Pennsylvania expansion",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVd1WF9LcmdQZFAtbktRM0J5TmR6YXk0WVBoZ2g5b1lKcmlvbEo1SDJfbWpZNHZnRmFfZ2lSSks5UGsyOHQ1UksyVW1zYi0yMjExSnp5RGlmcDRWMkNxV0tjQlpCdm9EU2tnQlRObmY4S01oQzZWQ1l4OHVEZDNSb2ZxZmZOTENOMUdwcjczR1FNVVdaYlNQcERJdWRrNFVjbGhXUmdoQTVqWllITGhLUVF2NA?oc=5",
-   "source": "Manufacturing Dive",
-   "date": "2026-10-13",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "29007efe5b34",
-   "title": "GSK Sets 2027 Construction Start for $800M Pennsylvania Buildout",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0ZkcVJ6b183amhaOEd0eF9mQXU0TUc0NmpNX1o5aG9JamFTV0Y2YU1kdzJfY24xMXQ1OC1aN0JFR0thcEVDcVFNY0J0RUNXRW90YVJPZFVyWWNXRVRmWlVMOE1kRUVBSWlpSmhPV3hBVDVNcUpsOUkwdG0xUk54OVQ4a1lHQmx4aTd1Q1pzVjVheldCcEVLdDZrcE1NUVE?oc=5",
-   "source": "Engineering News-Record",
-   "date": "2026-10-13",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "072f8a795c6e",
-   "title": "Kerry Group Opens Pennsylvania Coffee Plant",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdU9mX1RPblhHTkNuMk5PbWVxbUpsRkZKVy0td1ZMTU56Yjk4d0JWOW1WV3U1RFFEYkg2SjRNRTJHU1l3N2tmMWtKVzk1QmdDVGJJZ3lsY3oxdVhDdXhVQWtXN2NJTzNWVE81S3JVaFhtMElFSVpNdWtJdl83eU9vM3ZLZVJkUjhnVzdZSVJXWHpIUjd2ZmF5OEZyVlBTV3RfS0E?oc=5",
-   "source": "Food Manufacturing",
-   "date": "2026-10-13",
-   "tags": [
-    "plant opening"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "8bf5390c3ec0",
-   "title": "New Jersey Community Capital backs Lassonde’s $195M plant",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JeUN1ZzdfRDhtbVNNUldyc1FKMWt0allSbXhlb1NYdE9jNUg1QWR4X0hxNFdwRTFaaEQtWngtVGxYcVA1NEtjNlo3MU5hRXhfbm9nenJrZF9waC1VQmNVLW1ibUNyaHVqNWpqRkZn?oc=5",
-   "source": "NJBIZ",
-   "date": "2026-10-13",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "NJ",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "989d6aa6487a",
-   "title": "GSK Announces Drug Manufacturing Expansion In Pennsylvania",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHZTZmY0VTR2WkVuM3EtUlhpa043M2Y4a08zcC1mUWxnblQyME5OeHhyNTJ0Wm9tLUtFY2FKeDNqQW44cnNmX0RpZnduck90TTBZSDRBLWp2dEs0ellVSUFRUjBBWFl2NHc2NDBBVElsaUZsR3h5V3dvNGJDcVRfbEt5WGxtaHNiOG45dHl3MV9iUjByb0VldHl3V0k2Z29fTXpZUDFLTQ?oc=5",
-   "source": "Pharmaceutical Online",
-   "date": "2026-10-13",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "93daec9fe46b",
-   "title": "Hartland manufacturer targets defense, aerospace customers with acquisition",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGFoRVJJUTRiX3V6U0QyYndZX2ZVRzdSZ05mQmdndjBnN3RCTE9JMkV6Y0tfTEt2RmVla1hfOU1qaXFadHVDQWVOSDZmRWZZRTg3dXNRMVZfWDhCXzJBUzFrbFZfWFB4OU1YcUMzcmhoRlVSVnFiR295MmYxOVlVT3BBYmdGdEVaOWxZOGl5UlI4LUNmNHZZ?oc=5",
-   "source": "The Business Journals",
-   "date": "2026-10-13",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "9e26a19f78c7",
-   "title": "GSK commits $800M to Pennsylvania biomanufacturing expansion",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdTI4VTlIM3NlZXJJZ1pYZ1ZHdUlKbnAyU1VPN1NWOGNsamZfMV80WWFTTGFxVUhadUNrMjBHZUQ2X1ZzYkwzN2xOa3B2Z21EVElPV1UteHdoREdIMTNCMUdHdnNqc1BudlNZS2MxS24zQVpxeVFfSUhBVXdjTlBtMnF5Z2U2TEdqNXBoTzZYQ0lzS3BtMnNuQW1lc3E?oc=5",
-   "source": "https://megaproject.com/",
-   "date": "2026-10-13",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "201f07f7c8bf",
-   "title": "Nokia Is Selling Its Private 5G Business. Is It the Right Move?",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2NtTFMxemlRR2ZtSXg4S2V0UVdESEI0VW9CSGZZaXlqUERQaGFIeDlRbHl0R2NrZTZMWThHU1p6SGpNYnlleEZxY1JVaFE4LWNwT0l3c1IyVEtzdzZJMm5Za1czbW5uUTV5a3laLS1qNEJncG5teDdoSks0dkV0MWtRVEhJdw?oc=5",
-   "source": "Sebastian Barros Newsletter",
-   "date": "2026-10-13",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "d8f7e8fe57cd",
-   "title": "Nokia to sell ECE private 5G unit to private equity firm Aurelius",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVZyaF9WMy1fUXJnN3c2RElITUs0NGxKMHp1Y01kY1lPWUt0VGVSX0wtdDVjTFd1VDZObWpLSVViYlJTOHVCOXhvRkNYZmN6aFlWVjJtcHp4LXh6cUhpODRVYzZYbktEQmdXUkMycmxkRHZLQmxzam9MbTNzTFlKcVFDOXNwbWVITW9xcVJSQ1RLbWdNc2tESGJDMVo1ZTFHVFRvY0J5ajhrVEdpQUE?oc=5",
-   "source": "RCR Wireless News",
-   "date": "2026-10-13",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "bf699cc12a72",
-   "title": "Nokia offloads private wireless unit to PE firm",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWl9QVzYzdjZfYVA5QnRmSmp5enhnLVJhNXZuNlJzZGFGVFZwZG1vQnZGQi14NTVnT0NGWmRaMjBEU3JWOFZuWU9TcFNzR2xSandzMHRpUDVOMDRZWTZ1dTBETDdmUUxXbkxPVjZmWXNFRThQR3gtYmJZQkhlT3pnejZJZGI1UmRENzFnUFExWWhNRmZKUjlQU1BmX3NUNC1tVnZudHRIYnTSAa4BQVVfeXFMTkhfekViWDc5RVJRWXhZWHVqOE1hTWotOUF4RURKQmdIZWJxQUZuTi1hM1hCUWlpU0Rsa1NQU2NJdHAxdTh6ZzVqZDVQTG4zaUQzN3JHM2hRRm9RR1UwNVJDSUl6emJQejRmS3JSRzRxeW5YbWwwWUkyZzU0M1hNUXBfWE9adnJnS1FzT3RkQU1IbW1EQ2UtVjY0R1AzMDJYT0QwYWt2U2g1V0NSZWdB?oc=5",
-   "source": "TelecomTV",
-   "date": "2026-10-13",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "513215fee913",
-   "title": "CVC leads Montagu’s latest ~$500m single-asset fund",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGVZVGhXdldjRzh6SlVHNHpGUzFXR2xtTW5vQ1pBeXBUR21YU1g4aHllWnBaMkNMZ2RSUnMzV0JCd1pEUGxKb2I5RkItTHlLbWd4cFJ3VGlvTlRCbUtsaU5vRVU4V2dObVp3ZnllQ25OOU1ISUJ3RnVBZ0lIU0hsamtvLWIzN0J5S2RERHBtRzVSZG8?oc=5",
-   "source": "PEI Secondaries Investor",
-   "date": "2026-10-13",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "d899f7abec83",
-   "title": "ORS Nasco Acquires Techniweld & PowerWeld and Three Essendant Brands",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRTNicEYxUlJhMEFGV0ZlcDBSMHR0TkZhUVVLOThxdnpoN1JuRXdVdWlwcUZYWTgyT3lBdEdUblEwa292ZlpzNmRJT3FLRnBTZ29rZHJfbWowZzBOREtscHpXVjVveGFhT3BQZ25uaWFSQWEyTjkxSl9tdU5QZE83X3RlaGtDRWVZc3JBdTNWYkRnbnR3Nk1uRHlLZXpYNmxxYkdMcktsX0xDak1Jc2ZyUm5xUzhYV1R0bUdYNXUzcko?oc=5",
-   "source": "Business Wire",
-   "date": "2026-10-13",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "6f1cc912277e",
-   "title": "Aurelius to acquire Nokia’s Enterprise Campus Edge business in carve-out",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmlOcXZCQUNLUFpoWkpMdzFYV0ctZkoxd1dHcTE5Z0cwRkV4SW1Ud2gwWGdaQ1pBdHlWaHhQTFV2RWtHcWY1T3M3UmVrVUlSdFhvRkdIWGx6MTdrektwa1FxeUxDV011cXdVRTRsUXdsOUFFZmYweWhqUXZ6VzZnUHFIT3VQVEZXRTcyeWt2anFQYVZLTTdlUjRR?oc=5",
-   "source": "PE Hub",
-   "date": "2026-10-13",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "7971cdf10486",
-   "title": "Aurelius eyes industrial AI with Nokia’s Enterprise Campus Edge carve-out; Riverside’s Dastex makes seventh add-on",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb0V6SGx4bHFCdnNZNFVrcTZrQ0FsZFBjR0JMMnFVaFFDdG1sRXg2NjNlTFdtODA2MXp0aC1SRVh2c1BzRnI3Sy1VN3hMc2U2d2E2ZzQ2Z1BiTWtmcXBwUHhPX3NvSlpLbG90RVM1NlMyTnlnanlEZkUtT0d2MDdLSFpFbmFJdDY0RTJON193UFpqQm9XZFc2bk1zYU5Hd3YtUFh3enJpOV9BX0VOS2tpVDJXbVFjQmJsVVVYRDh6cHpqWTFYeVpTUnRQaHZqYkN5TGEzZnF1Xy11WGVaQUt4STU1OE1UWldaWlln?oc=5",
-   "source": "PEI Private Equity",
-   "date": "2026-10-13",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-22"
-  },
-  {
-   "id": "eeb6c16d63a2",
-   "title": "Nokia exits enterprise campus edge business in asset sale to Aurelius",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcGFndnVNYnNBcGdLbEotZDdJOTBoWEtqLWpfb2N2S2htR3k0NExyTTM0cnF3VGJnU08wNG1jS3U0S2RVaElRblR2OGd3Y0xIUGtmZEVKWHlGQ1k3bzB4QzBvVFY5THpwYjZvcWR0bTNtcU85RjROdVhSM2FLd3lRQV9xRFkyc2h4dHViWUNJWGduODdVYUpYU2J2UVJqcC04aVdUU3ZRMndKZkM2R2pTNHFn?oc=5",
-   "source": "Telecompaper",
-   "date": "2026-10-13",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-22"
-  },
-  {
-   "id": "3db3757d51da",
-   "title": "Wallbox debuts on the New York Stock Exchange in alliance with Kensington Capital",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZHBLMmRObk5fd2JEcE52bW45OUZ4QVJKQ1ZUYzJRRkdSTzMyXzNDWXZvRmc5NkxHWnAxSk04UU5qNmQzc0YtM1dGZ2VNUjJXMzJrZGdCZUdrTjQ4S0Q4clp4dVhMa2hTRmNIRTRuSDB6TjVVU015b0daQXBhdTd3NU5RM1JSZ1lVN0RhMkdoWE1EVEZPZ2JTQkQtN3d5VURxU1hMZ21TU3V1VzF5ZGhwM09NX2RFQlVEaE5haHJaN3dCTXM?oc=5",
-   "source": "The New Barcelona Post",
-   "date": "2026-10-13",
-   "tags": [],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "467c573b4efc",
-   "title": "Pymatuning Wildlife Management Area",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3doR1lUWTZJSTZWbjBXWElOb3RvblJLUk9QUW1BVW1mTklHOFcwbVdYelotUGU3QkhFWFVoT01Qc2JhNVRaZEgwSlNSQi16NFJ6SDI0NF94MlE2U3poTDJRMHZqNGpSWHI4eEpHQ2FhUFNBVDJGbjM4a0s4ZHo4QzhiaEVHN1ZGR1BsdlpUYlMzSUM4alRKbmtiOUQxSVlVMXo1WnJwbjhFMGFuUjlDRGJTdkdzVk0?oc=5",
-   "source": "Commonwealth of Pennsylvania (.gov)",
-   "date": "2026-10-13",
-   "tags": [],
-   "state": null,
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "29d16eb7af7b",
-   "title": "Wynnchurch’s ORS Nasco strikes deals for Techniweld and Sycamore-backed Essendant brands",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYkFHWFEzcUxMelQ3eFpwbk9kQ1NMTWxfVXYyeWVXUjVkdTgzeHUyRnpjRV9KcU1oNVdKTUNpSnQzR1JtZ093UF8xYjZVU3AydlEtNnQ1dE1MVnFXUWRnLWJ1dVBwQklVNURQTVRUU1lQdmpNNS1GLUFmcGtQYjZTV0pOWGZFTkF5WjllQW13bjRyNnQzZlBOak4tOFpJQUM0dXI2LTJPU2szWmR3TW1Wa3ZraDNTalFkX1J0NmhKOEotMDZhVWw2S2EyYw?oc=5",
-   "source": "PEI Private Equity",
-   "date": "2026-10-13",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "9af01dd2c1f3",
-   "title": "Germany’s Independents Carve Out a Niche Against U.S. Rivals",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU01qQThpX0UyQWFxb210RUV2R280djA3WXJVeHhhakFWbHprbHBxd2xIOWRMSFFlSnNzTjZsUE5QMVhMZXl3clQ2YUVnVFhqYi1WWERCdGV2RmhpX1k4NFBjOEJkYndIQktReGpLV3dDcUkzRFd4c3N2QWVuQ0I1QmxydGJjcWtDSmF6RmUteG1Ra1ZTak9FYV96YWFpMTVIVDYyWVIyQ1hSN1hSemh3WQ?oc=5",
-   "source": "Law.com",
-   "date": "2026-10-13",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-25"
-  },
-  {
-   "id": "61cab07ae55e",
-   "title": "The Billionaire Option",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14VVlRTHBNdmhBVlU4dW95NnJxTUlNUVh3RHNSXzNobkRzS2tSeGFiZ3Mtbm5neUxnalR3M2dnNU5fU1p6STlFNUJRNlVfQ1l1WC1jdmNPQzVJRzFDNlE?oc=5",
-   "source": "The Lever",
-   "date": "2026-10-13",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-26"
   }
  ]
 }

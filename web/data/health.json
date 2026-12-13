@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T04:25:40+00:00",
- "calls": 2712,
+ "generated": "2026-12-13T03:12:12+00:00",
+ "calls": 4726,
  "sources": [
   {
    "name": "Augury",
@@ -34,7 +34,7 @@
    "name": "Formlabs",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 18,
+   "jobs": 17,
    "note": ""
   },
   {
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4814,
-   "note": "2,096 of 8,299 boards checked today, 1411 with matching jobs, 6 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=job-boards.greenhouse.io%2F%2A&output=json&fl=url&page=11."
+   "jobs": 4857,
+   "note": "4,000 of 8,857 boards checked today, 1454 with matching jobs, 90 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=job-boards.greenhouse.io%2F%2A&output=json&fl=url&page=21."
   },
   {
    "name": "HN Who’s Hiring",
@@ -139,35 +139,35 @@
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 62,
+   "jobs": 63,
    "note": ""
   },
   {
    "name": "News: groundbreaking facility jobs (Pennsylvania OR \"N",
    "kind": "signals",
    "status": "ok",
-   "jobs": 13,
+   "jobs": 12,
    "note": ""
   },
   {
    "name": "News: \"S/4HANA\" (migration OR \"go-live\" OR implementat",
    "kind": "signals",
    "status": "ok",
-   "jobs": 10,
+   "jobs": 9,
    "note": ""
   },
   {
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 14,
+   "jobs": 11,
    "note": ""
   },
   {
    "name": "News: plant \"begins production\" (Pennsylvania OR \"New ",
    "kind": "signals",
    "status": "ok",
-   "jobs": 9,
+   "jobs": 10,
    "note": ""
   }
  ]
