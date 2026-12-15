@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T02:47:11+00:00",
- "calls": 3756,
+ "generated": "2026-12-15T08:55:35+00:00",
+ "calls": 4193,
  "sources": [
   {
    "name": "Augury",
@@ -48,7 +48,7 @@
    "name": "Xometry",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 15,
+   "jobs": 19,
    "note": ""
   },
   {
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4696,
-   "note": "2,896 of 8,857 boards checked today, 1440 with matching jobs, 11 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=job-boards.greenhouse.io%2F%2A&output=json&fl=url&page=21."
+   "jobs": 4711,
+   "note": "3,566 of 8,901 boards checked today, 1428 with matching jobs, 82 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&showNumPages=true."
   },
   {
    "name": "HN Who’s Hiring",
@@ -139,14 +139,14 @@
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 64,
+   "jobs": 60,
    "note": ""
   },
   {
    "name": "News: groundbreaking facility jobs (Pennsylvania OR \"N",
    "kind": "signals",
    "status": "ok",
-   "jobs": 11,
+   "jobs": 7,
    "note": ""
   },
   {
@@ -160,14 +160,14 @@
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 13,
+   "jobs": 15,
    "note": ""
   },
   {
    "name": "News: plant \"begins production\" (Pennsylvania OR \"New ",
    "kind": "signals",
    "status": "ok",
-   "jobs": 9,
+   "jobs": 4,
    "note": ""
   }
  ]

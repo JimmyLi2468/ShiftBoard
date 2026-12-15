@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:47:11+00:00",
+ "generated": "2026-12-15T08:55:35+00:00",
  "items": [
   {
    "id": "edfd6e1fd7f2",
@@ -11,6 +11,139 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "0fabffe21c16",
+   "title": "OPINION: Why New Jersey needs the NESE natural gas pipeline",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yaGtxXzVCZHFUeGlrbG8yN3B1ZkkxU0ZjWlVNdEZiVFUyRWUtNmJKeEpPUkJGb05GZEMxVkpYWXlWQkt6Tm5NNFE1My1SZkt1ZGhLdi1YV3Z0cklFbDRoQmRaM3VGNnNybGVaU21OUlo2QUE1dWxZ?oc=5",
+   "source": "NJBIZ",
+   "date": "2026-12-14",
+   "tags": [],
+   "state": "NJ",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "5d58c0fcd7c8",
+   "title": "Retal eyes second North American plant as US operation marks 10 years",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUozRHVBdEtrd0dzY3lsZG5ubVJhb2M3UFcyMzcyQkZKTkVrZnBXMHlQU2dpRVZmT0VFQlRGYnZJRDI5MmxaS2ZHeVZRVDR5XzFkMWJqVi1DOGI1cDJIdk9uVE9ieGl3UWZ1SEs1ejZtUVhUNEFpMzlkT0VvWTVzUXFVUnE0a1dCeF9CX2pmQndkeTVrbkJ1VFI5YS1vdXRwcjZKY3JIeVUxRUNU?oc=5",
+   "source": "Plastics News",
+   "date": "2026-12-14",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "adabcf840063",
+   "title": "Telit Cinterion Opens U.S. Manufacturing Operation in Pennsylvania to Strengthen Domestic IoT Production",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOY0ROOUlwQ0xHVDZ4cy1LRmNUNEFIWDJ6NlBZZ1VYN19kOUJ5RzM2cjdKNmhQdnRYQlNkME1ENkJySTJ0dlBvRUxVM1NvamczNmJmX2pqX2c0MW1hRHptMDBQaXRoUkI5TGVyTnRDTkc4RTB3MmFJNkhhVG9ZQlJkRExzdWR4WDJSLTJWQzBrQ0Fzalk2RVc3eTJHRTZlMnhXQ0dkNjFxR1B3d192RTVCbUdfV2dZLXFkNVRpMWhldUN2aWFsa3ZKM1ljWE9Zc2ZRSEFXQVZDQTdQbEJIRFpJZ1VJZmNVWXpMVHB1Umx4MkM3aDdQSDVZ?oc=5",
+   "source": "The Fast Mode",
+   "date": "2026-12-14",
+   "tags": [
+    "plant opening"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "084fad2197fe",
+   "title": "A new factory in Bucks County is the first step in a plan to move the Internet of Things production back to the U.S.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWnROZFByNExGZVdfNUNLX1c1aUY1dHBqVVZUYVd0YzZtdER6QzMwNUUwNjhjVnpoOU44VDhyc2xZNW5CVExzZFE3OEpuajRzd2dER3ZJa0VDVnBKWXpuVVhaM0ZldGNlekI4UEM2V1MwUjdQV1lZTm1VZ3dpSE9yVlJ3aXRzb0pZdklQanNLSkk3Vm8?oc=5",
+   "source": "Inquirer.com",
+   "date": "2026-12-14",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "afbd0a3dd8f9",
+   "title": "Weekly Recap: SK hynix invests over $4 billion in Indiana facility and plans first Japan plant",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGJFTVZMdGhIY0ZhanJSVjVqa1ptZ1N0ZU53ZnJBbmdvNm9BWU9MRzFQSzZTOVJoZlZsNWdXbVU5eW9EU2VtQXc2NUJCWjZaN2p1RlEyTmRHMXVzYnRuaUxZaXZMVFE1QXlaZS1CRnl6RFJGZ1M2S0hJZ0c2UGV1azZGVG9xcTVvcUFNbUtkc3JLRVNYQkYxX015ZWlKTWYtRnpkanhseS01ZDNaczNVMXRlR2xvc1ZweTR1cU1SOFdVNVlfY0NHV3g2Q0dtR3pJZTV4UjlWdkd2TjJ6b25ET2FWcThiNnBGT1E?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-14",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "IN",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "9a884b55c7a5",
+   "title": "Telit Cinterion Celebrates Opening of U.S. Manufacturing Operation in Bristol, Pennsylvania",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUFVDeHpRdkJzWmhBMnhkZF9wSTFfdXh4dWVyWGRfQTdobjMwY2x6V0U4T3JRdmFZVFYxbUtnc01zQ3RoOGt4eDh5RlhTWlpvRDVEZ1dxczBDY1UtZHBnRUhMc0J6SFFOSl90Z3luRld0bWdfRjQzQlhLS2xycnA4aUdCV0dSWTFhc1hfTXBrQnBTUmN6OFF6T0ZKZENSYU80Tk1qYW1iQUR5RnJpR0tSRVlrOEFKOTJhMVAtQjFNc1FXZUNSMlVrNXNlRmRlOUVWNjkzSTBtRE95RHFV?oc=5",
+   "source": "PR Newswire",
+   "date": "2026-12-14",
+   "tags": [
+    "plant opening"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "56455c3067c3",
+   "title": "Dollhouse shop move, shipbuilding training center among CT projects to watch",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLXlqck1xU2pQSm5idFpySno4SEJPVkNHZkNwN293Ry1OMTUyZHVoV3N0Z2hYN1ZEeHFlc0c2SmJmUGN3QzM4YWJsOUVIcUQwUGcwUFQ2NjNXMS03QWhHVkt4N01yLW9RTzdyNWFUNDFTUnBldF9adkphVmNvd2xHUWRKVGpkSVNadlZ6QW1jajFaSHZzUDljY1FFYVk?oc=5",
+   "source": "CT Insider",
+   "date": "2026-12-14",
+   "tags": [],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "8bbca7bc38e7",
+   "title": "Why end of support is the worst reason to move to S/4HANA",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1lYZERiVmk0T1hRWDNpcG5CblM0Tl9wT19HZjE1YUlRQ1JxTEV6bXRVT0l0Qk8xU3RyTXdCcWE4U3Q2anhIVnp5TFhuekUxeTFuYmd3WWZEMUZZcVZ4LVZBWERVdG1FQUVTUUEwS0hraTAyTVlsQkpId0ZDWXVqQVBjYlV0MEdaMFU5SEUtaml0clRfY3IyaE9MeTVzU3E4QXNxaXltNA?oc=5",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-14",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "d7850fb591d5",
+   "title": "Bucking the trend - CLAAS Sales Rise 8% in 2026",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRk9FaHBPU3BQTXJyR1cwRHp5TEUwdFpiUXU4T2xIZVNCaTdON0NqOVNmb2hHX09LWWxSelA0VnUxQXFnSy10UXpZcUNWeXdxZGZJT3I3SlBJYXp0S2R2a1N6bFdVbkVfajJRbHByeXo2TEU1UnFzYURsZjY0OXV4eWVxSGJFQlB1U2otUUlTcXVsRFBrTlc4?oc=5",
+   "source": "Farms.com",
+   "date": "2026-12-14",
+   "tags": [],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "c30f8e598682",
+   "title": "DL carves out Cariflex business ahead of proposed sale",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkVDZnpSU0RNUXBwR1o3eVBGMEZsNDRkUVFjNkRrYzFnYkwwQ0hyRW92N2Q1R3Bad3BMRmdQc053X29sdU5KRHpxQ21NTWo5NjVVaTZHNXJaV0xiRF8xa2RFMloxOU5QaUlod1kxWkxZRzN3Y0FVektkclZTLVFSZlRsZ2k4ZzBuTzlJc1dRYS1Tc2N3NzBlV205b01HMXZkWTdKR3JiQ0NZM01yWXNv?oc=5",
+   "source": "European Rubber Journal",
+   "date": "2026-12-14",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "f187d017dc16",
+   "title": "4D Capital Partners Acquires UK Kitchen Maker Paula Rosa Manhattan",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWlRS3IyNXNOalFqYXQ0QnMzRFBzcnpQeWdTTWlQOU5tLTZobTJQLXdvN3dzNDFtbXc3aW5kSjZYVVhMTEJWUEEzOXNJM3hSS3BwOTFSZGtsYzgzd2xWLVpNRS1ULU54aVY4T1pWWDhZLXN3TWp3QlRWN2ZDd0RLX2FOTUo3UU1mVC1ZT1JKWQ?oc=5",
+   "source": "Pulse 2.0",
+   "date": "2026-12-14",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "ff7557189596",
@@ -279,6 +412,17 @@
    "first_seen": "2026-12-14"
   },
   {
+   "id": "9dc6e2e7bc3a",
+   "title": "M&A trends in industrial manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2daRE1saHRLTUdod2dmejdWOEg5YnVKbDJkbUctZEdtNHktYW00QnE0aFFCVy14aFdVRXJfLW04OE9sYXJNNjd2amhLcXdGbUt5U1UydkpkY3g5cUxBZXg4SUdmX1NQOWZnUmtSN3JKTHF4UDBBY1lWSkdiX3dsQm52UExHa1RQTHpxek5ybzh1aDg?oc=5",
+   "source": "kpmg.com",
+   "date": "2026-12-11",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "4d89f8c6e30b",
    "title": "State Invests to Boost Business Growth, Several Regional Firms Benefit",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbVQtbHZRMWw3OC1YT3VvdGV4WWVMUXJqSFBfVmQ3S1FNdGZyc2hhbkN2blB0dEM5dlZ0MFdKZ2xTWUZqWGkyYmtoNnIwc2RfY3A3NlVjamhDSUttelJuMDBtZThHeXdYODZERGt2REw4WWFQV3JrTlFwb3VNVll3VVI3MmRHYURhZzFVc1hmNFpfai1iUDN3U2dSc0YxOW9QTnlyeTNWRlB6ZndHME9TMUdfenI3VTFacmR2SDE3ajJHaDBsS2VXaQ?oc=5",
@@ -505,6 +649,17 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "f1cfdce02d2c",
+   "title": "Pennsylvania’s Snack Food Scene",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4ya2JXS2NzaFJkazFRZjNzZDJiWHpsREFZeVVKZXF6V3Z5eEVnaUxKdWpkMTl5Uk1WRzdiVWFFVG1ic0hMOXE2WG5ZcEJNSzJLU2RuckxmWGJsY1psb1NNQVlibDJWSEhrakhGRDdkNkc?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-10",
+   "tags": [],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "3cda831af75c",
@@ -8173,162 +8328,6 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-10-29"
-  },
-  {
-   "id": "483c14be85ba",
-   "title": "GlobalFoundries to open 2 new chip plants in New York with $21 billion in financing from Japan",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUW1hLURrWWJIdXQyR0hBRXIwZHRia3lqRkVCZU5mcnJPZzU1UTZuY0FjWFhVVmZ5bklId2MxbG5kWWs2NW1YOUdxZzc2WmJwM0NoN3ZKNTduMUZMeHJMV0stRTZNTnVxSjBIZGhhQzI1bU5jVkp5NThjdzUzRFJkNlNRZkFIdko4Q2xBUEhwekdEWGZtTVhRVDV3MmtEYWNERjlEUmRuZktoNmZBRml4ZnRtb09za0ZzQVlkN2NUVnlmdDVNMy1RNFlYNEN1MEJFQTdnXy0zOFVCRDdaaUE?oc=5",
-   "source": "The Washington Post",
-   "date": "2026-10-15",
-   "tags": [
-    "plant announcement",
-    "plant opening"
-   ],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "6bbb9d54d4ed",
-   "title": "EXCLUSIVE: SK Hynix conditions new US factory on more US chip equipment exports to China, sources say",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZExZLWRBZUo2NlJPaFhzSWxERFdkcGl1bklYWTFfQ1NrRG01WWtmQjhlT3g5OEtvT3c2SjNlbHVlcEhVelBtVk5RVHR2ckU4VFZTV1J1S3ZpOENaT1dibXQ3cXdsbFd3Rk43N1lFWEZBVC00NFJiSlU5TlpEbEVsWi1RakhQYmpwN2xlMGRlakZqdFRnaEJpQkZaRllTMFVhbUJmaWt3d2NRclJvRFZ1VG5jNWpSZ2dWZ3l1bEhHUnBWajR4YVB6S3hEamlMMzA?oc=5",
-   "source": "Reuters",
-   "date": "2026-10-15",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "81900b1f955f",
-   "title": "GlobalFoundries Gets $21 Billion for Plants in US-Japan Deal",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjVRRUNUa1ctS3lwQVQyTzFTLWFpZnFhTXUxUHhwQzk2Q21TN2h5cGN3aktQTXpsUVlpN1JnU09sWmNpdUpFOTBQQkZGeGRZbm1CajhiajZDNGl0NW81VUtHT2FQdnRycWVLTzhvWWpGcThGblR2NVgtaHNIZTFGTV92X25GR240UTZfQWtaSElMTjk3elFnZHB0bmRjUWd2TXV6Tk01cDZuSkZFeXlYS2dtdw?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-10-15",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "f783ab526e96",
-   "title": "GlobalFoundries to run New York semiconductor fabs under US-Japan initiative",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSXd2MmlKLXlXZTY5dWk2M2xhZ09HZmVsYnRiaTRXdV83Vy00SzZkbkxlbkJXbkZhQWM1VXhtWGNuSkRfeUVTaTl4eGpuNzhnWmtYaDM2cmpjNk1jQlhqbG1PUFV0SE9ZNzRmREVDY0pDZV9SU0QzYkhTQVg2di15dzdBS2Q3Z3JQMGJCeWpIZk5YN0V0RE5kVU5QYk45djJFQXFBZ2JNVEZVYzFfaWx2NWxQXzltUGthc0RvMnlYMA?oc=5",
-   "source": "New Electronics",
-   "date": "2026-10-15",
-   "tags": [],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "fe39091baa3c",
-   "title": "Japanese Government to Invest Up to ¥3.3 Trillion in New York State Semiconductor Plant — Third Round of U.S. Investment",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qX29UVEs3UDZVMk5vOUloQVFXTFFvdVN5NjdLS2Q3N3RVek1lS2lGWjRubEhkLXdaTm9OUGpKMkRIRlIwU1psM0JDRVlVSG1SSG9YWTV5bzg0RVVKb2UyanBWaFdwMzJiNDloMFAxemVOQ1RGRmc?oc=5",
-   "source": "BigGo Finance",
-   "date": "2026-10-15",
-   "tags": [],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "ba78e4fc09fb",
-   "title": "Vetagro Opens First U.S. Manufacturing Facility in Easton, Maryland",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjlBLVJXQUNPdXcwY2ZDWnkxWFJLNWdBcEVvclJtT0JQVWVGUDdVNUhEZW1yekpEdWdmdk13Sm9lRXo2OGJ6aW5TYndFb1I5bTBXODBLcWVVMVp1dkQ4d2Vfb1Q5b2ViSGlUV0tLckJhRk51RndEaW5aa21iaDNIQUM3S18yWndLTDl4S1NENmRWdGNWdTZVRnh4TkcwdWc0ME5nb0lvTQ?oc=5",
-   "source": "citybiz",
-   "date": "2026-10-15",
-   "tags": [
-    "plant opening"
-   ],
-   "state": "MD",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "ea7a7e0911b8",
-   "title": "Trump drives New York chip buildout as Japan funds Malta plants - CHOSUNBIZ",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGxFTmtDb2htdUVqTkpUdnNzYXhqYS1sVFN3QS1ieGtNLU84UE1Zd1ItUmpDZ0hqRHozRk1TcVNRd2I5RDlOWDFsSngwZS1Oa25QM1VUQ1YtSjJuU0ZxSzlQb001RzBVUVNaTXVSVXhMTGlPLWNLRnFISk9Od0NsdEd6V05mWXNB0gGcAUFVX3lxTFB4UklTeHpqWmwxcEhxNUI3V1hzZGJ6LVBIWE1adkpNQ3pvUkFLM0RVYmxUQzliTG1tTGNVLVhoNUNVS210eDBUUWZaTGcyX1ZMa19UQzFTZkVITnNQUThxeGpDYlAxeTNWZXR0UEJsZ3JRU2szby1PM3ZoRHdFM19VRFd0RWFCaXIzWndDNzlNZ2VycDFKcFNET0czQQ?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-10-15",
-   "tags": [],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "a8225275e12b",
-   "title": "GlobalFoundries to build two chip plants in New York with up to $21b Japanese investment",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVBnM3NZcWgybG5qNzkxdzdDeEJPYVZrYjFnVmlDTFlzU1pGZXltTXBmemtVSU5hVHVpLVpRNFpSTkdpVUdhbUdGai16S3B5THF5OUdmQjFUSzA0cEh2cS11QXNmalZFRlhVcXZhUEttdFNvb2hCR0paZlZfeGRCbUZ4dmRLZDh3RDFwc1VYQUtGTlJEb0FaaHVSc1VHNXFaY1pwVThMR3ZzNmctdmpGcWZzX2tvQUFXeXE2SjA1bU80SGtsZnc?oc=5",
-   "source": "United News of Bangladesh",
-   "date": "2026-10-15",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "b402150027bd",
-   "title": "PE Weekly: M&A Roundup Oct. 9-15",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kZDRReDlXS2dsX0JFLUh5czg2YUVvbEVINWRwbk1rZ0lxVHNfYjNiVHgtSmp6WFZXRkw5RURGcUxSYWhCbGNwZ0FYa25TZWtRUm82R2hVb0szMkFOUGh2UEhRUEg?oc=5",
-   "source": "ACG Insights",
-   "date": "2026-10-15",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "3d98b158bfde",
-   "title": "26North to Acquire MEI Industrial Solutions, a Leading Provider of Critical Equipment Services for Data Centers and Advanced Manufacturing",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd1NOaVBoMzBGODBnOEg4UVlfUWdNcTIxdG9udHlwRWUzWGM0U0ZXR2UxdTJ2ZnJ1WFlodERoOGpST1NqRFJUX3E1U3hoVEdtRkR4WkRKZnVJbVByM1FlY2I1QnBfU0FlUkZ4dV9nazlfWlphbjZEVzFfZzRSazdEMUxmSlc1WXZYTVRxTkpydUltXzJJUm93NndOeUNlblV0ZnZVS250c3ZpUlZGQlk5TWlXOEU0X1U?oc=5",
-   "source": "Carroll County Mirror-Democrat",
-   "date": "2026-10-15",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "d38e44152b3b",
-   "title": "'Cambrian Explosion': Freshfields Partners Discuss Spinning Out AI Business, Market Reacts",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd0hNSXdSOFg5Nm5TWGlYN2RmVm9TbWlad2VNTFRNbTl4RzhPS0JpazYtbWFqT3lJZ2RoUGRKOURDUjIyVTVWX3dRNHhLWllpLTZwbW9VLUlHR0ZzYVl2NGs4aklMRERpMHZOdjgyTEdycG9uWl9MRDM2ZU5kTmM4STByTkpHTmEyblFmanVUak9VOG9XbFVUNERfeEtZcFZJTnJJaEhJQVJjUDhDZHh3MHRmb3M3Q1RPakx0MHlJcE84bUJ6NEJXbnVPNXIzczAyUkNQaC1udw?oc=5",
-   "source": "Law.com",
-   "date": "2026-10-15",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "96318851f4d0",
-   "title": "GSK Plans $800M Biopharma Manufacturing Hub in Pennsylvania",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGFYdW5WSTNDeUJSXzRhcDVVUjlJLUFraHpzbzA1WFo2NWIyeUV1NEpha0tXR3p6ZjZKRFFEU3BiZjE4Z1Z5ZUpVV2oxckpHeTE0V2dEcWw4R1lDMk5Ib1VfU3FVN2FrX2N1T2ZTNGktR1RvbjZJZVlQd1p2Ym5URTVTT2wtS2U4VENINzVja0hqRi1MNFlz0gGnAUFVX3lxTFBQekFqMXN3YTN5OTdpZDVQb3hXVTNjQTFzb0NuQXZwMURUd0ltYy1FWnRjOElldE1VZ3czUkIyby1mQ2pXVkZ2NC1iaXlQYVh6ZEx6akFWS05IRFBEekRRTFQyaExqald2NzlxZTB4cHBEMS1vS1hqQjRuN050YjV5YzZDSFB5ZEQwMU1iMTloX01LQVBJRl9wWjQxemNLa0s4WEs1b2tB?oc=5",
-   "source": "ConstructConnect News",
-   "date": "2026-10-15",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-25"
-  },
-  {
-   "id": "014bf453396e",
-   "title": "New York man shot by ICE officers appears in immigration court",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1VlcEs0MEhNZTI4VUxnY2RnYmFwNndUQlRDQXFJQXNtS0xUaXpYYjBKNVh1TFU2YXkzVzAyZ2RBT2lscW9YVlhBczRiNWZBbGhwYzkwRERkMGR1TDNmS0NGRm9heHhlZFAzcFdaeEVXTEFxR1I0eG9VanFfcHFJcXhVUm5RN002bk9aVTJRWVg5bW9yc3J2am9UbXp3QTExZnc?oc=5",
-   "source": "WSLS",
-   "date": "2026-10-15",
-   "tags": [],
-   "state": "NY",
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-30"
   }
  ]
 }
