@@ -2259,6 +2259,11 @@
   "company": "PhysicsX",
   "locations": [
    {
+    "label": "New York",
+    "state": "NY",
+    "remote": false
+   },
+   {
     "label": "New York, NY",
     "state": "NY",
     "remote": false
@@ -14336,8 +14341,8 @@
    }
   ],
   "tags": [],
-  "min": 99000,
-  "max": 108000,
+  "min": 128000,
+  "max": 144000,
   "seen": "2026-12-16"
  },
  {
@@ -16455,7 +16460,7 @@
   ],
   "tags": [],
   "min": 115000,
-  "max": 280000,
+  "max": 260000,
   "seen": "2026-12-16"
  },
  {
@@ -19084,8 +19089,8 @@
    }
   ],
   "tags": [],
-  "min": 126000,
-  "max": 167000,
+  "min": 146000,
+  "max": 194000,
   "seen": "2026-12-16"
  },
  {
@@ -21643,8 +21648,8 @@
    }
   ],
   "tags": [],
-  "min": 208000,
-  "max": 260000,
+  "min": 220000,
+  "max": 275000,
   "seen": "2026-12-16"
  },
  {
@@ -26923,8 +26928,8 @@
    "sap",
    "erp"
   ],
-  "min": 170400,
-  "max": 213000,
+  "min": 192552,
+  "max": 240690,
   "seen": "2026-12-16"
  },
  {
@@ -31923,19 +31928,14 @@
   "company": "Mixpanel",
   "locations": [
    {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   },
-   {
     "label": "New York, NY",
     "state": "NY",
     "remote": false
    }
   ],
   "tags": [],
-  "min": 155500,
-  "max": 183000,
+  "min": 183000,
+  "max": 215000,
   "seen": "2026-12-16"
  },
  {
@@ -33013,8 +33013,8 @@
    }
   ],
   "tags": [],
-  "min": 167000,
-  "max": 222000,
+  "min": 114000,
+  "max": 152000,
   "seen": "2026-12-16"
  },
  {
@@ -33029,8 +33029,8 @@
    }
   ],
   "tags": [],
-  "min": 165000,
-  "max": 219000,
+  "min": 191000,
+  "max": 254000,
   "seen": "2026-12-16"
  },
  {
@@ -38433,8 +38433,8 @@
    }
   ],
   "tags": [],
-  "min": 135000,
-  "max": 155000,
+  "min": 145000,
+  "max": 165000,
   "seen": "2026-12-16"
  },
  {
@@ -39363,7 +39363,7 @@
   ],
   "tags": [],
   "min": 190400,
-  "max": 215000,
+  "max": 240000,
   "seen": "2026-12-16"
  },
  {
@@ -40668,8 +40668,8 @@
    }
   ],
   "tags": [],
-  "min": 156000,
-  "max": 222000,
+  "min": 140000,
+  "max": 200000,
   "seen": "2026-12-16"
  },
  {
@@ -41269,8 +41269,8 @@
    }
   ],
   "tags": [],
-  "min": 126000,
-  "max": 248000,
+  "min": 130000,
+  "max": 180000,
   "seen": "2026-12-16"
  },
  {
@@ -42695,14 +42695,14 @@
   "company": "STR",
   "locations": [
    {
-    "label": "Woburn, MA",
-    "state": "MA",
-    "remote": false
-   },
-   {
     "label": "Remote (US)",
     "state": null,
     "remote": true
+   },
+   {
+    "label": "Woburn, MA",
+    "state": "MA",
+    "remote": false
    }
   ],
   "tags": [
@@ -43392,7 +43392,7 @@
    "sap",
    "erp"
   ],
-  "min": 240000,
+  "min": 204000,
   "max": 250000,
   "seen": "2026-12-16"
  },
@@ -46292,14 +46292,14 @@
   "company": "Riveron",
   "locations": [
    {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   },
-   {
     "label": "New York",
     "state": "NY",
     "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
    }
   ],
   "tags": [],
@@ -47863,6 +47863,1251 @@
   "seen": "2026-12-16"
  },
  {
+  "id": "44e477c15899",
+  "title": "US Founding Engineer",
+  "company": "Clera",
+  "locations": [
+   {
+    "label": "New York",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 200000,
+  "max": 400000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "e148f8cb2046",
+  "title": "Senior Forward Deployed Engineer (Retail)",
+  "company": "Databricks",
+  "locations": [
+   {
+    "label": "Boston, MA",
+    "state": "MA",
+    "remote": false
+   },
+   {
+    "label": "Connecticut",
+    "state": "CT",
+    "remote": false
+   },
+   {
+    "label": "New Jersey",
+    "state": "NJ",
+    "remote": false
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 152900,
+  "max": 210155,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "88fa9cdac30e",
+  "title": "Senior Software Engineer, Consumer Facing Web Products",
+  "company": "NerdWallet",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 136000,
+  "max": 252000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "85674c2da8d3",
+  "title": "Staff Software Engineer, Native Mobile",
+  "company": "Boulevard",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 223500,
+  "max": 263000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "4238c8719788",
+  "title": "Solutions Consultant, Mid-Market",
+  "company": "MaintainX (An Autodesk Company)",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [
+   "erp"
+  ],
+  "min": 126200,
+  "max": 226160,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "6ef8015c3bd3",
+  "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
+  "company": "Quora",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 97600,
+  "max": 139000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "f5d995af4951",
+  "title": "Solutions Consultant, Operational Technology",
+  "company": "MaintainX (An Autodesk Company)",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [
+   "sap",
+   "erp"
+  ],
+  "min": 136500,
+  "max": 226160,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "f38ae697f12f",
+  "title": "Strategic Team Lead, Forward-Deployed Product Management",
+  "company": "Cresta",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 270000,
+  "max": 300000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "de7d4f6ce234",
+  "title": "Sr. Lead Provider Network Onboarding and Integration",
+  "company": "Judi Health",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 174800,
+  "max": 218500,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "bafeb4f56b9e",
+  "title": "Learning Architect, AI Readiness",
+  "company": "Reddit",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 167500,
+  "max": 234500,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "148f69147602",
+  "title": "Senior Manager, Marketing Analytics & Insights",
+  "company": "Coder",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 157000,
+  "max": 207000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "6083d81841c5",
+  "title": "Senior Product Manager, Data Profiles",
+  "company": "Spring Health",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 200000,
+  "max": 243000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "9927492293dc",
+  "title": "Senior Manager, Data Engineering",
+  "company": "Snowflake",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 250000,
+  "max": 359300,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "5fa9565a2b0c",
+  "title": "Pega Systems Architect - Vice President",
+  "company": "iCapital",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "Greenwich, CT",
+    "state": "CT",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 170000,
+  "max": 190000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "45c34b1a182d",
+  "title": "Founding Marketer",
+  "company": "Clera",
+  "locations": [
+   {
+    "label": "New York",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 160000,
+  "max": 210000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "f90748e49166",
+  "title": "Data Scientist, Capacity Analysis & Tooling",
+  "company": "OpenAI",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 266000,
+  "max": 385000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "017ea884c33f",
+  "title": "Senior Staff Software Engineer, Perception Sensors",
+  "company": "Agility Robotics",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 218000,
+  "max": 340000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "28de32ef9d95",
+  "title": "Global Head of Design, Engineering, and Construction",
+  "company": "Anthropic",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 280000,
+  "max": 340000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "c4d37e04b4e4",
+  "title": "Senior Systems Engineer II, Automated Chemistry",
+  "company": "Lila Sciences",
+  "locations": [
+   {
+    "label": "Cambridge, MA",
+    "state": "MA",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 158400,
+  "max": 211200,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "392d1aac0d2f",
+  "title": "Head of Technical Program Management",
+  "company": "Motional",
+  "locations": [
+   {
+    "label": "Boston, MA",
+    "state": "MA",
+    "remote": false
+   },
+   {
+    "label": "Pittsburgh, PA",
+    "state": "PA",
+    "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 256000,
+  "max": 384000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "bd4147d53fa3",
+  "title": "Associate Director, Computational Biology - Translational Research",
+  "company": "Natera",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 177800,
+  "max": 222200,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "98b7823d4098",
+  "title": "Senior Software Engineer (Salesforce)",
+  "company": "Nava PBC",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 153000,
+  "max": 170000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "4c3426744634",
+  "title": "Software Engineer, Developer Experience",
+  "company": "Next Insurance",
+  "locations": [
+   {
+    "label": "Boston, MA",
+    "state": "MA",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 163000,
+  "max": 220000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "eb8e5d8662a2",
+  "title": "Staff Software Engineer (Insurance Agency)",
+  "company": "NerdWallet",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 152000,
+  "max": 282000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "dbce1ed6a7d6",
+  "title": "Engineering Manager (Data) & Databricks Subject Matter Expert (SME)",
+  "company": "Nava PBC",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 153000,
+  "max": 170000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "32d7f5f4ade1",
+  "title": "Marketing Systems Engineer",
+  "company": "SpaceX",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 180000,
+  "max": 250000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "c7d63673f25f",
+  "title": "Senior Solutions Engineer",
+  "company": "Assort Health",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [
+   "erp"
+  ],
+  "min": 190000,
+  "max": 240000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "16ca5a3285f3",
+  "title": "Data Partnerships Lead - Embedded Professionals",
+  "company": "Handshake",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 220000,
+  "max": 220000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "f9ff6bd48129",
+  "title": "Senior Product Manager, Data Primitives",
+  "company": "Cloudflare",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 172000,
+  "max": 215000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "6e04ee448628",
+  "title": "AI Solutions Architect",
+  "company": "Navan",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 131250,
+  "max": 175000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "f29a45d63e2b",
+  "title": "Data Engineer",
+  "company": "Anrok",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 200000,
+  "max": 250000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "7185cd95a9b1",
+  "title": "People Data & Insights Analyst",
+  "company": "Lambda",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 152000,
+  "max": 225000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "a38686fcdc6a",
+  "title": "Senior Product Manager, Data Platform",
+  "company": "Rent the Runway",
+  "locations": [
+   {
+    "label": "Brooklyn, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 138000,
+  "max": 173000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "f54b9a256b03",
+  "title": "Software Engineer",
+  "company": "Anrok",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 165000,
+  "max": 250000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "ba51ae66bfd7",
+  "title": "Director of IT",
+  "company": "ButterflyMX",
+  "locations": [
+   {
+    "label": "NYC Headquarters, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 190000,
+  "max": 210000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "cb2d17043a08",
+  "title": "Director of IT",
+  "company": "ButterflyMX",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 190000,
+  "max": 210000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "baa5823ca731",
+  "title": "Senior AI Engineer, Applied Research",
+  "company": "Doctronic",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 200000,
+  "max": 350000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "23ffc0e73af7",
+  "title": "Data Scientist (B2B)",
+  "company": "OpenArt AI",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 150000,
+  "max": 200000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "daa85ee1d1b1",
+  "title": "Director, Data Analytics",
+  "company": "Polymarket",
+  "locations": [
+   {
+    "label": "New York",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 400000,
+  "max": 500000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "ac9e47f387b9",
+  "title": "Head of Product Partnerships",
+  "company": "Replit",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 280000,
+  "max": 350000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "085ef4afa058",
+  "title": "Senior Security Engineer, Endpoint & IT Security",
+  "company": "Gusto, Inc.",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 175000,
+  "max": 221000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "1eab962ccef0",
+  "title": "Sr. Architect, Data Engineering",
+  "company": "MERGE",
+  "locations": [
+   {
+    "label": "Boston, MA",
+    "state": "MA",
+    "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 115000,
+  "max": 152550,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "607ff40d936c",
+  "title": "Senior Software Engineer Web, Crypto Transfers",
+  "company": "Robinhood",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 196000,
+  "max": 230000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "e6f0df39d3ed",
+  "title": "Staff Software Engineer Web, Crypto Transfers",
+  "company": "Robinhood",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 230000,
+  "max": 270000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "4c62a699d398",
+  "title": "Software Engineer, Full-Stack",
+  "company": "Vercel",
+  "locations": [
+   {
+    "label": "San Francisco, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 196000,
+  "max": 294000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "ef14e61ddae0",
+  "title": "Sr. Staff Threat Researcher",
+  "company": "Zscaler",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 164000,
+  "max": 205000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "537ce36491bb",
+  "title": "Software Engineer II, Risk Engineering",
+  "company": "Flex",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 140000,
+  "max": 175000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "4748e7505edd",
+  "title": "Senior Solutions Engineer, Supply Integrations",
+  "company": "DeepIntent",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 134000,
+  "max": 158000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "a17a71b3ce5b",
+  "title": "Senior Software Engineer, AI",
+  "company": "RapidSOS",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 160000,
+  "max": 190000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "297b80422987",
+  "title": "Architect, Data Engineering",
+  "company": "MERGE",
+  "locations": [
+   {
+    "label": "Boston, MA",
+    "state": "MA",
+    "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 111500,
+  "max": 135000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "1aca1c43ed50",
+  "title": "Marketing Analytics & AI Manager",
+  "company": "SharkNinja",
+  "locations": [
+   {
+    "label": "Needham, MA",
+    "state": "MA",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 124200,
+  "max": 151800,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "f2a82c00115e",
+  "title": "Sr. Support - IT",
+  "company": "Current",
+  "locations": [
+   {
+    "label": "Woodbury, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 96000,
+  "max": 150000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "e78916bf9eb3",
+  "title": "Senior Analyst, Marketing Analytics",
+  "company": "Whoop",
+  "locations": [
+   {
+    "label": "Boston, MA",
+    "state": "MA",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 120000,
+  "max": 155000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "5d474c5b58b1",
+  "title": "Associate Solutions Engineer",
+  "company": "Box",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 81000,
+  "max": 90000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "56e4a1ebfea8",
+  "title": "Curriculum Content Developer",
+  "company": "CodeAI",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 88200,
+  "max": 111000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "f90ccf12422e",
+  "title": "Founding Head of Operations",
+  "company": "Clera",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 60000,
+  "max": 60000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "4ea9a6e5d233",
+  "title": "Senior Analyst, Business Analytics",
+  "company": "Hungryroot",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 110000,
+  "max": 125000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "2165ec157ca7",
+  "title": "SaaS Implementation - Business Change Consultant (Variable Ops Experience Required)",
+  "company": "Tekion",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 69000,
+  "max": 103500,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "e7547474e911",
+  "title": "Senior Data Security Engineer",
+  "company": "Jane",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 128000,
+  "max": 200000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "ed9b8a761d70",
+  "title": "Senior Research Scientist, Evaluation & Benchmarks",
+  "company": "Doctronic",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 200000,
+  "max": 300000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "a90b5624a6c0",
+  "title": "Head of Product, Prove Core",
+  "company": "Prove",
+  "locations": [
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 250000,
+  "max": 295000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "b6e8499e2c4b",
+  "title": "Member of Technical Staff, IT Operations Engineer",
+  "company": "Edison Scientific",
+  "locations": [
+   {
+    "label": "New York",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 160000,
+  "max": 185000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "8e7777fc441a",
+  "title": "Senior Developer - Marketplace",
+  "company": "Jane",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 128000,
+  "max": 200000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "894fbf930884",
+  "title": "Founding Sales Solutions Architect",
+  "company": "Basis AI",
+  "locations": [
+   {
+    "label": "New York Office, NY",
+    "state": "NY",
+    "remote": false
+   },
+   {
+    "label": "New York, NY",
+    "state": "NY",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 120000,
+  "max": 220000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "e0cc068cb797",
+  "title": "Senior Data Analyst",
+  "company": "Jane",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 100000,
+  "max": 156300,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "9c508b29a5f3",
+  "title": "IT Support Specialist *Active Top-Secret Security Clearance Required *",
+  "company": "CompTech Computer Technologies",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 90000,
+  "max": 100000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "5e080ab62fcd",
+  "title": "Staff Engineer - Data",
+  "company": "Trustly",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 188000,
+  "max": 260000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "1a3ff3f4fa7d",
+  "title": "Principal Systems Engineer",
+  "company": "STR",
+  "locations": [
+   {
+    "label": "Woburn, MA",
+    "state": "MA",
+    "remote": false
+   }
+  ],
+  "tags": [
+   "sap",
+   "erp"
+  ],
+  "min": 206000,
+  "max": 284000,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "7a7936fced73",
+  "title": "Staff Scientist - Quantum Characterization & Benchmarking",
+  "company": "IonQ",
+  "locations": [
+   {
+    "label": "College Park, MD",
+    "state": "MD",
+    "remote": false
+   }
+  ],
+  "tags": [],
+  "min": 154400,
+  "max": 231600,
+  "seen": "2026-12-16"
+ },
+ {
+  "id": "0a22cb35f3ee",
+  "title": "Vice President, Technology & Data Partnerships",
+  "company": "6sense",
+  "locations": [
+   {
+    "label": "Remote (US)",
+    "state": null,
+    "remote": true
+   }
+  ],
+  "tags": [],
+  "min": 209525,
+  "max": 329254,
+  "seen": "2026-12-16"
+ },
+ {
   "id": "2cb303833e20",
   "title": "Head of Startups and Venture Capital, Sales",
   "company": "Fireworks",
@@ -48238,32 +49483,6 @@
   "tags": [],
   "min": 250000,
   "max": 300000,
-  "seen": "2026-12-15"
- },
- {
-  "id": "44e477c15899",
-  "title": "US Founding Engineer",
-  "company": "Clera",
-  "locations": [
-   {
-    "label": "New York",
-    "state": "NY",
-    "remote": false
-   },
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   },
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 200000,
-  "max": 400000,
   "seen": "2026-12-15"
  },
  {
@@ -50403,37 +51622,6 @@
   "tags": [],
   "min": 200000,
   "max": 230000,
-  "seen": "2026-12-14"
- },
- {
-  "id": "e148f8cb2046",
-  "title": "Senior Forward Deployed Engineer (Retail)",
-  "company": "Databricks",
-  "locations": [
-   {
-    "label": "Boston, MA",
-    "state": "MA",
-    "remote": false
-   },
-   {
-    "label": "Connecticut",
-    "state": "CT",
-    "remote": false
-   },
-   {
-    "label": "New Jersey",
-    "state": "NJ",
-    "remote": false
-   },
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 152900,
-  "max": 210155,
   "seen": "2026-12-14"
  },
  {
@@ -55754,22 +56942,6 @@
   "seen": "2026-12-10"
  },
  {
-  "id": "88fa9cdac30e",
-  "title": "Senior Software Engineer, Consumer Facing Web Products",
-  "company": "NerdWallet",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 136000,
-  "max": 252000,
-  "seen": "2026-12-10"
- },
- {
   "id": "3de75165f545",
   "title": "Head of Marketing, 0x & Matcha",
   "company": "0x",
@@ -56914,22 +58086,6 @@
   "tags": [],
   "min": 182000,
   "max": 242000,
-  "seen": "2026-12-10"
- },
- {
-  "id": "85674c2da8d3",
-  "title": "Staff Software Engineer, Native Mobile",
-  "company": "Boulevard",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 223500,
-  "max": 263000,
   "seen": "2026-12-10"
  },
  {
@@ -80461,24 +81617,6 @@
   "seen": "2026-11-21"
  },
  {
-  "id": "4238c8719788",
-  "title": "Solutions Consultant, Mid-Market",
-  "company": "MaintainX (An Autodesk Company)",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "erp"
-  ],
-  "min": 126200,
-  "max": 226160,
-  "seen": "2026-11-21"
- },
- {
   "id": "1529a767dc31",
   "title": "Sr AI Architect - Internal Business Applications",
   "company": "MeridianLink",
@@ -95831,22 +96969,6 @@
   "seen": "2026-11-09"
  },
  {
-  "id": "6ef8015c3bd3",
-  "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
-  "company": "Quora",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 97600,
-  "max": 139000,
-  "seen": "2026-11-09"
- },
- {
   "id": "6be360ef7d10",
   "title": "Senior Software Engineer (Typescript / Frontend) - AI/ML",
   "company": "ClickHouse",
@@ -103496,1101 +104618,5 @@
   "min": 82000,
   "max": 92000,
   "seen": "2026-11-03"
- },
- {
-  "id": "e6a3b408a389",
-  "title": "Marketing Data Analytics Engineer (US)",
-  "company": "PointClickCare",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 87000,
-  "max": 97000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "569385e39781",
-  "title": "Senior UX Researcher",
-  "company": "Fivetran",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 174391,
-  "max": 217989,
-  "seen": "2026-11-03"
- },
- {
-  "id": "216c1999cc6d",
-  "title": "Head of Strategic Partnerships & Business Development",
-  "company": "Granted",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 210000,
-  "max": 240000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "9b0c22bc0148",
-  "title": "Utility Research Coordinator",
-  "company": "CivilGrid",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 48119,
-  "max": 56610,
-  "seen": "2026-11-03"
- },
- {
-  "id": "356f06b77f7d",
-  "title": "Founding Implementation and Ops Lead",
-  "company": "Pear VC",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 120000,
-  "max": 160000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "fd5f4897546c",
-  "title": "Architecture Designer: Civic + Cultural",
-  "company": "LPA, Inc.",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 64000,
-  "max": 87000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "293dc3b54f2e",
-  "title": "Staff Software Engineer - AI Discovery & Posture",
-  "company": "Delinea",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 150000,
-  "max": 180000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "6987528f74dc",
-  "title": "IT Support Specialist II",
-  "company": "Hims & Hers",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 100000,
-  "max": 120000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "20aed898fc72",
-  "title": "Data Privacy Manager - Privacy & AI - Germany",
-  "company": "iwoca",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 70000,
-  "max": 85000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "d5a4303d0ef7",
-  "title": "Head of Product, Applied AI",
-  "company": "Citizen",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 265000,
-  "max": 310000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "aa73486188a6",
-  "title": "Senior Software Engineer - Go",
-  "company": "Quicknode",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 171000,
-  "max": 214000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "873d970c5489",
-  "title": "Senior Director of Implementation",
-  "company": "Doctronic",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   },
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 225000,
-  "max": 250000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "f5f2910e4b2f",
-  "title": "Staff Software Engineer, Site Reliability",
-  "company": "Ironclad",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 210000,
-  "max": 235000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "2155ebd714f5",
-  "title": "Senior Customer Analytics Director",
-  "company": "Ping Identity",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 160895,
-  "max": 214527,
-  "seen": "2026-11-03"
- },
- {
-  "id": "f5ee1062e850",
-  "title": "Senior Software Engineer, II",
-  "company": "Life360",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 118500,
-  "max": 216500,
-  "seen": "2026-11-03"
- },
- {
-  "id": "9efcfd48dc09",
-  "title": "Member of Technical Staff, Data",
-  "company": "Fireworks",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 180000,
-  "max": 240000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "c2109d9ed6f7",
-  "title": "Global Head of AI Deployment & Partner Delivery (US)",
-  "company": "Dust",
-  "locations": [
-   {
-    "label": "New York",
-    "state": "NY",
-    "remote": false
-   },
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 300000,
-  "max": 350000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "e800aa7cf975",
-  "title": "Data Engineer",
-  "company": "Anthropic",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 320000,
-  "max": 405000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "0ad6d727ad8e",
-  "title": "IT Support Engineer",
-  "company": "Clay Labs",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 130000,
-  "max": 160000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "18c03e923491",
-  "title": "Manager of Data Analysis for Lab Production Support, Extended-Hours Support (ExHS)",
-  "company": "Natera",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 140000,
-  "max": 175000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "a43fb48e6833",
-  "title": "Director, Data Platform - T0",
-  "company": "Airwallex",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "erp"
-  ],
-  "min": 255000,
-  "max": 300000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "8ff1c4afb7da",
-  "title": "Marketing Data Science Manager",
-  "company": "KAYAK",
-  "locations": [
-   {
-    "label": "Cambridge, MA",
-    "state": "MA",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 160000,
-  "max": 200000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "52d15a190a70",
-  "title": "AI/ML Document Processing Developer",
-  "company": "M9 Solutions",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 115000,
-  "max": 130000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "c06e85f2eddf",
-  "title": "Senior Software Engineer, Manufacturing",
-  "company": "Dandy",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 198400,
-  "max": 248000,
-  "seen": "2026-11-03"
- },
- {
-  "id": "17eb2f18e5a5",
-  "title": "Lead Cloud Architect",
-  "company": "C5MI Insight",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "sap",
-   "erp",
-   "s4 migration"
-  ],
-  "min": 166800,
-  "max": 182400,
-  "seen": "2026-11-02"
- },
- {
-  "id": "c1544a5bc04a",
-  "title": "Alternative Data Management - Analyst",
-  "company": "iCapital",
-  "locations": [
-   {
-    "label": "Stamford, CT",
-    "state": "CT",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 60000,
-  "max": 65000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "9797832cedee",
-  "title": "Lead Solution Architect",
-  "company": "C5MI Insight",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "sap",
-   "erp",
-   "s4 migration"
-  ],
-  "min": 200200,
-  "max": 254800,
-  "seen": "2026-11-02"
- },
- {
-  "id": "aa8e5fe31132",
-  "title": "Lead Data Architect",
-  "company": "C5MI Insight",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "sap",
-   "erp",
-   "s4 migration"
-  ],
-  "min": 172300,
-  "max": 187100,
-  "seen": "2026-11-02"
- },
- {
-  "id": "ae9885039c9a",
-  "title": "Senior SAP Master Data Governance (MDG) Consultant",
-  "company": "C5MI Insight",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "sap",
-   "erp",
-   "s4 migration"
-  ],
-  "min": 100000,
-  "max": 120000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "2e9029a04157",
-  "title": "Migration & Integration Developer",
-  "company": "Attain Partners",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 120000,
-  "max": 130000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "48fa4852b6f7",
-  "title": "Junior Data Solutions Architect",
-  "company": "Shift5",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 90000,
-  "max": 110000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "9fcc40228dd3",
-  "title": "Implementation Project Manager- Hypercare",
-  "company": "bswift",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 100000,
-  "max": 120000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "dcadeec867d9",
-  "title": "Developer Advocate",
-  "company": "Asana",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 182000,
-  "max": 207000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "ac83bd2d397f",
-  "title": "Software Engineer, CDP - Stablecoin",
-  "company": "Coinbase",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 152405,
-  "max": 179300,
-  "seen": "2026-11-02"
- },
- {
-  "id": "d50905c95491",
-  "title": "Senior SAP Plant Maintenance Analyst",
-  "company": "C5MI Insight",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "sap",
-   "erp",
-   "s4 migration"
-  ],
-  "min": 170000,
-  "max": 190000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "744be29dc731",
-  "title": "Senior Application Security SAP Consultant",
-  "company": "C5MI Insight",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "sap",
-   "erp",
-   "s4 migration"
-  ],
-  "min": 175000,
-  "max": 195000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "b2c1154030ea",
-  "title": "SAP Enterprise Asset Management (EAM) Analyst III",
-  "company": "C5MI Insight",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "sap",
-   "erp",
-   "s4 migration"
-  ],
-  "min": 90000,
-  "max": 100000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "1898fa7b3760",
-  "title": "Master Data Management Consultant III",
-  "company": "C5MI Insight",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "sap",
-   "erp",
-   "s4 migration"
-  ],
-  "min": 90000,
-  "max": 105000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "57fe1f83354d",
-  "title": "SAP Materials Management (MM) Analyst III",
-  "company": "C5MI Insight",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [
-   "sap",
-   "erp",
-   "s4 migration"
-  ],
-  "min": 80000,
-  "max": 95000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "e71bdbaa8844",
-  "title": "RVP, Solution Engineering - Mid-Market/Commercial",
-  "company": "Tanium",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 210000,
-  "max": 322000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "267891c63622",
-  "title": "Data Scientist",
-  "company": "Tubi",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 211112,
-  "max": 232224,
-  "seen": "2026-11-02"
- },
- {
-  "id": "e05db68da90b",
-  "title": "Staff Software Engineer, Machine Learning",
-  "company": "Attentive",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 320000,
-  "max": 360000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "6bab54fb3baf",
-  "title": "Workday Systems Lead Architect",
-  "company": "Xometry",
-  "locations": [
-   {
-    "label": "North Bethesda, MD",
-    "state": "MD",
-    "remote": false
-   }
-  ],
-  "tags": [
-   "erp"
-  ],
-  "min": 140000,
-  "max": 160000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "232316196933",
-  "title": "Workday Systems Lead Architect",
-  "company": "Xometry",
-  "locations": [
-   {
-    "label": "Waltham, MA",
-    "state": "MA",
-    "remote": false
-   },
-   {
-    "label": "North Bethesda, MD",
-    "state": "MD",
-    "remote": false
-   }
-  ],
-  "tags": [
-   "erp"
-  ],
-  "min": 140000,
-  "max": 160000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "15100a766adf",
-  "title": "Health Cloud Solution Architect",
-  "company": "NeuraFlash, Part of Accenture",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 94400,
-  "max": 266300,
-  "seen": "2026-11-02"
- },
- {
-  "id": "321712574453",
-  "title": "Senior Software Engineer, Discovery",
-  "company": "Anduril Industries",
-  "locations": [
-   {
-    "label": "Boston, MA",
-    "state": "MA",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 191000,
-  "max": 254000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "742be1a9d0ff",
-  "title": "Manager II, Software Engineering, Infrastructure",
-  "company": "Samsara",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 154700,
-  "max": 260000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "e4d14018053b",
-  "title": "Senior Solutions Consultant",
-  "company": "Appian Corporation",
-  "locations": [
-   {
-    "label": "Boston, MA",
-    "state": "MA",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 125000,
-  "max": 225000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "31af5ab40083",
-  "title": "Solutions Architect, Enterprise",
-  "company": "Nebius",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 224400,
-  "max": 326300,
-  "seen": "2026-11-02"
- },
- {
-  "id": "5efe476cce7c",
-  "title": "Solutions Engineer, SLED (South)",
-  "company": "SentinelOne",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 160000,
-  "max": 220000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "a86a55d08ee3",
-  "title": "Sr. Solutions Engineer, Commercial (North/Northeast)",
-  "company": "SentinelOne",
-  "locations": [
-   {
-    "label": "Pennsylvania",
-    "state": "PA",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 196000,
-  "max": 270000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "0c229b96cebd",
-  "title": "Sr. Solutions Engineer, Commercial (South/Southeast)",
-  "company": "SentinelOne",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 196000,
-  "max": 270000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "42cf83f0475d",
-  "title": "Sr. Solutions Engineer, Commercial (TOLA)",
-  "company": "SentinelOne",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 196000,
-  "max": 270000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "ea4cdd0edd6c",
-  "title": "Sr. Solutions Engineer, Federal",
-  "company": "SentinelOne",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 196000,
-  "max": 270000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "31f4176d9d24",
-  "title": "Associate Director, Pricing and Access Analytics",
-  "company": "Amylyx Pharmaceuticals",
-  "locations": [
-   {
-    "label": "Cambridge, MA",
-    "state": "MA",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 182000,
-  "max": 205000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "bfb2af2ac371",
-  "title": "Senior Implementation Consultant",
-  "company": "Built Technologies",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 125000,
-  "max": 163000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "e58ff88fd87c",
-  "title": "Senior Solutions Engineer, Injection Molding",
-  "company": "Xometry",
-  "locations": [
-   {
-    "label": "North Bethesda, MD",
-    "state": "MD",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 101000,
-  "max": 150000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "b1b871710622",
-  "title": "Senior Solutions Engineer, Injection Molding",
-  "company": "Xometry",
-  "locations": [
-   {
-    "label": "Waltham, MA",
-    "state": "MA",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 101000,
-  "max": 150000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "9eea5946592a",
-  "title": "Staff/Senior Data Scientist, Entity Resolution Team",
-  "company": "Enigma",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   },
-   {
-    "label": "245 5th ave. 17th Fl. New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 180000,
-  "max": 270000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "52644c0cb572",
-  "title": "Senior Marketing Analytics Manager",
-  "company": "Garner Health",
-  "locations": [
-   {
-    "label": "New York, NY",
-    "state": "NY",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 150000,
-  "max": 175000,
-  "seen": "2026-11-02"
- },
- {
-  "id": "ea97088a2460",
-  "title": "Senior Cybersecurity Architect/Engineer",
-  "company": "Legend Biotech US",
-  "locations": [
-   {
-    "label": "Bridgewater, NJ",
-    "state": "NJ",
-    "remote": false
-   },
-   {
-    "label": "Somerset, NJ",
-    "state": "NJ",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 110706,
-  "max": 145303,
-  "seen": "2026-11-02"
- },
- {
-  "id": "09480769d758",
-  "title": "Software Engineer II, Data Analytics & Engineering",
-  "company": "Pinterest",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 123696,
-  "max": 254667,
-  "seen": "2026-11-02"
- },
- {
-  "id": "5704147c33b6",
-  "title": "Software Engineer, Ingestion Platform",
-  "company": "Reddit",
-  "locations": [
-   {
-    "label": "Remote (US)",
-    "state": null,
-    "remote": true
-   }
-  ],
-  "tags": [],
-  "min": 164200,
-  "max": 229900,
-  "seen": "2026-11-02"
- },
- {
-  "id": "fca5d7380b45",
-  "title": "Senior Pre-Sales Systems Engineer, Higher Education (Mid-Atlantic)",
-  "company": "Everpure",
-  "locations": [
-   {
-    "label": "Remote (MD)",
-    "state": "MD",
-    "remote": true
-   },
-   {
-    "label": "Maryland, MD",
-    "state": "MD",
-    "remote": false
-   }
-  ],
-  "tags": [],
-  "min": 141400,
-  "max": 212100,
-  "seen": "2026-11-02"
  }
 ]

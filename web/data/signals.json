@@ -1,6 +1,70 @@
 {
- "generated": "2026-12-16T05:21:21+00:00",
+ "generated": "2026-12-16T20:31:18+00:00",
  "items": [
+  {
+   "id": "8901c5bc1f2a",
+   "title": "SAP Expert Arun Natesan Discusses Migration to S/4HANA",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGFqNDJTcDN6NzduNlFhVFdCSE5uQUlaZ1h1Nk9iRzNTdnFqa2FfbGoxTDlhSDNfam1CNGh0Y0hIV1B4OXBRVVJ1TXcyU0RSTFd1Y2dHNTVWdnBLalk5YlpZcnZ6YVhjSVhpVTBYMHE5V1Q0a2RaM3FuTVUwYkJNcXljbUNEMlNjSzBVQnZQQjFuUUpzTmVxZW9LTmdwOXI4VXNsSEZPdHJkSDVDVDJETk5n?oc=5",
+   "source": "Database Trends and Applications",
+   "date": "2026-12-16",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "d3410f2ff0c4",
+   "title": "Pacific Avenue Capital Partners to Acquire Advanced Polymer Technologies Business from Ingevity",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVgzVDh3NHdmYVJnbk52VDJORWMwSmxWdFZvdmFqMlRCZmdOTTNRdjFSd3hqdlFNRk5rTjNvczllclY0c2t5S1o0ZjBJTGE4OFFXV0JPamhqdUg2MmpfZjdDdmdEdnJreGI0Tm4wdzFvN1c2QUhNMnNTeHZ5U1BmOFVkMTZXdW83dTVpcjl0eC0yS0U5ZFF5VzRORTRiRzU3RFQzMkRXaw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-16",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "c51a1f80613d",
+   "title": "Pacific Avenue Capital Partners to Acquire Ingevity’s Advanced Polymer Technologies Business for Up to $200 Million",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTXVFcVhyMWJmWFliYkhUOVdhajBqRHE0QXlVYW5Gal8yWE5tNmF1VXV4R1p1UWFTamFLV1I3aVEwYXpXWjlaMDk4aURyZjZzaDVIa0hhT3VTUU83bnc4MjRMTXNWanlMemhDc3pYYy1TcmdQQlp2WkFnWXlpNjQwQUNXTl8zMW1ZTmJuQ3ZDSnRwVHdRNG9uUnZtcFlva1M4WjNzWGowT2xGa290LXBibWlZODJvZlVwMmY1YzBqZ2dyMlVfTXdkeWdCbVJZVXhMbUlUVlVuVENIdl82Tkk0NWdfRTlOcHM?oc=5",
+   "source": "citybiz",
+   "date": "2026-12-16",
+   "tags": [
+    "plant announcement",
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "50c97e0f2ed8",
+   "title": "Four Numbers That Defined Private Markets in 2026, Read by Geneva Investor Alexis Kuperfis",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc2R6RGRuMmhjQ185TG1HMW94ZXRldndHbFZvSzJCTDNRT0RpQVN5bnozakZkU2p1MlUyRlRZcktqTEZ6RUczSldOOGh0WmJVQmtEVkpxd00xVWZuN01JMmtzd09ZRmRLZjRwVDMwZFg3czhZUmpvc3VpYWg1VFBjcHJXUmZFVVdHMkE2RGsxUE9Najk0bEtDY1ZsRlRneG02RU5aY1djREdHRGpCWDh0WEJtdzF3ZkNTT2h4WWhGc2MtWml3Q1kyc0JQZ20zb3o5d3pMUG9UUWllRzFTQlNvMzNxQXo?oc=5",
+   "source": "ACCESS Newswire",
+   "date": "2026-12-16",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "d376c4fecad7",
+   "title": "Toyota West Virginia begins production of next-generation hybrid transaxle",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRnpZamZjRE9JZl9iZ3J2SGxTLWRlRW84NUMyVmYyOGhZOE1FX0U0cmZROW5JVlN1SG1wMkRtaTdKY1NVT3djazVMLUhyRjRLdGQ0U21JYWE2SXRnOE83MC05MXh6Q213YS1tSVZRUXZ2czJRbG1KQkxXQUN0S0ZqZWQ2djI0SzczeGxOTlRfVEMtOWpIS3gyZzJ1NmVZN1U0Y0J6dUZDeURwdHNDek1Nbm1HS3JXVlZTVkZYcktlYmRkTVBNU1gtU2JpQlRsRlFVbGNRU3BGUUVwSFp0TG0ycU82NTJXVEowZ1lJY2lMUXA?oc=5",
+   "source": "WV News",
+   "date": "2026-12-16",
+   "tags": [
+    "plant opening"
+   ],
+   "state": "WV",
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "01036e2b8137",
    "title": "New York Manufacturing Surges in December",
@@ -294,6 +358,19 @@
    "tags": [],
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "7251fcc1b315",
+   "title": "SAP und KI: Müssen Unternehmen wirklich erst auf S/4HANA wechseln? SAP-KI-Agenten – Große Visionen, aber wie viel Nutzen ist schon belegt?",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTNtTFpUMm1lWmthWnNySS1fQkhLZ2ItaGc4WjRhT1dpMDhVOHBQME13T250TVhvdGJfc3lEelRWZ09HdWtCTmtrUmsycjd3SU1YTGR0QlVPbUNXTnU1bnNtekpVSS10QlliUVliRHJVblU0dlAyakZXTnJhaUhwdnp5ZHEyZDN1RFRqbmhSTENZaDdKQnfSAZ4BQVVfeXFMT0xDWDdEWFlUQjlMX3VXUERrdk5uVzhOaHpRUEFGOXZlbW9qcFlVR3FKdjQ5R1dCcmlOMnNzaEhvMHUyR1ZwZ3NZbkNSbUE4MGhCaV9CYVY5aHFpd0ZCZjhPVm9qY2dnbW9QQm02OTNpbWJFS0J0V2lPZ1VUOUhEdHd3QjlLaWZuZlFJSTl0TEZ5X0tFX1lFRWMzdDJWWnc?oc=5",
+   "source": "Xpert.Digital - Konrad Wolfenstein",
+   "date": "2026-12-12",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-12-16"
   },
   {
