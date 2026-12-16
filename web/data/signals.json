@@ -1,6 +1,100 @@
 {
- "generated": "2026-12-15T08:55:35+00:00",
+ "generated": "2026-12-16T05:21:21+00:00",
  "items": [
+  {
+   "id": "01036e2b8137",
+   "title": "New York Manufacturing Surges in December",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa2t0b0tZc2pld3oyZ0V4T1U3amlqYnhSMU1NN25jRnNzeUlKX1JDcWpuRkpGWHd2X0t5S3U4bDFuMnNpb0F6aC1kcGRjLXdHRy1wNGRBYjJSR2tYTEl1dmktTGFwN251OGpPV3VSWl9fM1ZXSW1vR3lVeFpfSEdoYjBNcDM3NkhGQjRlZw?oc=5",
+   "source": "Briefs Finance",
+   "date": "2026-12-15",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "b3c08e1fbaf4",
+   "title": "Tech company chooses Bristol as 'first building block' in U.S.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUE85c2dEUzRMMXk1NXV5bUFwV2JKcU5sUzJ2V2I2M3J0N1l3c18zbFhOTkMtNEJsMFgteFNIY1dmamtXNTNNcWtJbnhqYWhReVBXTktOUGJZNUszaXNnYk9kLTR3NlNJS0hvWjR0ZFg1QmhNbmwwSUpxX0ppbWxNVGhGdjhDLXFlaTdxellnakEtQ0J2Qm94aWVB0gGfAUFVX3lxTE1aQlVFRndod3Bzc0lXOC1CZFZKTDdwMmhlWEx5elpNMjFBT0o4eHN3YkdnaEFvTWpkalJKZi1WVGNWN01kY1dmakliU0dKX3ZWNVl3eGgxU1E3NkZUYlU4T203ZUNMQkpKa1JsMktJNm8tUnpDWE5PZjV5aFJ2RzlIaW5yMGFhY0NmZUxMWl91cU9JRlNWanRoY0xzMUgyWQ?oc=5",
+   "source": "The Center Square",
+   "date": "2026-12-15",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "c68ccfac84de",
+   "title": "After Dropping $45 Billion US Chip Factory Plans, SK Hynix Eyes Japan",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXc1eklvbzdwSDdKRlE0ZEpqX19kR1ZEaXdBVVVzaVQ5eWhlUW1kOVN2QndpRXhFTl9JTy10M1dvdWRjdVJDQV9GeVQ4My04SEx5NmFxVE9DNmpmMjQtT3p0TENKWUFoSUtrUGVrT1JZa1VSa1cwWkREbHJlOVh6aFZmU1cwRHZJWG56ZU5iaEt2Z2JiVE9KYUlXcw?oc=5",
+   "source": "Coinpaper",
+   "date": "2026-12-15",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "53087e579fb2",
+   "title": "He Never Earned More Than $11 an Hour at a New Jersey Glass Mill, Bought His Clothes at Thrift Shops and Didn't Own a Phone or a TV. At 78, He Gave $2 Million to Two Local Schools",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQaFJ3VWo1Z1VFYmEzN0tLblZnLTRyb3JYd3VPU3FMVjcxc2otQ29iOE5sSS0yRW4tRlhwSHVsX3hqSmVUWlhua0VqSzlUNEdQOVRuTUVpMVZOZDlWUnJRM3MyVE93NjExdUcyeGdoT0R6ZXU1ZnJzS05MUnlaNEZXVUhjSjlxRnAxcDJFVVQxamlJVzlZci1seUFaWnBiVmUyVU54aDNveUxGNjZvWEd3Vi0tOXdFNEFtenlJQlhkOWl5OXh2cGZzYjc3V3VRZU9rQXpDYU96NUdhWFRSc0x3LVBweUc1cTAwZEhuVXpoRVhabEp6QUNlcldBSk5iNUlUeDhaaVI0cV9yMFZwdnpBNXFwZExmLWZwcTltU1ltT2RpbTVEZUpLaUhDUkxGY2d0NGlWYlUtZ2JYbnkxR2FyUk1vZHA3ZWM?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-15",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NJ",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "02041e6527e7",
+   "title": "New York manufacturing grows at faster pace, employment picks up",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBma2lFVUg3NjhzeXY0ejdkd3Y5d1o5YXhMdmR6cHh5Xy1tVHFjV0tpbjAwN1Q5eHVpT1FmeWVXaEJjS0twSDduclJSVnQ1LUpf?oc=5",
+   "source": "The Edge Malaysia",
+   "date": "2026-12-15",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "07d07c8a3a95",
+   "title": "CLAAS revenue rises 8% to €5.3 billion in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX0lqLWZpdHJuU1R4cW1UcWNMckE0MTV4LXBBQXpRRUlJNjBHaUU1d3pOTVVOdEZ0azR5RkdQN0hzUmNfdWhOT1hIbjF0d0NXekNpNFk2Um5vS0tqdUhYWnZTN3JQR1JBczdWTk9SanUzREQ4emIzcExNRGVBdEpYYXBiTjc3anZzb2h3?oc=5",
+   "source": "https://world-agritech.com/",
+   "date": "2026-12-15",
+   "tags": [],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ae256e9aa4f2",
+   "title": "AIP raises $8bn for ninth industrial buyout fund",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm9tcHFyeTZ6cFBJRjQ0RmkzS2lkOWxuR2R4NWhpclFkV0dWU1M0cHhnVVp5SVJDSmhYYkZpbnBQSGJyTzlMYzZtaUJlQUV2cGM0VlNsUTlaNWotb3RyenZMN21BU3hBUFNsOEhGWl9MMGhmN0VpNTkzLUNyNGxqWkFpb3RRY28?oc=5",
+   "source": "Alternatives Watch",
+   "date": "2026-12-15",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "297a159347b5",
+   "title": "Apollo & CVC Eye Melrose Airframes Business Acquisition",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPcDRwU1FtOXcwYzJoNVZjX3NtYUVXWDZjT0lYZC1GTUliVm1Fa0dBemlNTEp1MWNCeUJiVEdOc0NfcGRWWE1nRTRiMU9acnVpQ3NWdl9kWmNOQlBuZGI2RHI4Q21mUngtdjNXdG41N2dSU2I0X3VDWFpNRUYtUUtpUHdlTTJLUGFLMHZQRmdhWElxbF9ta2ZDTnNLOVdEWWNMUDV4TEpQWndFWEUzdk1IbzZIektyNnR1c2NZOU0ySDNuTUIzRVZZQllfYUx6Y1dkTld0dXk0QVp0SXhoT2pfN19JTDFTaE1MeE0tRVZtdks2M3V5eGJrMi10TEFadjYwamN2d05aY2oybG9zbXZxTWdub1ZlNEFEX3M4NU9DWVZ4WEs4QjR2SVpsOXo3NEZZNlY5MQ?oc=5",
+   "source": "Spherical Insights",
+   "date": "2026-12-15",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "edfd6e1fd7f2",
    "title": "Serbia still investigating cause of blasts at factory explosive plant that killed 13, injured 1,700",
@@ -190,6 +284,17 @@
    "state": "NJ",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "aee94f728c5a",
+   "title": "New Britain | Industrial City, Manufacturing Hub",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dmU4WDhJaHFWXzEtOTc0Q2dLZVYyZi1GNUlEQ0tGVW8zSEZoUGU1aEEyNWJoMzVEay1xWDBUdm5Zb3RiUmZVUUh4RENxX0c5RDQ3REhuMXozY1daS1IzeE05UWJUMVk?oc=5",
+   "source": "Britannica",
+   "date": "2026-12-12",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "7c9eb5d05b05",
@@ -8143,191 +8248,6 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-10-26"
-  },
-  {
-   "id": "b617e8ef9313",
-   "title": "Jamison Door and BMP Group Break Ground on New Manufacturing Facility",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYk94bUNTRDVkQXJOZU1taHB2aG5WTkVlZEx2cDR4Z1VXWHJZWmx3WnlwOG4wSmRpdmZoaUM5WlRtUEZmeXU0WjNxYWdiUWR0WlN2X0ZGMnpVWmxmU0F6UlcwZUpid3d0MG4tM09zUEhydU5MT3JsbjJDNlAzQ0FVN1d1OTM4eHlXemF2UXFadC1HMHJzODF2TzU3QVV6VktzdDNSUHdVYldsdw?oc=5",
-   "source": "Glass Magazine - NGA",
-   "date": "2026-10-16",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "e2b76fb6d029",
-   "title": "GSK plans $800M biologics manufacturing expansion in Pennsylvania",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFFqRnVWRDRYQ3ZpaFhZelg1YUNxRUJONlo0cEM4QVI0NFZFcTM2aElibHhpajNDbWZuQ0JvaWM5eW1qVkRhU1RPY29Gb0FramFPQl9ZUnNYTjBfQ21UcEx5X3RZSG1lRW9lODhVcTFENWpFaTkxMGNxU1drUi1NYjZOT3VPc29hLXJ5MkdEdEJwUTdESDV6Tk0yWlAwQ1haQnU0Ng?oc=5",
-   "source": "Manufacturing Today",
-   "date": "2026-10-16",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "4a7674bf388d",
-   "title": "GlobalFoundries to Run Two New Chip Plants in New York",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNem1oY0E4SFdEUk5aRzNjRG1Ib0ozdG9QalJJbnZVWHN2eU0xM2tsWEs0Z1B2Z25KcmxmNFdvNENyRUp2N0t3NU5ITmdpbHNsM3BtOFZ2NldYUEtNY2wwbmFGRmE0Rmt5b1d5SzIwaUszNzRUVFFObW9rek0wNXVMc1FMSEtMdw?oc=5",
-   "source": "Thomasnet",
-   "date": "2026-10-16",
-   "tags": [],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "d0201c1c6232",
-   "title": "Record Year and a New York Factory: What Electrovaya (TSX:ELVA) Shared",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeFZHOGs3RG9Na01hZTV5Nm82LWVxVjNvT19lbVA0WnBTNnFzaHppRUlhRmU0clYtTVJVSzNFUEk0UV9DNXpPU3REd2N0ZE1CTHNqQzdjMkppSm5acVVSXzJ5ODBrbEFBNWl0VUZpcmhraEJfb3huc2NicGEwZXBFcWljMi0wXzQ3QUdnR1pSVlhCUjNtQUxWcTBMWTc3NVNFZ2lGUzUyTzZNS1VULXVYSTdn?oc=5",
-   "source": "Kalkine Media",
-   "date": "2026-10-16",
-   "tags": [],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "515f6135b5ed",
-   "title": "Shapiro Administration Breaks Ground on New TerraPower Isotopes Manufacturing Facility in Philadelphia",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNenFYdFdWSGFNZ3VaeFpzaGFFdXJmbVFqc3c1ZURaTmtLR3dVQ1ZfTXZBYVM4MFlQLXYxUlV1amdrZ28wVVNydUVtSFpQRmZLOExfajdYN0o4ejU5dTBoVTZXdzlOTWd4d183ZXZCN3JVU0dvelY5RWRjd1FkWEJ1NkhyUGlHM0pCeU0xeE9JdjN1a2ppN2hueTZIS3ZuWmw3RmxudWxBUTYyQmlkWERMRURYV3p2MWxETl8zbThSYzVwTlVxWWxRMVlONWs?oc=5",
-   "source": "PA Department of Community & Economic Development (.gov)",
-   "date": "2026-10-16",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "956e8fce8882",
-   "title": "Vista Equity Partners strikes deal to carve out HID’s PKI business",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEFScWFEY3d5UE9YUWFrcDBkSzRYN0djNmdsSTl3MkFJYWEzZmFyeUdSeHYyRkVmRGpyeUctSHliN25veFJoUC1ReF9UX3pKV0gyX0tUMmpTeDFmSHJPN1UyZG5hOGFCZXBGN2dYeURQTEpOeDVQZWF4bFdfTm5SZDQteHZfUy0xeTk5VHA0X1Z0UQ?oc=5",
-   "source": "PE Hub",
-   "date": "2026-10-16",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "0da2f01a6a5e",
-   "title": "Vista to carve out identity security biz amid digital machine identity boom; General Catalyst, ArchiMed, THL bet on cardiometabolic care",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdjdHTkY5UG40OHB3SlRJSlB2Qm11RWF1dk5nbHZxZU9pTWl3cUVQXzNQZ0hvejVRUjlSV01teTQ0d2pSbTAtR0JKbEVBOFdjUU03QS1qVTlXem1YN1A0b243SUVwQTRYeVJoQ0hRTmRJemNoZDFOTEJaRFNoc2syNUxRZGRhbmo4Q1VDSTVSeGRCVXhvY0RCd0FVZGI4MTBNSFExOERHNEY2WVJjY1lZR0xwUU5ENVFCS01vU3Q3eWNqZXJmZ1ZWck9oLVFXcTRtN3BZYWR0bmdFejM3alluajU0Sm9sVVJFUi1ZTg?oc=5",
-   "source": "PE Hub",
-   "date": "2026-10-16",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "7a4aad4eef92",
-   "title": "Hapag-Lloyd Revises ZIM Acquisition Bid",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNalRZdXNldk1rQl9TVUYtZ3NtaWJvN19MRGQ3UlRLTm9pNmpBSWZKX3RVbUoxR3ZCcFdtTGNTU0hEUS1HWkdxTVRQelctb2pTbXBZdU1WRTF2Sk9oVkNmMFpEVDRQYnpIM192RWJ5VHQ3bjdGWENVV2lGOHp6U3NBaA?oc=5",
-   "source": "Supply Chain Digital Magazine",
-   "date": "2026-10-16",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "c25bab6fd85b",
-   "title": "Alcoa plans to sell part of its Massena East site for $315M",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ05NNV9MdmVOYVJJcElqM0hBeThHTzkxWnhWLW9WWmZYTUxJMElNa2Y2NUlEek1sTUl5VVFEZTBQeGlNVGRhV285N2xFV21ZblV0d2lnQWhlcmI1YUtQQXdJVFZ2Rl8yNTd0c3dfRXVVd1ZUOGNUakpITlViQURtWVpid3RzZlppSXh0by1MTlIzWW1nM3dKT19kSmxlbUNmOWVEQ005NjFGRnFG?oc=5",
-   "source": "Manufacturing Dive",
-   "date": "2026-10-16",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-22"
-  },
-  {
-   "id": "29e5ccdf5f0b",
-   "title": "Creating Jobs in Armstrong County: Governor Shapiro Secures $31.7 Million Investment from Brunk Industries to Expand Manufacturing Operations, Creating 64 New Jobs",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNNVVYZnNIS25nYjhpSnczcFc2eVpYSkNIYlBCX3dSWjhFd2FfZFhWUExtWmRzcHc5ZnVRQVNVVW5LbmVpYjJUalNkS1pMQWlaTmJ1OUNGVFlKNWlfcnJvM0xsQ1l0dWwxS3J4T0R3SlBOakVHM1pmVEdBSFl6emlJTUZoX29vbnhuc3MzLTJhejNUMW9zVzllLWVMUEJtMVRMYkpET0ItUDRqVzhycFJjemhUMWlIZnlqa3ViUGNUdGN1M0tLdVQwc2VGQjN6THA5SC1jbk5aX0VKWVFBUUNUZmtveFQ1M3pjS04xY1hwZkgtdUJNWjhQbnV6dy1MRm95UW4xNjYxdXY5YWJaQnIyS0xvZm9EM21fRWc?oc=5",
-   "source": "PA Department of Community & Economic Development (.gov)",
-   "date": "2026-10-16",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "d5efd8dddfba",
-   "title": "Creating Jobs in Mercer County: Governor Shapiro Secures $16.3 Million Investment from CCL Container to Expand its Manufacturing Operations, Creating 30 New Jobs",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbk1wMHloY2ZJX3VNSjdfdU93dlBBdktzbUdLeDNMNVZvTlp1TnpOeEtxeVZuTEJGQVppWUpjUXZEdWpDcmlpd3RZcnJRZURfSURQcDB1TmZkdXFleEZoOVBhRi1fdDg3YTVxa2ptaGRzRFlReUhDQml4X3BWdTBoZWRPRk1DNzBIb0hIOWl4QzJBYmdobXkxT2gxMGVMTEFBbXR1SlJWYVAzWldveVNiMFVpMXNIamVYM0dXWUxwRjk3azBaeWR6aE90X05rVVZiWmR6M3BNeUVOc21aLXctUEFJWk5QSjdRZWZhYUwtWUhuUlpsb1NVYlA0dE9WN1BSTllUNWQwNjhzdi1rX2dNeFNTckFQRWs?oc=5",
-   "source": "PA Department of Community & Economic Development (.gov)",
-   "date": "2026-10-16",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "c8024c6fdce9",
-   "title": "ICYMI: Governor Shapiro Lands Another Major Private Sector Deal for Pennsylvania, Addresses Business Leaders in Lehigh Valley",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS0xmOV9HbW1XLXhzR0E4NXFHWXRzRTZQa2xsU1BfUUI3WVVBSG10Yzd3aEpXVTRPRlIzckh4aGNUNjViXzJfZnRLWHAyYkZaSFl2V0NQaFlSLVZKU0F6VGtoNkM2OV9aNXRVNHdhT2ZDUkZvcG9YNFZlc1h0UFFOV2V4dFhzRlNXYnl3STBDRzhmbXJNY1dUZVdQdW84ZGktZ2lic3dJcU9TZjZrWXFmcmJ5V2ZjTnRsd1lKUHdOaU85UXBoeTlyNDZ4Z0xGS3F0REtMMDdLS1RxZWhtOGQ2QjFmSm9aaGRp?oc=5",
-   "source": "PA Department of Community & Economic Development (.gov)",
-   "date": "2026-10-16",
-   "tags": [],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "c69d29fa008f",
-   "title": "GSK Expands Montgomery County, Pennsylvania, Manufacturing Operations",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjYyd0tvMXVIWjg4dWoydV9CX0JDdGhlb2xxV1JtZTI3cmtBTEpwWHd4dmZCZmtpdXNSd2hkRUwtbEhjR01mUHpLNkdMNThranNDY09BVHNKZjhiYzFCV0t4dWZkS2Q2dGZZRGJZTnprUll1cjdodGdZbXlKaEFSdkFJZVI0Z1lsRzBuLUdvVW82Tmp1X3F3dHkza3lhZw?oc=5",
-   "source": "Area Development",
-   "date": "2026-10-16",
-   "tags": [],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "3c09639cdb96",
-   "title": "Kerry opens coffee extraction manufacturing facility in Pennsylvania",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTXNjRGNyUGxyWWd2R3pfRVJXQ0dvWWlJbUh3NGhOMzRkZkM2R3dxSng1MU84ekE3dXZrMjhBTkRpWWQtUzg2ZlltOW9sNW9lU2J0N3d1MG5XMFpJSTQ1aDl6azU5dWFzcjNSWFY4dXVQeWkybHkxSUQ2LVRTdjZwSzhoNDZvbGUxdFRKTk5DdVctS3ZzcldMQkhTSnJWYXE5UC1jcE1fQTVsZU52dHdmbUE0cFBEcmxOMXNQU2FqMW9xc1Bn?oc=5",
-   "source": "Plant Services",
-   "date": "2026-10-16",
-   "tags": [
-    "plant opening"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-25"
-  },
-  {
-   "id": "5a496abf634f",
-   "title": "After Welcoming China’s Electric Vehicles, This Country Is Paying the Price",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ad3drMEpQTjFSQjNNckptcHdNZktDQWdBTVA1S21lZk1MUUJZUUR3V3RtMUFEamU4bWlmNE5XMS1MUTkxWHRZTkprLUQ0X0paVHBfWUlVOFZOckg4OVYzY3k1aWxCTEZuNUZTeHIwaVNUTE1Bc2Myelg4Zw?oc=5",
-   "source": "The New York Times",
-   "date": "2026-10-16",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-29"
   }
  ]
 }

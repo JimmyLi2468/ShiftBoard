@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T08:55:35+00:00",
- "calls": 4193,
+ "generated": "2026-12-16T05:21:21+00:00",
+ "calls": 4238,
  "sources": [
   {
    "name": "Augury",
@@ -125,49 +125,49 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4711,
-   "note": "3,566 of 8,901 boards checked today, 1428 with matching jobs, 82 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&showNumPages=true."
+   "jobs": 4854,
+   "note": "3,554 of 8,902 boards checked today, 1443 with matching jobs, 305 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=1."
   },
   {
    "name": "HN Who’s Hiring",
    "kind": "aggregator",
    "status": "ok",
-   "jobs": 4,
+   "jobs": 5,
    "note": ""
   },
   {
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 60,
+   "jobs": 62,
    "note": ""
   },
   {
    "name": "News: groundbreaking facility jobs (Pennsylvania OR \"N",
    "kind": "signals",
    "status": "ok",
-   "jobs": 7,
+   "jobs": 5,
    "note": ""
   },
   {
    "name": "News: \"S/4HANA\" (migration OR \"go-live\" OR implementat",
    "kind": "signals",
    "status": "ok",
-   "jobs": 10,
+   "jobs": 9,
    "note": ""
   },
   {
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 15,
+   "jobs": 14,
    "note": ""
   },
   {
    "name": "News: plant \"begins production\" (Pennsylvania OR \"New ",
    "kind": "signals",
    "status": "ok",
-   "jobs": 4,
+   "jobs": 5,
    "note": ""
   }
  ]
