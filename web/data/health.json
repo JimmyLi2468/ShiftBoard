@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T20:31:18+00:00",
- "calls": 2725,
+ "generated": "2026-12-17T17:31:56+00:00",
+ "calls": 2769,
  "sources": [
   {
    "name": "Augury",
@@ -69,7 +69,7 @@
    "name": "Point72",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 5,
+   "jobs": 6,
    "note": ""
   },
   {
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4888,
-   "note": "2,115 of 8,902 boards checked today, 1436 with matching jobs, 2 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=1."
+   "jobs": 4918,
+   "note": "2,151 of 8,902 boards checked today, 1440 with matching jobs, 5 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=1."
   },
   {
    "name": "HN Who’s Hiring",
@@ -138,16 +138,16 @@
   {
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
-   "status": "error",
-   "jobs": 0,
-   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=new+manufacturing+plant+%28%22New+York%22+OR+%22New+Jersey%22+OR+Connecticut+OR+Pennsylvania+OR+Massachusetts+OR+Maryland%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
+   "status": "ok",
+   "jobs": 56,
+   "note": ""
   },
   {
    "name": "News: groundbreaking facility jobs (Pennsylvania OR \"N",
    "kind": "signals",
-   "status": "error",
-   "jobs": 0,
-   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=groundbreaking+facility+jobs+%28Pennsylvania+OR+%22New+Jersey%22+OR+%22New+York%22+OR+Connecticut%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
+   "status": "ok",
+   "jobs": 10,
+   "note": ""
   },
   {
    "name": "News: \"S/4HANA\" (migration OR \"go-live\" OR implementat",
@@ -160,7 +160,7 @@
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 15,
+   "jobs": 14,
    "note": ""
   },
   {
