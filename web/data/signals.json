@@ -1,6 +1,119 @@
 {
- "generated": "2026-12-17T17:31:56+00:00",
+ "generated": "2026-12-18T17:04:22+00:00",
  "items": [
+  {
+   "id": "ba6a8e87c5d5",
+   "title": "Micron to build US high-bandwidth memory packaging facility for $25B",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFA1Z1JZc0JtS2g2eDRfanhfNGYyZS1ZdDkxRlA4ZHA0V203UlVVa0tBbEhOejBrUEUtVFRZaUpkcHVsMk5hdXdQSUdjV1BTRU1JQS1iXy1FMlFNMWwxek1qb1hMWFctNWl5Nm1jOVlaS1FVQUZNaEV6c1R2RzlXWmdNTWVNMW5UZWpLbjFVTWY4ZHpzNmxnbGVxcVUzVFFuUHRNWHlBSQ?oc=5",
+   "source": "SiliconANGLE",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "90827d61c3e3",
+   "title": "Micron plans $25 billion AI memory chip packaging plant in New York",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lVTAxbHZvZUVLWGJubjRyTi1IeGc3VHpRUFpWNm5lcm9ReDQ1NFB2U2NQTDBMZEpLdFBiQm13c0d1bUg0LXdBWnY3MFpOdzl2TmlMSUZlcjV0cTl6TklpMXVFWFVSVzdzcTZRaHhycWNTRW1iZEhfRW1yRk4?oc=5",
+   "source": "Quartz",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "dc91bd374dd8",
+   "title": "Micron Plans HBM Packaging Facility in New York",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzNSVEhnRkFndkxxcFlGaHptRzhhRnhjMXhfUmg4UEhib09zdkRyS0ZWWlZycWhqd1Z1Z0FxNjN0OUctbE5aLVBVYjE4Q0U2MTR2VDZoV19YSFh2OVJmNDlYVnk1YmRWMmFqWDRaWEQ0N3p4eDE2YjhRT2tMN2MtdXZYaw?oc=5",
+   "source": "remio",
+   "date": "2026-12-18",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "87333cf6e806",
+   "title": "Micron plans $25 billion chip packaging plant in Oneida County",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0l6OXNQVzFiREFrOTJzektQTndFZmxqUEZNN2lndk9qd2k2aW5DdDdTQ3QyR0VJRERPdk5JU0NKbGNnanVnNkM2SDk4S1dmYV9XUDhlVmNIbTNhMDJ6VmJrYTZMdVNhY0FvNk9HWUM3STRGNkQzQlFjeEJ0RndPRjhyZ1VDSXNRdnZ6TjhRVUM3SnpIaG1wbUZZaW5US1BWeHFxVw?oc=5",
+   "source": "Fingerlakes1.com",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "923f3291d628",
+   "title": "JBIC to Lend About $140 Million for New Semiconductor Plant in New York State, $410 Million Total in Coordination with US Banks",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qWWtMMXVManpWQlNoX3ppVEJTUk43VFNkTFRBV1EtYUhxVzJHbE1PZ3EtUGJOc0o3OGZOdDZLM2dDOHFzb0hydFFwb1VHcWp4cjU0bFlDUXBIdUFubXB2bGJaSWwxa19DVnh6RktOSzRzYWlKZ0E?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "f6342b3e73f5",
+   "title": "Micron To Invest $25bn In New York Facility For AI Memory Production",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHNyWnNGQ2pKZ0xDcEdRNnVqRFNiY1owYTdjb0lRMzY5dmVWSmtuaUZISmVlVUxsYXJXUjZKVVltbWtTaEhyWlpJSlpGcjVxQWw2alFSTm01YlJkcENNd2xoWVRqZFg1RGtNOFQ5U0tTOU5NMU01MHY3ZlZfNldkZjNuaWx4NjRHZk1VQlRORzRJUEE?oc=5",
+   "source": "Arise News",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "4163b4078ad0",
+   "title": "Micron Plans $100 Billion Memory Chip Complex in New York",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfd2M5bEFnc0o1NUQtTDBycmpraXhSYUpKejc3VlFyOG9WcFUzTFlkM1liZXVwNnRLVkd0R2ZIeFBHVFY0a1hWWVRBbHg0UXVyeHFNVjFRckM?oc=5",
+   "source": "www.tokenpost.com",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "6a8015820d06",
+   "title": "RKON - Private Equity IT Services",
+   "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFA5cVBkekFwRUl2S0JMWlE2T0xsSHN4MEhmejFxeTRNb1hwdGtZQy1paVJSTjZFT19kcDgyMg?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-18",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "87c65c4c8d0f",
+   "title": "TRM closes $240m special situations fund; RA Capital, Forbion lead $285m biotech launch",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcC1OaE15bFlEX3F2U1VzTURodThGOEtzbkJYbjV4NFRxRDJJZHpBRDE0b3NRQ0VibWV2SUxuOGg0TDVTZWd2RXFZNmhmc1BSaXpQeGRsdS05QzIwMVBILWZHYnBCdXFfd1dIZW9EcXJPMm5sR3dHcHU2U0pNQUNvMl9YSl9VNF9Hb00xZHJRS2wtTDdmbjhzYklqX3ZSUDZtRkRHdkg3dGRFV3ROWGR3dlZqWFh2YTVmS2lDTHJVUEl2WGxlZXJtNQ?oc=5",
+   "source": "Alternatives Watch",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-18"
+  },
   {
    "id": "82294eb99580",
    "title": "Micron Doubles Down on New York: Governor Hochul Announces Micron to Establish $25 Billion Semiconductor Advanced Packaging Facility in Oneida County, Further Solidifying New York as the Chip Capital of the Nation | Empire State Development",
@@ -213,6 +326,132 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "36ae1c883c80",
+   "title": "Micron will invest $25 billion in building an AI memory manufacturing plant in New York",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUgtUFJnMUppeXhuUHMyZzk3b2xobFY3YW9YamIyektVSmc0RTlhNU84UnRwM0VRd201V3RFQ1dUc0hOaXZ0TDlBV2xHNEZYdExwbjRiU09MZTRXWTVWejdIY05zMnBSeFJaVUVnblBLOThTUmlCME9NWXdrN3FoRXlJeUpKR0pFdGlSN0Nuc1pJemFVVDctSVhlN29OcjluQjBpcmdkR2FUUk8zNUZ1VnlWdmlQZWRIVWc?oc=5",
+   "source": "Oninvest",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "94342b624f7a",
+   "title": "Micron to spend $25bn on HBM packaging plant in New York",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGdxaTQ4eVVKYThpQnphQzZuaWVJRTAyb0EzLUVCOHctOHkzMWlCLUlxSURuWTgzQXgxZGhKb1ZXcmhkOEVOaVJzVWsxd1pMQm1TUTlzXzBPTFRXbHBaTzkzNkRmTUFhNGhoSWZ5ZUozdWRkUTVRd3d1d3BkWUtYaFVMdUtnV2c0MUNQeDdYNmwwMGVUWV9kbWh6RXhMQ1hZenI1dFVacXVLZWpHcmZFUnlB?oc=5",
+   "source": "Electronics Weekly",
+   "date": "2026-12-17",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "555619edc258",
+   "title": "‘Wow!’: Micron invests $25B in Marcy, creates 18K jobs",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOEN6SGthTGZTaEo4RXhlb09hVVJ6N1M2ekRRb1gxY1NUQ00wc1dXWDVHcDdoX3M5MVhpVkVMX3FZREZqSXRtazJFb2VsQlZoUnc5VDZMaFB6ZV9Cd0hFTm1XXzdJaDVFUVdjV2FsZ1RQX0EwWXFVTnhVLW01QmRDcUtmUkh6bjBxaXJNZFRfRmVRTWVydEE?oc=5",
+   "source": "Oneida Dispatch",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "4d733b862acc",
+   "title": "Shapiro directs $32.2M to prep industrial sites, including a 50-acre advanced manufacturing parcel near Pittsburgh airport",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmt0bDNacmZyZk1tc1ZHQmFWekxiZnBINmExaXhQa3BsemRrZjJlRm5feXdCaWpkM3ozUjRhZHM3bXhHQlprQ1lqZjRpVHhHdkxkUlFsUnMwLW1OOV9rU1BMaENiWG5TaDJ3WXdIVi1CeE85Zm5SMVRNUzFUT3diS3JQQWVwaWoxXzg1eE5hRjduMi1DODcwQndKTVRWenhXMUNB?oc=5",
+   "source": "The Business Journals",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "39cc92efc53f",
+   "title": "Micron to invest $25B in Marcy, New York, for high-bandwidth memory site (MU)",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWpfY2dNQnlQZ0ZXbVFPdlExTFRZVndDYUF5aDVlUUctR0w5QXg5LUVpZmNqS2EtN0VZVGJ5cm03WTZSY1N3eHFDRVFEQzc3WEVrdVdTTTg2UFNVZE5OR0Q4U1FUWGhQeG96ellqQ3JIbnVQeXRJLTV2RFB1TWVXalFHelNpWnVKeDVWYktkNUV4VGxlQjFXWE9fdlRDaklsTmYweDM0Wnl0Zkk?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "60db102d7b53",
+   "title": "Micron Plans Its First U.S. HBM Packaging Site in New York",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaENMRmRzUWVaMWloWXBpTkFUZndyZzM4QVNzNF81ajFNbUk5SmZ6b2dQXy1RWVpyekN4aVdRS1RDckhHUDZYQXQxVUFWZGRvYmtaVk1wUk1QMVRPY09SVkFqWkR2SHFQSHg3ZzVqMldRQmJJYnBKdFNTR3Z1TTNERXhJSXpLdw?oc=5",
+   "source": "Unite.AI",
+   "date": "2026-12-17",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "0c56c9f591bd",
+   "title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdWVYamxDaWxkcGoyVEMzbHZfd2VVLVZjUENBOTZ2bkZKbzNSRnktTHBpZU1oRVBMaFpmbUJmcVpiNEthbWpzQWhoV0Iwekh3RC1ZUTR4eWVJbE5BYmRHdWZJQURZLXc0MzRQYVg2NGZEVFJYYl9QN0xYTDdJRnVRY3dMVjdsOGpWcWZoOXp0Y3lGZUhsQS1rc2ZhVU03TXJldDRweUc4dzVXZlAtU0NsNkNyemtGS0QxSFRfTTk5RkVMencyM2hRZUczQXdOenA4dGtxV25uaEYtWHJ6WUhGYy1rZVp1MGs2RXRMRlNaSml5eFducnlfbWk2TVpISVZCdUNDd0k2WEZrS19xeTF5bllid0fSAZoCQVVfeXFMTllFTkJfTUZhaW9kcy1YdVgwSWZLb1pkY1l5NVQ5ZXE0c2FQaUl2eWlaYVVVdlo0MVd3YUwtcjgwQUd5ZWlrSTRlUG41Q1ByVUZXVmVTYVdEZ0hMYWoxRlE0bTloQTAtM1FYeG5lZDdCeDBzcHBCNjNGekhCRTdVOTloMHA0UHhoVUlBLWliWEJoVDh0U19CU1hKQ1owM3E1cHV2QWFaQUhSWUYxMi1ZSWJxQ0Vvd3RFdkFFV19OaEdjWFJHN2hyYWtONV9nRjh1cGdJY1FDRFpDTnE2OVU5NDJBdVZvV285QjNwNXFuZVBJbUkwMzV0emhSS19NQ3ltTDlBU1BlMkRuRDc0R0VsMVotV1RFSjl3ZWRB?oc=5",
+   "source": "The Manila Times",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "67e2af302359",
+   "title": "Micron Plans $25 Billion Advanced Packaging Site In Marcy, New York, For High-Bandwidth Memory",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzg0amJqVXkzZTFUcUpXM21uQmV1dHE3d3VhRy1Yb0hBYW5GOGpIUWI5NW0ycWV6TENES3RZNmJ3cWlDYzgteXNoRngxd2p3Vm9MLTNuSktjX2ZkdTR2T1M1Ry1EVmxTY2ZWeXJwQ2Q0WmplcWlEOWE3SG96TktoVjA1c1NlWF9CaWJuUDF5R2xrTkp3M0pacWFlUkYwY2IyNUNDNkRuWUJNZGxmWFQxYg?oc=5",
+   "source": "Pulse 2.0",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "851cbb020e64",
+   "title": "The hidden supply chain planning risks of an SAP S/4HANA migration",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdklEMTc3X2VRZnpJeUQyMG5mVWlLOUVMY2R1TFZidGR6TlBubXBRdzRIUy1KbW4xTnZpM0NaN0h3c2dmUnhzRlllZjlGUzRvRk5URHBlblpFblF2WWVST2dkNk11a3lRc1FtTHc1a0FYM1ozOTdhM0Z1dHdMVU45ZTVyRQ?oc=5",
+   "source": "Supply Chain Management Review",
+   "date": "2026-12-17",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "094943260af3",
+   "title": "How one energy giant brought $1 billion in procurement spend under management",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT3M1cDFnak5Gc3NtTnpSbWdRV3E3NHg4c1lQbkoxNDVLdEt4d0Fmd0UzalBtSmlLa0J0cGczWWVwZmhYMHBIRXB6MXZQalpvVTBLTnkzOXVHVjRTNGc3WmJhVVRkRngwdHl5MVhYNlJsdHUwa0ItTWZJMm1YRWxNbTRBVnVCYWNWMlE?oc=5",
+   "source": "Supply Chain Management Review",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "8901c5bc1f2a",
    "title": "SAP Expert Arun Natesan Discusses Migration to S/4HANA",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGFqNDJTcDN6NzduNlFhVFdCSE5uQUlaZ1h1Nk9iRzNTdnFqa2FfbGoxTDlhSDNfam1CNGh0Y0hIV1B4OXBRVVJ1TXcyU0RSTFd1Y2dHNTVWdnBLalk5YlpZcnZ6YVhjSVhpVTBYMHE5V1Q0a2RaM3FuTVUwYkJNcXljbUNEMlNjSzBVQnZQQjFuUUpzTmVxZW9LTmdwOXI4VXNsSEZPdHJkSDVDVDJETk5n?oc=5",
@@ -288,6 +527,19 @@
    "state": null,
    "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "8288fd504989",
+   "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGU1Z2lFdTdjOGpuWE0xMUlYWWxsRHlzNjNUVFlaSzdHUWcwU3VJVzFoY05jVmtFU0xXQjRkczB3YkRKcnI2YkpTMS02VHI4a3I3ajZiMUpnaEVYUjJSVWZNWjVLWlpfSmQ0RnR0QUZkaXJyRGkwSEktbTg2VnZNMWFrbUpiTjFnWFE?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-16",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "TX",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "01036e2b8137",
@@ -437,6 +689,28 @@
    "state": null,
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "3bb21d62b8ac",
+   "title": "Bristol-Myers Squibb’s Cell Therapy Manufacturing Facility, Devens, US",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2dRMmo5TTZRTDZreUtzSGNobUVhNGlHMTh0dmwzdmJEWkJOUEQzYnNiUjdsVndhTlAzUEFLcFdMU1FBUlpEQ21PNk5XaTdkM1lvTkVDX21iS0daRGlzTFhFWkpOQS1ucGxheHo0N040LUVoWHVlWnJJSlZPNEd2REFpbjlMb1psUTdUODYxcFhLNlJ6LUF3?oc=5",
+   "source": "Pharmaceutical Technology",
+   "date": "2026-12-15",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "b64abcff445a",
+   "title": "Private equity: US Deals 2027 outlook",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMFB6VzFOcmxiZGE2YXZHMmF4WVVWMHkzSWszTjJhbDlrZEdiZ3YyLUhTMHdEeURCUTZ0c1pQamtTbzJLNDFaSXRJY0JkYi1lRDZoZHBHWkJicHRYUUNSZjlRTmxEam5kQy04Q3ljVTJHUGp2TktqdlFpeFdrNnFRZFRjS19sQWo2R2Y4VDVMc2hIemRGNEpnektsOEpCdw?oc=5",
+   "source": "PwC",
+   "date": "2026-12-15",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "edfd6e1fd7f2",
@@ -662,6 +936,17 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "8e31748cc188",
+   "title": "Stellantis calls off sale of Canadian auto plant despite shifting Jeep production plans to US",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mY2ZBUlBvYlBkTkFmQ3kwcUUxMGwyUEFGbVVaUHVrZ3BkRVdzeDdreFF0bllocVlKUm9IbUs5RXFyZGVVdFZyOU5oblJtaWRGX25IUFc2X3F5MVBmdWxkd0pvVHJQR2F1M3JfZFdTYVpwdw?oc=5",
+   "source": "Boston Herald",
+   "date": "2026-12-12",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "7c9eb5d05b05",
@@ -1476,6 +1761,19 @@
    "state": "MA",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "e7bded7119ae",
+   "title": "Extending SAP S/4HANA® Cloud Public Edition to Vietnam: A Localized, Data-Ready ERP Foundation for CBI’s Growing Manufacturing Operations | Case Studies | ABeam Consulting Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81WnhmcXRmcDRzWm1SZkRLaTcybDhHVXNRNzZBOXVsUmZGRy15RW5oS01PZ2NvemhYMmVNLVdsT1RDWXZ3X1FVb20tc0psTmZWRGdmN1Q1aGEwZw?oc=5",
+   "source": "ABeam Consulting",
+   "date": "2026-12-08",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "e0ef2d7a98f2",
@@ -8601,39 +8899,6 @@
    "state": null,
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-11-14"
-  },
-  {
-   "id": "ae45e94d239c",
-   "title": "7 Best ERP Consultants for Automotive Manufacturers Implementing Cloud ERP",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWGZQZF8zbW9yNEtvNmZJMmRfZHp1TV9IaUNuNTRtNHQ5VHJLZEh0ZWJVUFZoekFVZkZSN1ZnaVF5Rjh4ZlFPOEF5SEhseTRFbW5FbS1jQUZjTk9OUXRuQmE3YWlLRnRqTmJ1S0ItS2w5YlNQX1MyZWtFdjMxZk1lVmNZOTlZYW01YWR0SGlyOF9pZ3dDTFduTkRjMVg5blNtakxSYllPT0NEYk9hd2RTNTZKMjdneEF3NlBQVg?oc=5",
-   "source": "Big News Network.com",
-   "date": "2026-10-18",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "f54bd386a9c0",
-   "title": "Shock 47pc retrospective change wipes out private equity’s tax break",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZS1jSDlEWEZXdWUyem4yMDFEcjZsNXF5WnlYdU1VU3J1Q3Uzelg1UE16NFhsU19jYTd3dXhYV0hkaTF2RWctVDhqU2dmNDl5Q2ZRVGhGb2hNTkU5WU01WXVMeURKYW03NUNXUXhWVTdyLVpyYm9JZTloeFpyLVNuXzJYVFRSMV9qLXpOckNidWM1NWJtNjBmV1ZIR1pqeUVzaTFZZXluU1pVYXRJeU1TeUZxOFdUaUg3c3U3a2EzdGc0QXM?oc=5",
-   "source": "AFR",
-   "date": "2026-10-18",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "45f69450524c",
-   "title": "John Harbaugh says no Giants QB decision yet after J.J. McCarthy replaces Jameis Winston",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdjUySVZIcEQ0TTBFa00wWDhIUm5qR0hKS3RyMHg4STJHa25taHEzV1JVWGN6YlVkV2lvUWhKLUh1MVdmcDN5Y1p0eGhadi1hZnBfN3JDYVUtLTIxYW1MLUR1VkNzT2tQT1NJemFxWVBhUW9TNE5WRXI2dmI2Ylh0azdQSmhXelpIZUdsLWRlWjdGcU0wQ3MyTmVHbk9kYmw3Nk9Wck5kSldiUk0yX3FGcjdIb2daRDdhQkxZcWZ6TXdXRGZh?oc=5",
-   "source": "WSLS",
-   "date": "2026-10-18",
-   "tags": [],
-   "state": null,
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-29"
   }
  ]
 }
