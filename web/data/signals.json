@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-18T17:04:22+00:00",
+ "generated": "2026-12-19T16:12:59+00:00",
  "items": [
+  {
+   "id": "d49bd3689f9a",
+   "title": "Micron to Invest $25 Billion in New York HBM Advanced Packaging Plant; Samsung's Texas Investment Raised to $133 Billion",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82LU9rZnR0VDVlYjQtbjBvWUp0cC1nSXZUQ0xJWTZFcy1UMVdPbkloU09qaUJKMGd0aTVUT2Ntc1NZOEhDS09nSks1eS10dWxaWU81VWliN3ljY1p5T0dmR1JzTUVDMEY4THNUMC10UHpSODAtM3c?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-19",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "c68be5d0ff22",
+   "title": "Micron plans $25bn advanced packaging site in upstate New York",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbTZxbFEtWUFwdUUzU3hFUy1SZUR1eG1WUm5yWnlZWEprVW9GbUtLajdYajFRMjRxc19PeGdMeWVReTRCaG1Zbk1zZG5hQWpJVzExZjZGdzFiUmd3bjN6YzQtcmY2T1c0ZU45d2ppeHF4VHByLUJvQmZHRjR1cGxoNkZockdjWnRfTDBpcTdLanh5Ymxha0E?oc=5",
+   "source": "London Daily News",
+   "date": "2026-12-19",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-19"
+  },
   {
    "id": "ba6a8e87c5d5",
    "title": "Micron to build US high-bandwidth memory packaging facility for $25B",
@@ -113,6 +137,56 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "5e55004a3462",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy10dF91Tjg1SjFJS21JWEs4Q0JLMVczd0hDYjA2WHAtY01sZTRpWUNuSjZMdVpONl9LaUJmdWNfa0R3TUpLMndqcHN2QW11aFZ2OExsV3VDZVVYT2h5VFZxX1ZhNEFRWnZqZkw2SlFIVllxZl9UckNwN1J0X3FWOGxqOEF5dkMwQ2ZJb1A2MzlXeVZrQmZNNEw5Q3hPWjDSAaQBQVVfeXFMUEZOVmxkWktfQnpEdkZZYnpQcjhXTkdCM2p2NlpzWFh0M3JQSS02c2NkSm5UWDNabm9zSTJkdGl2RW5ld2RZRGVOWHFnMndyUzVjTm1VbzdFTUdBaElSTmlvamY4WlJWUmlyU2FhZ05JcEdmXzVXcTcyWmpUZGhEZHFlNHF5NC1xMzJGYkdPNEY0bV9QZDJSQXZZQ2dpcjUyc1VUVFA?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "67159cc6b512",
+   "title": "Micron Invests $25B in New York Packaging Site, Expands Apple Deal",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWEhzTGh2aFdkSXBoNmgxUWdlUlhaSHVzTXdNR3JXZmRaVDY3WXFWbzhScGFGQ3hGazdzNkNnU1FIUFBxRGo5WnZVWFNIdVBfdXc1aXAxbGdJdFlWdmozR0kycUhSZkxSU2xlQnpPcnlXMGpDMk5ETm9ocHJNT3RCd2ZYeXBWNUoza1BSbGg2Yw?oc=5",
+   "source": "Thomasnet",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "90eda0c0b623",
+   "title": "Hartford’s former Colt’s manufacturing site designated National Historical Park",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMmp6Zi1iOTRvVlNHLUtvS1k0a0s1bi1sRGtneXE2ZHByTV9JWTE1Q0YxQ1ZMNzk1aHN4WUZBdzYyc0RzcllVbmNDQnpleWVHY1hOcTBMZWpxaTBIVC1vUmVqUHZ6Tm51aXl3N08wdFFid3JQMHBUdV9GYmRXLXM3TWdtbWZLN3hFQnBDRk56TDFscDRnSmYtYnJCUk53aDFfNXdwdkdHdHRRM1MydVZFa0NXMXlUVi1iSmc?oc=5",
+   "source": "Connecticut Public",
+   "date": "2026-12-18",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "0856f4e8affd",
+   "title": "A $100 Billion Chip Plant Is Sparking a Real Estate Boom in America's Hottest Housing Market",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHVLajRaS3hETWxreFFxTUxCZlFkSUp3VXF6UnNNemlRQjZRQlhiTTBpVGZoazRSYkRJRmxrbGdkd191MElhSjhiMTF5WkUzaWJPZXp6ZU1vaUFhNDZhdmRpR19rdWZTLUF6ZFBBd25CcnNxeGl1bGZBOE1IaDZyYUl3cEJkUmxIWnlr?oc=5",
+   "source": "Realtor.com",
+   "date": "2026-12-18",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "82294eb99580",
@@ -713,6 +787,17 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "1672d2d9cf56",
+   "title": "Sequoia eyes big CV for $16bn Stripe exposure",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMi1oeC1fX3BjOW1nNjBITnVSSE1vZGlzWXFJNUJWYlptLVFtTUNnWGVwSzhlZFBiX2E2OVFQcGtQbDlGc3A0Z2ZOX1N5aFRST2hhZ1VSZ0FfZU41TmtQaERENXVEUW5BZ1FjRWNiYUhyaUctRFJTQ1FVd1NrUnhkbUQ4TDRrSkVMRlYyVjNTcWxsZw?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-12-15",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "edfd6e1fd7f2",
    "title": "Serbia still investigating cause of blasts at factory explosive plant that killed 13, injured 1,700",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMGNsdDVYNG1DZ3U5MGtXaUtOUXFFSlpRX1FQazU4d1JWRC1VcVRJeVY1MGRpNzc5TEprY3l3SExYdHJFNzhJdFdCNHVXSDFSWFQzY0J0QmZpVkpxWkp3VGRjS1VtaWVidi1LYzJLNFhXMVROYklkZ2R4TU1YV1lEaFdCWUl3aGJadHhHcnppVzE4NkRqaWc5aU5aV0owSkRVbUo4dE5sQVFaUVc5clZ1cWhLX2xkWGNlTlFqYWFpSlpRUQ?oc=5",
@@ -1180,6 +1265,17 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "89403f7bc192",
+   "title": "Hudson River | Hazardous Waste",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iYnJycXRzWWZBc25VRWFIb2dBUUhtRTg3TktpMVk1V1lrQkJLcGRXMW9GZDA1WHBHeUVMVWlOTEt5Q0lCLW9DUG5ieERhTVY5d0ZJMG0xSVJzVXBtX2oxbw?oc=5",
+   "source": "NOAA (.gov)",
+   "date": "2026-12-11",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "4d89f8c6e30b",
    "title": "State Invests to Boost Business Growth, Several Regional Firms Benefit",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbVQtbHZRMWw3OC1YT3VvdGV4WWVMUXJqSFBfVmQ3S1FNdGZyc2hhbkN2blB0dEM5dlZ0MFdKZ2xTWUZqWGkyYmtoNnIwc2RfY3A3NlVjamhDSUttelJuMDBtZThHeXdYODZERGt2REw4WWFQV3JrTlFwb3VNVll3VVI3MmRHYURhZzFVc1hmNFpfai1iUDN3U2dSc0YxOW9QTnlyeTNWRlB6ZndHME9TMUdfenI3VTFacmR2SDE3ajJHaDBsS2VXaQ?oc=5",
@@ -1560,6 +1656,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "57f05d84d251",
+   "title": "Splitstone carves out £560M MWI animal health arm from Cencora",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2JDVXk1a0Vyd0FNUXBZbGUwb09LWWVYWTBLRERLSHdlTVJrWE5CYks1eTB0bFd1cVdSQmZEWE0wR21QTi1pNE5TamdFSTF2a0ZodFFFT1RUTDU4UXk2UERhN1VwXzF1aFZSZk90My1JdUJtSmJJcmpHZzY5a2oybW9DM3hfN1hnc2xxWnhCNjNYVFE2MkliWmFSbw?oc=5",
+   "source": "Dealroom",
+   "date": "2026-12-09",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "152132ba4f69",
@@ -8796,109 +8903,6 @@
    "state": null,
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-11-05"
-  },
-  {
-   "id": "73d53fff7ee5",
-   "title": "GSK Investing $800M in Biopharma Manufacturing in Pennsylvania",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNllWUVZnWnItUGNUYXJZdnhqd0Z6aXNsQ2gzQ0hHd1VyeVhreFoxSkNiZU9ndFhZTGxUdkZjb0tDaHFCUFJfNGlaRTJUWU1xMEQ3MzVodlhXdzZuVm1RMTd5WjdLd3pxVjEwb2VGcFY1MlZNejlzeGEtdU5wYzhzRTdRdUVvZWs?oc=5",
-   "source": "New Jersey Business & Industry Association",
-   "date": "2026-10-19",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "8b0875364664",
-   "title": "Baker Hughes expands compressor manufacturing and testing facility in France",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR0YxdnV2cGJHajdkT2Z1STQxMmNQSjE1OW5CRjhFNXZnd1Axc01OdGcyajFnVmJsUVJhNHVPWGxjZlVuSTcyQmZ5LWtyT3ROcEt5RU5ZTmV4NTJZZG5NaERpY1RSd3FhTzhDVHhhVzBhR1Z5dk1MQTd0bGZES0R4ODBvTVhTbHVQYXFyWEVDamtRSGRETkhhQVRqV21Mc1RRZG1MY2YxOXNSUGFGRHUwQU8zVHc0VGdHcWhXQmtCVUM5ODJrMmhvbW1iMHlVcGs?oc=5",
-   "source": "Plant Services",
-   "date": "2026-10-19",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "cc5036f4c983",
-   "title": "Napino Auto & Electronics Appoints Uttam Aggarwal as Group CIO",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOenNMMlM0TDZkb09udzZYWWxuUlpXR0YzVW9pcEZ2REZpSlJBMnBTVWtxNVpwQ1RKX0p3MmJvVEtaUTY0RHpHTUh5bXN3eWc4OWRNNEY4QTlkbllOYVRwMnRfeklBNk1SRU96R2NEeUZzN2Y5TERiSjVnc3VzNUNIVzdVTjV3U2pZeENVYURDSnJLWEFadnpwMUNTUQ?oc=5",
-   "source": "Konsulteer",
-   "date": "2026-10-19",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "81a4b2bbff27",
-   "title": "Why South Korea Became Private Equity's Favorite New Playgro",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT3F0Mko3MXc1bzU1dlVWdHFseW4zS3E0T0pvdE5yVklsaG1QUjNSQkk3VEwzV1NMejZYV2RGNnZyLVIwcUcxS2l2Z0tIMFNCODd4WDNpQmdGejZMYXh5NTNtSUJUNnBmbzZUYWY0enp0NVZGcC12QTlwMm9fYjFFZV9QUUtEZGh6VWVN?oc=5",
-   "source": "ИФЗ РАН",
-   "date": "2026-10-19",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "aac9b8a95330",
-   "title": "Top 10 Best IT Consulting Firms In Germany 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWl9ZUjBvX25EX1VPMjFySmgtMlJhVjQ0YmFkZUtJR2FMZVpsOTZncXotaXFOZVRCM1IzVzdVbGVvSmJEZ0djUUtzRDhHQW9ySGRydDhBOGNhV2V0dWUtVEVSaW9nRVpsclEwOWxYTGY5VWs?oc=5",
-   "source": "Nubia Magazine!",
-   "date": "2026-10-19",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "659a09019697",
-   "title": "The 540: Thrifting haul vlog with 10 News Producer Caroline Rogers",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uVFUzTmZTT0NwX0ROZFgxb256Wnd2WktZeW1CTHJoV1dzUXVFZmZfM190ZGhLYjZUUUlqaHMwVTBpb213b3czVldJQU1CT3pHZDE3Y1lJdWpad3RYckItNV95Q3JzMFFLZ2lyRm56aFZkdEctWnc?oc=5",
-   "source": "WSLS",
-   "date": "2026-10-19",
-   "tags": [],
-   "state": null,
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "43b5a5856970",
-   "title": "GlobalFoundries To Make AI Chip Parts For TSMC In $5bn Deal",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YOUFCLWNRMHFFTGJURjJBMnN6ZzFkdGNzUV9GNHFWa2NOaHJ6ZExJa3FDdmZVT055WGpWdTY0ZGVyOGFXd1I3VVQ5Y0EtUGFxWll3VFFQYWdYOHRyRy1lRm1vcTVaUXZWSE9mV3F1M2VMTE9HejFtc3RMUDRKUlU?oc=5",
-   "source": "Silicon UK",
-   "date": "2026-10-19",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "4ff47e25a832",
-   "title": "Shamrock AI Raises $5M Seed Funding Led by Endiya Partners",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQXdmeFFQWTJxd1p1Qld6NHY5NHlRQ2ZVUTI2REtQUmwxQXpDYzhnVjEwLUplZGsxUUNFbENwdlR3clVfaV8waUI5d0dvNGRlRTN0UGE2TGVSQU4wdjVsN0hrSGtocjdEcFZPSk53MDNhRFd4WlQ4ZllCMFFtOXZXV2NPWHduZEUta0p4YzhEd25zTld5MVRocW80aV9kMzM0REM5VWFSSWNnd2s2YUhGYWdsT3dUaTZW?oc=5",
-   "source": "KARV Tech Insider",
-   "date": "2026-10-19",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "dd1bada9c84d",
-   "title": "Highness Microelectronics commissions new glass line, targets 10-40% cost savings",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDJ1c09tMlpKX1hDenB4WUtwdGpERGtBR09sTlFLZEFWV3ZVT1FtWHFHdzhnSW9QazJCVExjWnFsQkFlVXRPTG1jQ3N2U1dCb3RieFpqSDZNYkN6dkZLeVZPMWh6WkJqalFCaGRvZ2NWM01jYzdYOF9faFlxRGtWSi04UXlRbzBlTWp0SjU3cVo4ZEcxRnI2RktDWjNzRkNlRTlXVGo1RTBZNkV4TGVLMjFvSm1WeTVFWU5VNllGUQ?oc=5",
-   "source": "scanx.trade",
-   "date": "2026-10-19",
-   "tags": [],
-   "state": null,
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-11-14"
   }
  ]
 }
