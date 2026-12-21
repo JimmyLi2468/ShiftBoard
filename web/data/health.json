@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T16:28:10+00:00",
- "calls": 4870,
+ "generated": "2026-12-21T20:31:35+00:00",
+ "calls": 4594,
  "sources": [
   {
    "name": "Augury",
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4720,
-   "note": "4,000 of 8,902 boards checked today, 1433 with matching jobs, 30 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=1."
+   "jobs": 4611,
+   "note": "3,901 of 8,902 boards checked today, 1427 with matching jobs, 320 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=1."
   },
   {
    "name": "HN Who’s Hiring",
@@ -138,15 +138,15 @@
   {
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
-   "status": "ok",
-   "jobs": 58,
-   "note": ""
+   "status": "error",
+   "jobs": 0,
+   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=new+manufacturing+plant+%28%22New+York%22+OR+%22New+Jersey%22+OR+Connecticut+OR+Pennsylvania+OR+Massachusetts+OR+Maryland%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
   },
   {
    "name": "News: groundbreaking facility jobs (Pennsylvania OR \"N",
    "kind": "signals",
    "status": "ok",
-   "jobs": 9,
+   "jobs": 8,
    "note": ""
   },
   {
@@ -159,15 +159,15 @@
   {
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
-   "status": "ok",
-   "jobs": 23,
-   "note": ""
+   "status": "error",
+   "jobs": 0,
+   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=carve-out+manufacturing+%22private+equity%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
   },
   {
    "name": "News: plant \"begins production\" (Pennsylvania OR \"New ",
    "kind": "signals",
    "status": "ok",
-   "jobs": 3,
+   "jobs": 2,
    "note": ""
   }
  ]

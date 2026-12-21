@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:28:10+00:00",
+ "generated": "2026-12-21T20:31:35+00:00",
  "items": [
   {
    "id": "d950e517ee8a",
@@ -48,6 +48,17 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-20"
+  },
+  {
+   "id": "fd30419dd8f9",
+   "title": "Microexcel - Enterprise Software Integration",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBOVUdrTTN4N05FQVRiaDBoWWJpVEptRFhUUUlMbC1LdzVYVTJFLWpDT3dBaXlrcVVabXdqb1dEVEZoR0hz?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-19",
+   "tags": [],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "ba6a8e87c5d5",
@@ -1067,6 +1078,17 @@
    "state": null,
    "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "7a7b54d489ff",
+   "title": "Syntax - Enterprise ERP Cloud Services",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFA3VEV4cnIza1dZaWNnRG5UNnc5NEdaRVlGR0dKQ1EtQkFfMFR5VnNBcVNXX21SakhQYlNWX1Rrcw?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-13",
+   "tags": [],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "5ee9975be489",
@@ -8538,142 +8560,6 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-11-03"
-  },
-  {
-   "id": "2967164f1c50",
-   "title": "Inspired Capital closes $450m fourth fund; Monomoy hits hard cap on debut family fund",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkJxbWs5ZlBhbVVjeVdPd3NuMDBna3JFTmN2dTNHNFp6QnZqcXEyMTlldk0tNzltc2ZCb1dLcUZzU3hIckx1WGlCYWlkM01LMlRJUUw5WmsyejhpaF9GRURYQUNwRlc2MG1SdnRiUVlya2t1QnAyaTlKVXJVTGdNWUl3aUgyeThyZzY3X2JJM0dzalJsdUJMdk1XRXEyZjlRZkJjbEJJYVNldk0?oc=5",
-   "source": "Alternatives Watch",
-   "date": "2026-10-21",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "4335f14f9d47",
-   "title": "Axing private equity tax break is okay, but not retrospectively",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWZ3TlNHNWt5LWFEVG9jYVpoRUgtUm9BdF9xUFNNZ1B0NG5Md2pnekYtaHl4ckt0bW1KWjFORXltMzVUeVZ0V05VaDBNLS1zdkdPdjJzOUxTZnZDZjZXd3hIcFhxRDNMQnp4V2xzZGhSVW1BUDNoZDRpWGJzM2ZYQW9oSE9RTVdGUDZMbTJ6WVFVLU5DRkRJQkxzM3U3UlhFMUs4cms3dEFJM25sNUdGcFdzeTIzb0lra2JB?oc=5",
-   "source": "AFR",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "f54171d6b468",
-   "title": "New York investor buys second Kansas City manufacturing facility in recent months",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0lwNjFyWmVpaXhKSlpnXzl6SV9kYzE5akdXcmxtdHhiTW1Sb1dYaWUxU3ZxVlJUOUpjQmdPYk9xV1BobFhpcUxjeDRjbER4bzRaV2tnSGdiQ25GQnhvZTlqUWQzYndfTl95MklKYVNvWEx5RUVnTnVwaEZiMHNQdkhzTkxzcm9mZTBCYzBLZnBqOW5iOTJTN003WTZkMGFHcGRCNlR1ZkVYUWJDRXk0?oc=5",
-   "source": "The Business Journals",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "ad65cc91e10e",
-   "title": "Micron Funds Critical Minerals Refining in New York, Bolstering Domestic Semiconductor Materials Supply Chain",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DTm9vNF92UHVVXy0tZ1hGM3gwR25RdnZWSWtmOFgtNG1mN1JncW84SlVOY0E1UVlYTldqak9ZeEJBQ0QzVC1lTlhzXzRCa1hrT3NoemEwQ2FQa1RQY2Z2M2otdTRkQ1BCRTdMTkdVZmJ0aEFxZ1E?oc=5",
-   "source": "BigGo Finance",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "861d9717ba6d",
-   "title": "Phoenix Tailings $375M Rare Earth Plant in Rochester, NY - News and Statistics",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZUJtVElRVEh6eHRCZmUxODk1NUMzR3BMeXdnbFkyUXUxWUxQdWg1MUFWUHhDV1FIM2hrcy1Sb29sbmhodkNPMkNiWjIyOFlMcmYteUZsaW0yYW5qdVdyUkNZNi1FMDhLMVdOejc1VjVKZFdYWTNzdlVCNWxUOUJBbUR2amFHYzJ5cTRkMllteVNNMUxRczdFWXNMakhuMGtjZlc0cUZtYWlxczRXbFlvRGxXYnlQd2U2QmYzVQ?oc=5",
-   "source": "IndexBox",
-   "date": "2026-10-21",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "63a32cf17b7b",
-   "title": "China skeptics raise alarm over Hochul's plan for upstate NY chip plant: 'Red flags here with yellow stars'",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVlVVRzhZYjBXNzJLVDZyWVhTX1VyWjJmS2tULVFpbnZhLWNiZUkwMFV5cmxrSnJkQXJWWU5xU2lUQmdKNVhaV2R5Vnl4eXpIcEtyMjl1NjFEUVIwNlJQYVA3WTl5RWRBRVFOME9jZXBtYzFrR0M3eF83a3I3VTZDQ1RwdnBtaUVheUN4WkdQd2pab3o2bEowSkFKTU91ZVpDakxpaGZsU09VeVdJa2tQcEJKM2p5SmNJa1dGc2NiVUNPeUd1N0NiNjNfX3FHQzE5VHI2bjln?oc=5",
-   "source": "New York Post",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "61655aaee13c",
-   "title": "MRF upgrades for Republic, Circular Services harness AI and tech",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMkxQcEJjU0ctcVlTRVFMaVl2UzQ1S3Z5V0xzN3VMZjU5X3ozNVg5MXN2T2djUzY3LUNPWk9TM09lQ2dvMF9sQVkyNWVPdmVRRGNoWms1QkN6UGVZdHphWnkwanBBN2Z2R1ZQVnZKdEV5Z0dnRHEyUVZCZ1NQOHJEWGd3a25BaGVVVDBNTkpTcFBDcXFsd3hTV3NFbEJabmk1M21XVmk1NW12Rmk1dl9EdVlHUTJXVFpCVVE?oc=5",
-   "source": "Waste Dive",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": null,
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "5e880381ef0b",
-   "title": "Merck Expands Montgomery County, Pennsylvania, R&D-Manufacturing Operations",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbkViTHQ5RGFlV1ExVXlHd0lId2tjdkVWWVR3TERxd3FTbFFDYXE4aW94Yy04WDlZc1hUUmdERFl6cnRHRUJscHoxbkV3ZnY2allWanI2YnpGQ3NvMGZ6cUJnWEtydmdMbm1YbTVidXJrWUdkUUZ4ZkdIUUxKVWZJTUIzRnFVcTd0d21YeVltbnVqek53N1FOMDZROA?oc=5",
-   "source": "Area Development",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "fdefd9aad64e",
-   "title": "Tesla Begins Optimus Humanoid Robot Production in Fremont, California as Profits Drop 43%: 7 outlets compared",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUFVnZHNNalcxUkhrUEMyMDZJbWxxS2NHdkJseXJfMUk0b3U1ZlJkbE9RQ2J2WUtmU1F0UlBfTjlYRm8yOHRoOTRLTi1HZ2sxMnRzSXFQZjI0T0ZkcjhqazBKcWVsLXcyeEdQeElaOTlwUDc0UWZxUThGTmVBYVVZbHFfc1BTT1Z1WHBKQkxjc1RGcVhob2gxSHlMNUU0T3d1QzZmdHBxUW1ycTFyRkdTTGM4WXN5Z0g0dTMtN01kbEpEdDZpeHFiTkR6UkQySXZCUlRsWi1MODZwbjdiemhfNG1DRjQ2TjVL?oc=5",
-   "source": "NewsCord",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": "CA",
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "id": "e8ba164f4deb",
-   "title": "Axing private equity tax break is OK, but not retrospectively",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWZ3TlNHNWt5LWFEVG9jYVpoRUgtUm9BdF9xUFNNZ1B0NG5Md2pnekYtaHl4ckt0bW1KWjFORXltMzVUeVZ0V05VaDBNLS1zdkdPdjJzOUxTZnZDZjZXd3hIcFhxRDNMQnp4V2xzZGhSVW1BUDNoZDRpWGJzM2ZYQW9oSE9RTVdGUDZMbTJ6WVFVLU5DRkRJQkxzM3U3UlhFMUs4cms3dEFJM25sNUdGcFdzeTIzb0lra2JB?oc=5",
-   "source": "AFR",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "a1e1330bd524",
-   "title": "Israeli forces detain and then release US congressional candidate at West Bank harvest",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWFlRRm9SQ3FEbDNoc1Y1Y3hwRGNrakFPM3BKNTZXXzRmczNaS3ptaHp1NzlYNTBuMzMtVkpvcVV1ZlhweUQ4QzZhZVo1MzBlR0NpeGJweUN1SzRMUTZlUTRQNWJmNVp6VEpOSFBJcElOX2hEcXh4aFdZRHBYdlFiNTBKdG5ISUlvM09NVG5CTUlyTTdGT19hQ1hRalJKLXhkLVRvczBLUk5kaEN2b0w4ekhFTy12Sm1zem5kMjZMc3o2SGgtSzNUbGV3?oc=5",
-   "source": "WSLS",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": null,
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "77e42a787f8c",
-   "title": "EXCLUSIVE: Samsung, SK Hynix upgrading China plants to make more advanced chips, people say",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmZxYjhQQjhXcUZzRnh3dHJIMWQzWUxyNDFMLTM1b1R3d3NFMEFycFpkQkx5NW5sQjBNdVJldDNhakRYcUMxRERYRnR3ZWdoVDBZUmljM2VENTdmRzFVdVY4eUMxTDk3VmtCWk1jQ1dvZmY0cnVCQ1FpTl9uZ3lrWWU4MGp0aDRsbG9jNTBvUDBadXpoZVAwOUFYRUlITXVUMUMxakpMVGc3QXJmQjJxeWZoWWJlTHNDSHNmZGprUVY?oc=5",
-   "source": "Reuters",
-   "date": "2026-10-21",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-31"
   }
  ]
 }
