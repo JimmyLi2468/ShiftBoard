@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-23T18:13:39+00:00",
+ "generated": "2026-12-24T17:58:15+00:00",
  "items": [
+  {
+   "id": "5677198396d9",
+   "title": "datakulture launches Bizweave to make legacy data ready for analytics and AI",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWZRUDN4cldTa2lpdmExenV3RjhBMGkxZy1FYWt5X3ZPZXA4NjJvakJmZ2lBRURZeU9lR21zXy0xVlg3YlQtS3JqZTJFTnRjNDFMa1JXZnF6VmtrRFdEdFdwYlI1OVROUWtjdjhYX0RDNktwWEFfa09QUENieW80TkJfazRoVk4weHJZTlBtaGFkcml6aW9MNUZuTHd2RXlwcHY3cVJVN2laX0FyTHNhRFRvaFdLcndhR0l6ZEZGdw?oc=5",
+   "source": "Press Trust of India",
+   "date": "2026-12-24",
+   "tags": [],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-24"
+  },
   {
    "id": "eeb07e6a88d0",
    "title": "Ingredients Maker Announces New South Carolina Plant",
@@ -61,6 +72,19 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "802115d58ded",
+   "title": "Torch Key Asset Management Completes Acquisition of siffron, a Leading Provider of In-Store Merchandising and Display Solutions, From The Riverside Company",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOeWpXV21VeWlYTHB3czFoTFhvRkJYM2o1RkpwV0VBVGpNbmYzUGdWanlhLXJ6cHZXLThmSGpubHk0dWY3UklRUmdZVmdsUEk3Z2Vybi05NHFqQ2Fua013bXYwdHd1LWtPYklsWS15ZjJfZlBBT3dIUU1tYklpSXd2SVR2S3R4MS1mNWJMYWdYRG9mQnZQRWNwaWhnOXJMd2c1MnQ1Nzd6b204WURGRFNuNjZPLVJfQlFtbmt6Zi1vOVFlLTAwZzZBYXRlWDJ4S2ZhNDVXbmdaS2xWeF92dFp0OEJzUXZOeVJObXQ1ZmdsczBsZFBkclBIMUo5X1lQS1YtN0NsRFVCMDJTTDZVQl9kYWYtd2hjb3p4dmhtQlY4VWJYTWxibGI1ZkJucmNGNjdRbnM0cA?oc=5",
+   "source": "Business Wire",
+   "date": "2026-12-23",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "a8759c40bcf2",
    "title": "Pharmaceutical Manufacturer Invests $49M In First New Jersey Facility",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNU2Jtelp6bS1GekxXeDBGb0dtZUY3UXhBbW1OSl9YSXF6SGpBVVlZVnBjV29qZVlvcVhBWmoxNGppM3hVY29FaDQ4YUpPdEwtM3o5a05vMXo0c1VzcFNuNGZhUEZTRWxkYlVGenRzeFpPRDNBaEc1aWVTa1NxQlFxbVVac2xEWHUxLTBsN05oRFZoM0plM1B6VDZtRDRMME5kTDY3WUZqc0JtS3F4enMtbV9PVGYyV2dUMWhVS2dMTHBSRi0tRUlCbVVlRkNVdUcweEw1Ti1pMTZtOG81LURYME5hQVZ6ZDNOb21qNU5Tek5icFk4Y01wWlN0TkhyTUQ3enljeDZvUHlzZw?oc=5",
@@ -107,6 +131,19 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "4c90f81bb48a",
+   "title": "The Monday Haul | Edition 10 | Micron $25 billion NY plant, TSMC picks Texas, Vistra nuclear",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUUdkZ3BGVHEtV2d2UkxvTHVtaEZzcGExenVMTWRTdmhESUUzc0k0cWpqVm9sZzQ2d0s5ZmNDa2llVlRsY3BvM2FUQTZxX2pmeWJ2N0RXZUZBbGQxbkhVVEpfOGg0dEF4NGtqbF82ZU9ib3FtUFJCS3JmM1Vfd1FOdEkxZC1XVFhqNHZHMjB5WnozekUyTGVYUTJB?oc=5",
+   "source": "Buttondown",
+   "date": "2026-12-22",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "TX",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "faf91c06b482",
@@ -299,6 +336,17 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "8f3ad6afe62a",
+   "title": "Major food and beverage brands closing several plants, affecting hundreds of workers",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOajNKX0ktVm1Qb0lXZUw0VkpWMWFwMHpyeHdWNHdadDlxeVBvazN5dUlJbHBHZnhubHY0YV8waXdqVVpWUmhZemJ3eVVNOXFGNEh4Nl83Z1pqQ25IYXhENTQwaFdYQjdlT3R5OGVFaWN6R19qWW5fQ2YydjNoVG9pdlFPM3BDMndnUUlVWDhSUXlRb25FU3F3TncyczVLME1wNjJacDBrZXJxX2xiT3A1NmVNdUcydTJsbE9ZZU4tTWVhMjlDRzRfcXlzYll3U2JZei1FR0pJRGxaZFkyeW5xcXhGWEQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-20",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "d49bd3689f9a",
@@ -965,6 +1013,108 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "caa7d61f97ec",
+   "title": "Creating Jobs in Allegheny County: Governor Shapiro Announces Mondi Bags USA Selects Pennsylvania for Manufacturing Expansion, Creating Approximately 170 New Jobs",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQN1ZaUnpTZThzVGcyNUM0T19DVkpwNHpoUVJSc3JqemF0QUpfbThNSGt1a1NTMVI1SUEtV1FKeXR5YmJ1TE5BalZMMHpDQlRfVG56Y3VfcmxtaG1aVFo5eC1BbUNZNFE5QlNiYjk5QTNsUEIzVGhBNGFYYklGcncyLTBESDVNUlF4eFpRNTE5TjYzYkwwTTVJVG8tbndWT28ydElEY0l4ZC1lV0VoZ2NISmxYZkNSdGJ3NVFMNFRsb05yX21LY0owQUV4RDF5SHpieXQwZm5WbEJkaGRRbXp0bXg2VkpJdk1NdzhHc3FyTDk2bXloeTZPc2xWalVUSS03NmJPQ2Zsblg0S3NSNjAyYi1YM3lUaTA5U1E?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "580b94af680e",
+   "title": "Creating Jobs in Philadelphia: Governor Shapiro Secures $450 Million Investment from TerraPower Isotopes to Build Cancer-Fighting Radioisotope Manufacturing Facility in the Bellwether District",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPSUFFOEdEYzdJY0FNcEJtcTBFTzk5Wi16eFd4eFktOFFNRDZQakYwbEtfaUlITmJsRWpTTFQ4bUd4Z0NJdUFjUWRnMjRmSk9lQTNPOExDNXc3dFA1UlBOTnY5NVBaVVlpT0UtR2JtZnk3OTExUFNXMDNfSlBuXzV1a3BvdzN3aEtQV3JEelRxSkFxdmUxNDN4UlgyVjh6aWNOeG5PYzhMb2wxajZUcnl3U28yUkN1NVhiU25jUU85RlIwczhRSlFvamoyZl8zcGlOZ3drUVBNWnU2NDVITndaaXhHVzltNHlXN3hWYkNmUV9qQks3a3poSlBHZjRsTS02ZVM1c3VtNExTTE9kNUoxelNmM0llRWNGYXEzaWJYeVh3d1FDQ29FRkxsT1RLdGJ2WUVsNUdqSk5Gclc3WGM4S3BR?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "ea217c27daa3",
+   "title": "Creating Jobs in Lawrence County: Governor Shapiro Secures $6.5 Million Investment from Ezeflow USA-Flowline to Expand Manufacturing Operations, Creating 30 New Jobs",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNb0dIV21uOFB0cTlfTFBZYlR3U0VZVDBzT1Zpbk1UOENNRFd4VHBwNTlVNmRFYWd6M3FPV3RBYzVJUmVMUG5xMG5Ua1Etcmg0aTBUaFEyaEg0bGo0bE9lZHhjbzRzWWhJXzZPbmpFQ1YzSTRCaUtCU3BJSmZNYXdDUGFJYUZDMGtqUG9FWFpzQk9tUHpQUy0zNDBsdnZkcTBYVVA0WEw5ZTJVV0R5cFlOYmh3WDZVTWJGYzhOaWhYc29iR2NqbUlqX0ZrZ0FYZ3NMQmhNN294dU5oNVd3cUpnYldHc0hLUW1PNUdvQm1fYkFpbTlJOFAzcU16VDE0dzl3RWIwT3pTNVV3bXd3T0JsT2FQSkNjMWdZd3V3SA?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "28d16a996733",
+   "title": "Creating Jobs in Union County: Governor Shapiro Secures $10.9 Million Investment, 78 New Jobs as John Brothers Holdings Revives Manufacturing Operation",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTkhKUnNHUzV2ZGg1LVZ2WTBJX1AyVlZWbERsUmRteEdzQWFWT2VqQVNsTXZMaEVKdzFtaVFGUGUwNmgzYnRvMnRxTE83U3l1QjIwMEE0eVE4eEc2dWxKUVp4UkhXMTkzNjVMT0UyY0Z4UWEtTzVmMnUzNS1XZDNmR1h2RU1jWEVHOGN3SnVTQVg4ZjFwSXAyUElnNHlDcDFJa2piQzJ4ZXFRemtHbUsxODhlSWkxWVAxSU5XU0xpMFYxVVJxWlBld3I0bEd5R2RZaGJRLWZHaVk3YXFuREt5N3BUejVSVWt1YXVWVk4tT2RDcDAxdnFpSWRHNXZMYkt2OU1iSWpXVFpDUQ?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "00dabf19fe56",
+   "title": "Creating Jobs in Allegheny County: Governor Shapiro Secures $80 Million Investment from Curtiss-Wright to Expand Operations, Creating 150 New Jobs",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQmgwSW9CaTFMcEhIU2xGMGNua25wZjU5UXBoWHpNZ19NdEF2YlhyS21ibEtzYng3MkRRVHNhQnBMMTlsQ2NZVXRYS2x4S3NhNmFueVVuVnI3UGptWUM4QU5zUzRrSUpCX1lRNDJERFlCQnJSRmxPSWpERWN3M19xUDVBdExpMU5FQ2FvS3RkMmRWb1Jfd2xMRHJpM0k1ZURXRnlWcVRSU2xPbFZXTmpTTEM5UDJURzlPVTc5RkM5TllzSC03c29sVDRVWEt4Z0N2NlNuMk9fMnRkUGdNZGtiMUhZQ3RNdnZMMFQwOVh4RllnM09YWTZ2cU5uUzZQWEQ4T2Vr?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "79e7ffb9e190",
+   "title": "Governor Shapiro Invests More Than $109.3 Million in 68 Community and Economic Development Projects in South Central Pennsylvania and the Lehigh Valley",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMDRkejh5SkVHZ1hGeEZ2eUxya2dNTjAwLXVLcVpEOVd5QVpubm9CNGhzMWVfOGtlcFVBQVJqam1QX196eDUtNXJGdmR4M1FlZHhsV3YwaFVUSXJOUkxQLU9UZ2NFcGF5V1RKSFVDSVhGYjBmUmtsS0xEUEQ3SW1vZVdsVVJhMUV0T2h0LWlRZ1NySnMwU0NWdTJfS05oN29sRGlrYmNzYXF0ZFFfUWpvRjZzUkFWMHEtUGJYVWR2REc0bzZOVUE5MTRZRjJzdUpYd29hak1OR0k4X2toS0dEc09DTnRnZkFhSERxUUFVVndFRnlkdER4Q2paS0lJRlVwSEc1Zll4UUpFU0ZR?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "94cab5aa4407",
+   "title": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFA5TTl6b3JBUkRKcUZ6OHpITU9HbEhKdzdOcHV5eGdIc3B3RDRlZDRzaFJJbF9KZURsNHFiTm9OR1NWVDlZWHA0WEFXNzFadjRPTncxVkJ1MXlQR2E4VEN2MHBNSHlSSWhHTnEyM0ZZbjJnOVpTZ1RDRk5YdGZrVWIzYXZRSWRYTVpfRVRrdDIzU1VZN3NtYU4tVFpYX1NuZ2J6MXktb0JUOXhJVlN6dkNvSQ?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "2e74a6aec1f1",
+   "title": "Dream of Custom Cancer Vaccines Runs Head First Into Production Reality",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMWpCZnhXQU1xQ3FZQ3BzVXRMTGltZHBaUk5wRnZNMElVX1JNa1dzUF9UeXM1RkgwUVEybDloTEdTdDU2ajhqaFhpMklsdDFIbHV4cmF4QzYySllKdjktMHZvSjdVb096VURmX1VsZW9kczkxVUo3c3RpLURRUm5MQlBVVmhRSnRSeFk2cEJDc3dmUTBFSm9FYXd5MW9Ra3o0RVctSnZRdnNKUGZYdkQ4cTdnekRseFVxNW9kSVdYSW5hZw?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-17",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "8901c5bc1f2a",
@@ -1737,6 +1887,19 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "2e20d085f26a",
+   "title": "Raytheon completes $53m expansion of Massachusetts radar manufacturing facility",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdEcwaVZXeFlIenMxZUROM2YtSkh6Ykxta2ZnTm5JeDFzMGJUX2ZfSEQ3WXdlemJoX19qb01WY09NSWtQS1IycXFYbW5qcTNjQ1JXcThEX1FsUTVVVzI1cDhLVnNISTdHZ1czSU1fdVdmV3YxTDNtRGlWdWsxM3BZdHFyay1mQUlvcDM2X3JWRlByQ2ZacV9KTXo4dmJMdVV1QjRyRFJQblFLc1BKSFp3LTc0N1lUMU1hb1BHRg?oc=5",
+   "source": "The Manufacturer",
+   "date": "2026-12-11",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "MA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "4d89f8c6e30b",
@@ -8325,41 +8488,6 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-11-22"
-  },
-  {
-   "id": "25e1088ef292",
-   "title": "Mutares considers Houston presence amid US and chemicals expansion",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3l4Y3lBRmNjaDRESW1lNUNZZVNjdHhDWlR3QUZ6Mk5YVVNEYVFqSW5sWjAzZHEycm9MSUZ0M1dUcWh1QjdSeUtVOGNPQkdVUVdnWjVtYkxCMWlfcVl1QnZ0UHYtVldDa2Y5cm0xSEdIeHRmNkdoSDYzMHp3MEhfRWhQcjRwN1dLd2MxOFFzTFFkd0xaYWhpMkdUWENReFNKUnJNeTl2bmpnMHRjTnNZ?oc=5",
-   "source": "PEI Private Equity",
-   "date": "2026-10-24",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "4f468ef163e5",
-   "title": "Where AI earns its place in the supply chain",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbjNkWWUtTEpZenpKMGE2Tld5NVduQkFxNzI1OEFLU3BoWUtCbUZiaFkxNjZVNTZBZ2tJSWVVVG5hcGJCQ002ZFhGMkpVRzA2aFV1ZmR5VDFaNDNqNmswaXNNaUdsWUc3Vzhhb1puTkhmUXp1NzdCSWJldnUtNGFENTJtMU9Za1A5TWFGd0FRNV85bmJ2U2dYaTBVN2dFSkFCSk5ZZ3JEQjFzS3dDRU9MMmF3eFZBYXM?oc=5",
-   "source": "Manufacturing Today India",
-   "date": "2026-10-24",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "0738d6688354",
-   "title": "Yash Highvoltage® Reports Strong Financial Performance for H1 FY27",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWI0d1VRemtzd2pBbDR5VFFTX1dzMUR3dS1Qb1NfbFVIM0VESGdScnhhUWdTVmpZMFViT3JEV2xHZTNDNFF4bEpCUm5GQThKZ2Z1RGtPM0pRZ3VWX2pnQ1NfNVRBeEpLQ0FlMG53ckZOd3FDX012OGdXcHpFcDZmVU1GZFp4amhsRlRhQWg2U0NmM1VJbkZGNlJZQ2VOZw?oc=5",
-   "source": "India Education Diary",
-   "date": "2026-10-24",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-11-02"
   }
  ]
 }
