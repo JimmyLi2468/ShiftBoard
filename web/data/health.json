@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:58:15+00:00",
- "calls": 2736,
+ "generated": "2026-12-25T18:04:28+00:00",
+ "calls": 4847,
  "sources": [
   {
    "name": "Augury",
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4671,
-   "note": "2,116 of 8,902 boards checked today, 1401 with matching jobs, 3 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=1."
+   "jobs": 4561,
+   "note": "3,989 of 8,905 boards checked today, 1374 with matching jobs, 886 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=2."
   },
   {
    "name": "HN Who’s Hiring",
@@ -139,7 +139,7 @@
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 64,
+   "jobs": 57,
    "note": ""
   },
   {
@@ -160,14 +160,14 @@
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 18,
+   "jobs": 16,
    "note": ""
   },
   {
    "name": "News: plant \"begins production\" (Pennsylvania OR \"New ",
    "kind": "signals",
    "status": "ok",
-   "jobs": 5,
+   "jobs": 4,
    "note": ""
   }
  ]

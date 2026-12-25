@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T17:58:15+00:00",
+ "generated": "2026-12-25T18:04:28+00:00",
  "items": [
   {
    "id": "5677198396d9",
@@ -83,6 +83,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "84ebc5de10fc",
+   "title": "Westinghouse, Nordion, and PSEG team up to produce Co‑60 in the United States",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3J6MnlIV2tQWGhQSHJQaWh4UzY5OHdsMGJNcE1JZWZyYWxkd3hua3VFVy1GdzdJV1RMaTJNNDVlRlQ2Vlp6SnF5TUQyZERFZjhIa2gwNVZydHpvc1dOOGR4VjF5SldBbHM4U291Yko3LUo5LVVjM25CM2lUNm9ZU09oSS13VWZUTTIxRFNnMVdsRVRaMjEyZ2NBVk1TVGxoWkFGZFhiSG5xaloxVm1EWjA1cw?oc=5",
+   "source": "American Nuclear Society -- ANS",
+   "date": "2026-12-23",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "a8759c40bcf2",
@@ -314,6 +325,17 @@
    "state": "IN",
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "6e3b7edd5168",
+   "title": "New Jersey - Economy, Manufacturing, Agriculture",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JZHZ1TWRLRlB6dlU5aXdjaktoWWdOWXlpUF9GVkVlcUx3ZzVaYUd5WF9fNXR4Q25vS2FtVTY1eVFGUFliMGFRWkVrSE9LZS02UU5aSTM5eGVXUWRQel9jVg?oc=5",
+   "source": "Britannica",
+   "date": "2026-12-21",
+   "tags": [],
+   "state": "NJ",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "d950e517ee8a",
@@ -1117,6 +1139,19 @@
    "first_seen": "2026-12-24"
   },
   {
+   "id": "fdd1fbface63",
+   "title": "Micron deepens US chipmaking push with US$25 billion New York investment",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PaldXbE8zSjJHdk15LUgyeEJnczFoZVdFRFJJWDY3Y3NndXFBTWZBZ2ZJUTQ4TmhTV01pUndJSWpFUGpGY3JCNDFMZUxYaTQw?oc=5",
+   "source": "The Edge Malaysia",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "8901c5bc1f2a",
    "title": "SAP Expert Arun Natesan Discusses Migration to S/4HANA",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGFqNDJTcDN6NzduNlFhVFdCSE5uQUlaZ1h1Nk9iRzNTdnFqa2FfbGoxTDlhSDNfam1CNGh0Y0hIV1B4OXBRVVJ1TXcyU0RSTFd1Y2dHNTVWdnBLalk5YlpZcnZ6YVhjSVhpVTBYMHE5V1Q0a2RaM3FuTVUwYkJNcXljbUNEMlNjSzBVQnZQQjFuUUpzTmVxZW9LTmdwOXI4VXNsSEZPdHJkSDVDVDJETk5n?oc=5",
@@ -1599,6 +1634,17 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "0b6e089ba4a9",
+   "title": "Conduct Maps What a Price Change Can Break",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3Uk1Kc20xRG1HNXFoTXBWc0hiYUwwY0ZLWmVoNFFYRXJVMEJSQmE1bWhZQnFHNlUxdjZrV0VMbWlQYVhCVnNyeE40UWZaMFNxVHpES3ZBaW5URWgtMGZJOA?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-13",
+   "tags": [],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "5ee9975be489",
@@ -8418,76 +8464,6 @@
    "state": "MD",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-10-31"
-  },
-  {
-   "id": "d4935fcdea82",
-   "title": "Japan Cloud ERP Market Forecast to Reach US$14.3 Billion by 2035",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHg0Wng5N3Vkalkxb3pYd0JGRjF3YXpGOEh6Mnk3MVdLUlR2bTl3VGVmVWJsalJVRHFCZ2wxSE1kUmJPOE81cGhScUk1UkNGVVd4M3J2UVVEVHZoWWw4MDVhWWZHTjhmQkIzLXpmZ0dPak1JOFBUNUx3QWVicVp2VWhXeHRmUUNGWGItajE0ZFR2YjdESzFzSGxrZkdFcXNyWnc?oc=5",
-   "source": "openPR.com",
-   "date": "2026-10-25",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-25"
-  },
-  {
-   "id": "8e892515d033",
-   "title": "Ardian, Sagemount, Eir, Thoma Bravo back life sciences software; 1315 Capital eyes value creation potential in Argonaut’s diagnostics division",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTDNIeUJOY1E3SWRva2JNV1ZYMzZvY0ZJWmVuOHNtd3ppTXlXd2pHdWNtUFlHa2JxUG8wZTQ3ZUc5VTM0V2VOdjhpT1hSczFLcjBCOVlfY3hiVUtFS25IRFZWUWozOEVQVmdOVjlvWlBRU3BUNUtEYzgxRWIyWGlQVkd2MFlMQS03eHpvd0hEM3RsZVRnSTYyREZkaFF2MWtZVDBkTDBKVFVZUWRfT3phMVluM2Z2MXZnRmxCZUItakd2cGxzQ3g5ZFZXLWR2RkZ1Q0RDRnhSRVVqdm1DNUVjMFlRVDlJYWk4dTl6ZU5lTGRFekxURmtPN29ZeG04eHpkTXQ4eUctcElOYURYT0E?oc=5",
-   "source": "PEI Private Equity",
-   "date": "2026-10-25",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-25"
-  },
-  {
-   "id": "1061e11f494b",
-   "title": "Inflexion signs deal for single-use medical consumables biz Primed Group from Paragon Partners; Battery Ventures’ ORTEC adds TOBA HR Solutions",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxON0R0Zmx1MUUtMVFkRWQ3QjA1S2NTejZyZWdidEJCZnRmd2xqMHI5UjY2NkYtNVhhc0pzTU03eDBrVXJWRFpWR3UxRUp4QkR5VkRxY1JuWUVCT004bE93WnQyNjhoN1RLazNsTDl0YmZMb0hYaURPck9ubjRwRzBuZjNheVBTel9lZi1ET2ZUa1BpeGZWXzRjV3VIWGtZSmdVb1p4LVhMbWNLWE94d2s5Tl9vWDNPVmRjOTlSS3AyUVF3MHFvNmwyWGZUdFJzWjlNcEI1dzU3NGw2YmV3M2VJTzJkS0tKRFY2RDNTTzlucXZxOHlfcG1YZ3dEY2VaZEdCaFVsZXB1WTl0VFhCLV9hWDJB?oc=5",
-   "source": "PEI Private Equity",
-   "date": "2026-10-25",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-25"
-  },
-  {
-   "id": "fed47ba06279",
-   "title": "IAG's SAP migration brings process and data into sharp focus",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0FtUGtCcEFGOEE2Z01xVGtfckxRcUxjLXJvdm9YQVVBSVpqSGlLQ2phUHZPZVR3MENvNUxNSHJoMTFlSjl5NFVXYlVKanRENmdkbFpMTGpQM2dsLWxsbnpiNjVCQkc5RXpDMzd4SGdxQ0I3QTVxRWJPVXJuTXlHZXZCS3d6RVlIcHRoRlZJSWFRN3BUUTdHc2EybXhLZw?oc=5",
-   "source": "iTnews",
-   "date": "2026-10-25",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "id": "90fa22893689",
-   "title": "This Massachusetts Apparel Maker Draws on Deep Roots to Drive its Progress",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPemNYcGdnVk5qOE9rWmc5aXQwY19PS2NTOWsteXF5VmhkelNhNldvUloxcFgybVRaVC00VHk3UUljRDhsRURlQVpNbmRRX1gyWHd0M0wyeHphMEhDN09VSUZkYVBvOU1xbl9pbmttVVd6a1J1ZnJ5R0VzZm1SQjhObURmX3l5cnBTbDJOS0FscXQ3dE4wMTRLVmUxTDlPYXJEV1JjYnpCUGtFajU2VkxOTWVEcGlRd296Tmc?oc=5",
-   "source": "Alliance for American Manufacturing",
-   "date": "2026-10-25",
-   "tags": [],
-   "state": "MA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "27517352348d",
-   "title": "KPS AG - Retail transformation and implementation",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9HUzV6QkNBeUFIRF9sbVVUTVNLTUhWVGpoLVlqNEZFZmFxSEUydld4cUo0WmJ2aFFCajY1WkRlbw?oc=5",
-   "source": "yespress.io",
-   "date": "2026-10-25",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-11-22"
   }
  ]
 }
