@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-25T18:04:28+00:00",
+ "generated": "2026-12-26T17:12:38+00:00",
  "items": [
+  {
+   "id": "e526628ef45a",
+   "title": "Samsung Electro-Mechanics Begins Production of FC-BGA Samples for NVIDIA Rubin",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNTJqaFR4MEQ4TmRGbXBjaDZQMWZIdUxKaUJvZTc5TlRSNTlOcGFvX0NZTnFDdWtXTjBocndScG5CX1ZiZFZqMG5JWGw3YlZheWM5eTRRdDVzU01VWjR6SXpB?oc=5",
+   "source": "재경일보",
+   "date": "2026-12-26",
+   "tags": [
+    "plant opening"
+   ],
+   "state": null,
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2026-12-26"
+  },
   {
    "id": "5677198396d9",
    "title": "datakulture launches Bizweave to make legacy data ready for analytics and AI",
@@ -11,6 +24,19 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "71cc746394ab",
+   "title": "Trends and perspectives on private equity in Japan 2026—Carve-outs enabled by private equity (PE)",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlhsSnJ5ZGRlenctOGF2SUJ3MUU2a1pvZHByNFQwd3Y2N1JPVEhtdGtHZFJwSkdUR1lDeXB2OXhlMmFRejNlUXB1MDRfMnQzVDZCeGI1V0stU3Nnekh2YWJXWGMyajlHc1BoQUlNclR1TGZfbWwxOU5ROFBGbERYWWlmM19MNzNFVDdyQmZ6M1pDS0hTcklvSThTMUtveUVqT2Rsc0dR?oc=5",
+   "source": "PwC",
+   "date": "2026-12-24",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "eeb07e6a88d0",
@@ -1150,6 +1176,19 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "cc80766a4600",
+   "title": "Wolfspeed strikes $600M deal with chipmaker giant Micron for factory space",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNXzVrVmxFYTUya1ZqSHJOa0NPbUptWERnOEJ3dUZvYU1paTkzNFJFczd0VVB4YVh5bUQwMFhQRkotdWR0OGxuc3JkbG1SQWhpYlBBSzdKdW5UZkEwTU5jQXE5NlVYZnptMUJOVzItTTJUOXd4OWpVd0lnckl0STVhMEQ5SXVaa0RxcEFlZHVETWFqNmFxNTdmYXVTNUNJQWhQTGFz?oc=5",
+   "source": "The Business Journals",
+   "date": "2026-12-17",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "8901c5bc1f2a",
@@ -8331,139 +8370,6 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-11-19"
-  },
-  {
-   "id": "be28a7a52f61",
-   "title": "Layoffs: Real Food From The Ground Up Plant to Close in US, 93 Jobs Cut",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmVVbTZGaHNGdTZsYVNUNS1hN0VXbTNMSEs3LWZueUpxWUw0Vnkydi1QaG5fOUgyWkJtYU5OS19jeVZraEwwMDFHdEdPYmZZUTI5R0F0SW51TlZqNUhQaFZHRFVPNmxHSVU4TFc3c0U2OUR3a1k3eGpDbWxJQkhwN1c5VFBmcUNRSnYzYWx6SEhHRE5zUnlyUkhKQXVuaGctclJSNE1QLXk0QllpUV9v0gG0AUFVX3lxTFBEZnJJYXdXTkZ5aXZublhYazFKMHRPbGVyUVlrMVJuTHloN0lVZjdTRWZJVEhUU29pMWt3RmRqaFJoSFRPdllyU1JsM3RubTRnZ2h1SUUwVlNHZmNMd2RxRnFHU0xDY1BSUnZYVHRyaXpDNl9lWlFIZzNRRDNsQmpoc1FNMk5JOHNzRkZpWHYyZjI0Y2pQZERpMHZvYXp0S2c1Z2xyV2E0bUxtWkFJdjdlN2pQXw?oc=5",
-   "source": "LatestLY",
-   "date": "2026-10-26",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "id": "0aa80b0457f9",
-   "title": "Mayor Mamdani and Governor Hochul Announce Groundbreaking of $35.7 Million Project to Fight Flooding in Harlem and East Harlem and Save Drinking Water in Central Park",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXlBMHZtbmo0Qy1JdzAxNGdGZEQ3S2p2TGNFbmNFN1pkb05pUEc2VFBhN3pPWXZUdExyM3BkVk81M2Vqb1FPbE9WT0ZxWXV6R2hzazdiVDNJeWg4ZU5xNXlrdG1nWmtXeXdETFVXMlNpWWp6UlZ5dG1CZ3V6N3lZUTVINmFYUkctTFVtU1ppQWdzSVlFcGZISHpvSmVCOTBXLVVHV19WOTJMeUtvem9LeQ?oc=5",
-   "source": "NYC.gov",
-   "date": "2026-10-26",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "id": "d1537c884f60",
-   "title": "SAP S/4HANA vs Oracle Fusion Cloud ERP 2026: Cost, AI, Customer ROI and Top 10 Cloud ERP Vendors",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUUc0OWZiRThZSkExV2k2N1c5R0dGa01TNVRNcVhTbHBOMDF6X2hoYnl6aGlGdC14cHRSRFZ5ZV9hZ3VQcjlUa0luMVhEczBDVkNwMksxUHpPLTE2bVNwbzhNaUhZU0t6SzAwN0NMclVPazBBOFJialR4ME95V2t0RWRjWlp1QlVsc3l1QS1KZlJ5M05DelNOUkhvZmVVOXlVcFFlNVBZTms4aEFFbkZ0cEV4djYtVWlhMzg5Z3VoWlVkVTkyYl9xbThSYm1IcWRONnfSAdIBQVVfeXFMT1FHNDlmYkU4WUpBMVdpNjdXOUdHRmtNUzVUTXFYU2xwTjAxel9oaGJ5emhpRnQteHB0UkRWeWVfYWd1UHI5VGtJbjFYRHMwQ1ZDcDJLMVB6Ty0xNm1TcG84TWlIWVNLekswMDdDTHJVT2swQThSYmpUeDBPeVdrdEVkY1padUJVbHN5dUEtSmZSeTNOQ3pTTlJIb2ZlVTl5VXBRZTVQWU5rOGhBRW5GdHBFeHY2LVVpYTM4OWd1aFpVZFU5MmJfcW04UmJtSHFkTjZ3?oc=5",
-   "source": "InfotechLead",
-   "date": "2026-10-26",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "id": "86eb1c00adcb",
-   "title": "ShinWon accelerates AI transformation with new ERP system SPHERE",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbzk2QUNWUVdHY3FOV293eVNVRXctRmZPZjc4YmJMTVcyN3I5TFJEUDd3X1BrSUxXNzNVT0pGZmd0bnpiRkdyNTVwbWJzTXdsNTRtUmFCS0hRM1JBMENhMi1idExjUDVRbVVpWkp0Qm56UVNpZWN1VHJEY0Q5a3BRcjNQSlZSa3gtNk9SdzVUWnJ1RXVsWWdVNg?oc=5",
-   "source": "Apparel Views",
-   "date": "2026-10-26",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "id": "5476ab503113",
-   "title": "Healthcare carve-outs: the shift from distress sales to strategic portfolio choices. IIH talks to DC Advisory's Andrew Murray-Lyon",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQREpURnBpOXZDOGFoLTZWbFNfOFNxNDFsUTd4Nm5aam9TZlFoSXRWLUpRRWFRRTRqU0YyXzBWOFBQRW0wUGd1Zi1sS2liVlRIaHBuVllsQ3ZHbEdneUdVdUF3X1o1YTNUQVpKbkdHUlZ4YlJjVm1jVFMzUkZXa2UzSVVGWjY1RHRxalpKUGk2dXd6ekpFeGJWRzVPZjRRLXk0ZVJkR3l4ZFp6Tk84Qk9wWF9EaVZ3ZTB5WExia29Qam5PQzZHZFRvZ3Y4SE94ZE41Y3Noc3BxQjhBQl9VMEV2R1J5UVAxdWxRTkxoMmdlUGpQaU9udnpTY2RsV0pfZkJKOHExRFh6aExfZFVBa2cwQjVfaTdtOGFiY3ZDUl93?oc=5",
-   "source": "Investors in Healthcare",
-   "date": "2026-10-26",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-26"
-  },
-  {
-   "id": "941faa2e6328",
-   "title": "Persimmon Technologies completes 17,800 sqft cleanroom fit-out at US robotics facility",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkdUMG1VbGRRZWtIWG82TGlOa0tmMVNWSGU0Zk9vYVptVFhuaDV2cUVOS2t1WnpWaks0OU4xdUF0N1ZNbjE4bVNpWUpJYzBtTGhHQmxNRFVVeEtVVEwybXJ0bWFyMC1zdDlQSlVRTXdQLW9oS2h2NEN1V2ZPcnZpYWswR09BRU5ZTlNlS0pIaldCOXZVS3ZmVlNxTVB0dzg?oc=5",
-   "source": "Cleanroom Technology",
-   "date": "2026-10-26",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "798f38198e1b",
-   "title": "SAP ECC Retirement: What Happens to the Data Left Behind?",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vU1M3NmFaLTFyaEo5YURsWWlRTHNYN1F4Y2tCY0lDUXVsMDhJc3JKNUZ3TXVQaVNKMlA2VWFLR2tuMmM0WkQxR0VBNTFISmFXbnR5dDgwV3RWdkdiVGhBdThCekF1WTB5YkVXOGdaeXlsM0tvVGg1RksteFFubVE?oc=5",
-   "source": "ERP Today",
-   "date": "2026-10-26",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "57fe4353048c",
-   "title": "SK Hynix, Kioxia and the Geopolitics of Chipmaking",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcHFuOG9sd0RVTVV6N1BQUUwwZjB5ZHVZdHVjZ2VKZVVJYzZ2cGJBMk5TdkxFNnZVeVhwVUVlWDNNX3RDNXpEQmpGLWlkcWNvWHdKSHE5QXhsTHhuOFB1bTBJOUlVRlJrOGw0TTA3eFdHVVVvdGpzZktFQ084ZTVlYW1NQWZpalRWanlRbzNn?oc=5",
-   "source": "Technology Magazine",
-   "date": "2026-10-26",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "16f35cf91119",
-   "title": "Truelink Capital Signs Definitive Agreement to Acquire Johnson Controls' Global Intrusion Products Business",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWDhEeGFaX3prOXI1Sjk4Y0E4dE83eGp1bHJWSDVpMUpzYm5ROUJweE5kMGI4Z0ZoT1oyclIzTUlJU3kwY2hLNG41Nzh5LUVOcE84WnN2bDk1LXVHeldsUFlsTF9wWmtDeU1BT05YSmIzeWFkYkNkT3lTNEJrcDRfb3V6YktSWE5YOXg5NnVZM3FTRTV0bGVqWUtrU2I4NmtqVUhmajUwanR6V0RnYUd0OWhEWHVKUmhUSkg0QnJJRjdSbF9SdUg2RVNMWHF6REdWOFlJb21xajBtdy1OWlFjc0xfQzNCYjl6Y3hhUzAxOExLWE9M?oc=5",
-   "source": "PR Newswire",
-   "date": "2026-10-26",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "ee1709b12aa1",
-   "title": "Groundbreaking Of New $25M Five Ponds Clubhouse Tuesday",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNakJ3ekRkZW5qcGRGSUVpZGZDb0ozekpFMWt6Y29oUFdxSkhkTjhuUjZQWk0xZGtzOUY0RW44UnZjSy1CWU9MaHpObkw5YTI2cmxnZW1nRzg2WExmZm1lbWkxd0UzVmxvM0d0N2QzaEhRWmRFTFNfTXlnMkpwSHJWb0NoSEF0SWc0cGNjcFRwczNibHN6TEU2M9IBrgFBVV95cUxNMUxzNTlMellYVjFRYkpDQkg5RlRTOUl5X09QNkVEVnNvSVZPbllQRFBRMmFXZHczb0FWUzIyM01VdjJVQWl3OGJDQ1NUNG13OGUwMVVuX3NCTGFMdG5VYnVHRGtCcnBySXJXSVNNdmhOU0YzczZsMlhhYnVtMnYtM0ZERS0yb1NsRnBHVVpfdFRtSUJEZDdkam5uZjh2LUQwVko0LV82RkRkOUhESUE?oc=5",
-   "source": "Patch",
-   "date": "2026-10-26",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "5cf2e05ff87b",
-   "title": "More Than 200 Defense Contractor Jobs Expected in Southern Maryland and Anduril Surpasses 300 Hires at Ohio Defense Manufacturing Facility",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTjdBSkk1V1hmRy1MY3VVcGUxN0NDRkdncS10TUxpS0xCdmwtemdEWWZsQzBYQlQ0VVAzc1F6UFRKUnFJVWJoUGZ4dnFLeGhRUWo3UVVSZ0JjdDJmNG8ydXBFbk1KRnJKTzQzSWdfbDVFVFdPMWpFMXpQcVJnTVRIT0laZFU2NmlZa3lrWFRoV09EbllBYUU1SzYyX1VLSGpYMGRjQWVIMURJdVRrSEd3UjRwX250NE1OVndQejNzYkEyS3RsblR5ckxMdlNVUHR0QnNaSzNRaUhIbkwweGRlVkxnS3FTcFRGbWFiRTVNYjZpWlUwWGlRU2Q5enNLR0REUzlOcW5ZMTlaT1E4Wnc?oc=5",
-   "source": "Security Clearance Jobs",
-   "date": "2026-10-26",
-   "tags": [],
-   "state": "MD",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-31"
   }
  ]
 }
