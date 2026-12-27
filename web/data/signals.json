@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:12:38+00:00",
+ "generated": "2026-12-27T17:40:19+00:00",
  "items": [
   {
    "id": "e526628ef45a",
@@ -37,6 +37,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-26"
+  },
+  {
+   "id": "28fd7e938b8d",
+   "title": "🏭 New York manufacturing jobs with multiple hands-on roles",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnNxV1psTlRlVU1KOEpMcFg2SWJGU3dLQ1Yxa2ZYckp3azJMYWVDWkhjS2tXUnh0djg0U1QtMFdOZ2RTdlpMc1FJejh3UDVpYmlIS0JKZkhLTXJGZl84a0ZlVWpFLTJ4SVA5OHZhRXBPZGt5QnVJZ0J6cWVjdnBvS3EwZEZMMm91a24tNnU2ZE14bklFeEVEckRBWXBkd0xUM3FiSUZhbHFERFdkMm85cGJoZ01UWG1TRXM1a1NqZGs5X2dURkJDanZ3?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-24",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-27"
   },
   {
    "id": "eeb07e6a88d0",
@@ -120,6 +131,19 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "9c1fdaa6f28f",
+   "title": "USW, Cleveland-Cliffs ratify contract with $4B facility investment plans",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXcySjRWSFNiNWNCTlJfb1FRWmVWN2dhTWhMaUx2Q1JEY3BSaWxTdmd3WnhGeWFQcDFlRzVSYldmQzB2cEFiTjFWaDF1LTdDZjRRU2kzRklYMHlxdHF0eDk0eU1jZzFkSVhuMTB5c0Y2N0UxaVRjR0c0R2owaE1XVkhkeDN3TFdmSkhtVXhMeGdKTXBYWnNwd1d2OUlMQlNDSWluMW5kdThvbDlBTjdaUkIxaw?oc=5",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-23",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-27"
   },
   {
    "id": "a8759c40bcf2",
@@ -362,6 +386,58 @@
    "state": "NJ",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "0dadfa050f1b",
+   "title": "Creating Jobs in Columbia County: Governor Shapiro Secures $5 Million Investment from Berwick Industries Incorporated to Open New Manufacturing Operation, Create 125 New Jobs",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVU8yRDd6OHhDTmlxd3JfM0lwRjA0QVBxNWtFcXhZcW8zT2NIbzloZDJzRnY3aDM3VzN5LUtzTExJOG5VT1REdDV6N2ZIWWtxVWphVnAzdWJyX1NITm1NSGtGYmw3cHd5QVBNZ0tiNnlHcnRfQTBRRnZ4aVg3RTQ4X000aktLX0JtT3dtNDlaQUhhZ0JDSWRPdVB5MEVtSUJRRk1fVEdLZVBfREFsTlVaNTJ3WFlvZ2VZT3ByRDlGTnh6TmlHYWlNNFZFdjhFZG5ta0I2TXZKN19DSXpLbW10SEswQkdDVW9jQUlxSjFnb2tzRGpxV1luNnZuQmNWOUNfNGg1OTBwSjFPYUo1aUJQZksyaThVZjRWMlpvbUdyc1Jzd2FhR1VWVg?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-21",
+   "tags": [
+    "plant announcement",
+    "plant opening"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "614d2097f1fa",
+   "title": "Creating Jobs in Lackawanna County: Governor Shapiro Secures $15 Million Investment from Premier Brands of America to Open its First Manufacturing Facility in Pennsylvania, Create 58 New Jobs",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOLTRJZUtxNXVzT1JWYkhsVEptT0Z4RllYT2twMGxEcEZHRGZMT0t2ZFlDNndKSndjVVFITVJYc2xOaVBSWnRLdTNNeXJvU01XcGlhVEh1bU5aczVjMU9aTWJmd0ZubjVwYU80R09KZmFlTGJybHNXQURzMFpXMlpLNE53T0s1YV96dVJLZXpTbG9EdHRKZmJYOHhJc2NpUGZxZHJ3eXVnOUlDd0NySGNac1lFRkMxYy1meXdEbmcwR09QdXM4NE9MYTRoY0c3TXJvZDdiZjl2Y0NLZVVJUW9PR0wxQzRDYTNBLVJVYnBoN1I2RjdFVXZ1Wlp6WWpLR0pfZ3hSZUJJN3BxRnMzX0EyMnhSLWs1bmh5OVBPeHEyZUlnZ2V1QWhTR3RWeE9XTkdiZFIyMko0eTdZOHNnWWdZ?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-21",
+   "tags": [
+    "plant announcement",
+    "plant opening"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "3f326436766b",
+   "title": "Creating Jobs in York County: Governor Shapiro Secures $2.1 Million Investment from Gerard Daniel Worldwide to Expand Manufacturing Operations, Creating 35 New Jobs",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZUhReFFHSHJwY1lleHNacFZDNHJNU2RIMjkyWnRhOFFGWkRFZGRKZm5YcUwwQ3BwTi16clFQTUxwNEd0NVlKMnlOVTd4MG52YzF3REFycWZJX2VUOWxocW1haDNQRDFlSUtYd0hMNUkzVUZvRjg2LWM2bzVGYW0xRjd0cDBJVWY2dG5icndQeHBPMmxINzhmcDJiOUp6RlJodVNUZmhqbWQtOW01Z2VGREFFWmhsZFYxWEJvV2VvUXdYQkVpZGF4N1hpQXZlRXB2RTdGWnUxSTg1al9nbnBOeVp3WTFqZ3Z1N0pSOWRqdWZRQWFkckVCeTdKSGE0bF9vdDNkYlF6SmNfaEFhbE5RSml2NkJqN2E5TDA4?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-21",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "c8024c6fdce9",
+   "title": "ICYMI: Governor Shapiro Lands Another Major Private Sector Deal for Pennsylvania, Addresses Business Leaders in Lehigh Valley",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS0xmOV9HbW1XLXhzR0E4NXFHWXRzRTZQa2xsU1BfUUI3WVVBSG10Yzd3aEpXVTRPRlIzckh4aGNUNjViXzJfZnRLWHAyYkZaSFl2V0NQaFlSLVZKU0F6VGtoNkM2OV9aNXRVNHdhT2ZDUkZvcG9YNFZlc1h0UFFOV2V4dFhzRlNXYnl3STBDRzhmbXJNY1dUZVdQdW84ZGktZ2lic3dJcU9TZjZrWXFmcmJ5V2ZjTnRsd1lKUHdOaU85UXBoeTlyNDZ4Z0xGS3F0REtMMDdLS1RxZWhtOGQ2QjFmSm9aaGRp?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-21",
+   "tags": [],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-27"
   },
   {
    "id": "d950e517ee8a",
@@ -8132,244 +8208,6 @@
    "state": null,
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "86a97fd18112",
-   "title": "Microscreen continues U.S. expansion with new Baltimore, Maryland manufacturing facility",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWdIWWRVcGxOcGY3ekFKNXNUTl85ZDJJbEYtdWJuTGVCcDBnRk9HOUZ0SjZfQkhOV19wMENwS0syTU8tellNNXBuY3N3QnJDeFA0Z1FOYi00ZU53M1B1Y1lITV9ZeEQ3c05RNWNRVkFLSDlEZ3pTZVBteVJtVEhrd09Za016RHdydnoxaEdMTDhFRVZEU0FrOEhyaVYzNmpFRU1aTFVaYTFnTXB2Uk5rRDd4TXVPTEc3cG54YmFDdW55OHhpa1E?oc=5",
-   "source": "Defense and Munitions",
-   "date": "2026-10-27",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "MD",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "183fe359e41a",
-   "title": "Infosys Successfully Delivers Syngenta's Global SAP S/4HANA Transformation for Crop Protection Business",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYmZoX1lUYlN6cXdYZFZtaDhxLUlPZWNoNTRNTVRON2RwN3lER3pmaEs3aVpUbkd3NWhtX05qMFM0QnBJTnJlVTN6NHA5bEpZR3otMFJJVnp3NHNOWnY1SHBoY0F0aEtHeE5YTjlVb3NYd0ZadmR3LWs5MFQ5R3czb2lya2NxOHNrU2Etd094YjdSVDRHU2w5WGN4T0lUZTd3RFVkTUZzQXB1anhFbWlkNUpPUUF6TWxxdzlJMDBHTlE5OHJVdE5rSXZ4WC1Qdjh5WEY2d1NBc1M2c0dBTDA4MHVMMy1KUWItWUhJU1JR?oc=5",
-   "source": "PR Newswire",
-   "date": "2026-10-27",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "cb7713063344",
-   "title": "One system now supports more than 10,000 Syngenta employees.",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPelhTVno0ZDRsZmFhd0o0Mm55bzdZUjZJUnptMkZSaEFfR3VBelM4YWFuWmRuTmk0X1dVSHd5VWFvNnJUOG54WFRuVG51OTBOOGlham9YX05uMVZVQlhvYzIwUnIyajM0aW0tOUkxMkFEMlZVN1lLdXdKUzFfaGQ1NGxwcFVQeFplbUhvQjVTNDh1bjBHWUd2VVgtOTNncFBfdGFFMmk2RWRIcXVGZFgwZVdUaDA?oc=5",
-   "source": "Stock Titan",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "09b6071d128d",
-   "title": "News by CNBC TV18 on TradingView, 2026-10-27 — cnbctv:768878992094b:0",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9veVJza0VOamhMcUpiSzV6aWRQX2dNRlVCaFdTdTk4V2Z0VTZQbEpzNmJzbzFpbDhTUjJJYWZ5T1dmUVdZRXY5bHo0YmVxSmZDdEtBYnVORkU5Y1VKbFlzQmhTV1NOSFE?oc=5",
-   "source": "TradingView",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "19df2e4d6826",
-   "title": "Driving Intelligent Manufacturing Through AI & Enterprise Digital Core",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM0htNjZ4bUk5b1hYV3Z5MnBaRVZjTFIxRk40UWR0TFhNZXVRclBjRjRBY000NzV4ZDgzTkdlLW5JZXNaZW92T3FKU182aGlCdjdJVHdmZ2FRWVEtSlVRY1dFVlRtaUVhRlNaWXNveWxzMVd4ZWlnN3dyMW5pMnozRExZVXNfOXVtbExxSzB4M3J6eHc2X2hhNnd6VkF1eGc?oc=5",
-   "source": "VARIndia",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "aaa92187b174",
-   "title": "Infosys completes global SAP transformation for Syngenta’s crop protection business",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTDY3MEk0ZXE3aU04d2NMQVV3VmxFMElNT3ppZS13aWFJdDN5Y1h0SWZka3dKclJJYTQ1NUZ3dGczS2JIWDhiekFCOTBqc2JwdkJpay1GYi1QSjYydUhObExCQnk4NHJKZWRRQ0JKSW9TOUlKRGktUklEajdFWEhHM011ZmNaX3paUExnUmxRUElXNDFYLUdCZFJUUnVrSnFvTFRNZ2UzYTBtZTlrcmVTam9rTTdsSElETzM0RjRZN3htNFAzd3dOLUpWbHlpSE5TQU1nSDRsY25mWnFXZElOcUE1YWxpd9IB6wFBVV95cUxQU1FqMksxWGM5YjhlNVBFdVVYZ21CRmxoSW41d3M3TDF4MEtuZUlYZmdaNGlXR19HTkZWTFRqNVRjd0FLNjdkS1RzVWhzN3dra3dvcWIwZ29qNmhpMW5YNUphNVA4Ykd3cUo5Zy1TY2ZqMFZFX2VtYWl5NjBGVXB5WHA3dndQRVV1WkVlUWE0Qm9GWDFnZ2FkWDN1bF9WZzhrSDFBZkNZSml6cjlYUWVCdmtiaGxNcWh2Q0l3cEdSbklkRFctc0NjLWxURUUxUndoV2dVLTJWRy1ETmNvN29OZzJzUDhUNGNLQW1v?oc=5",
-   "source": "CNBC TV18",
-   "date": "2026-10-27",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "bf05a9a0f930",
-   "title": "Truelink Capital agrees to carve-out of Johnson Controls’ global intrusion products business",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObzBIMjRPc1I2OUo5WVlmUlNYV2hTaE50RG9EdXZsYjBpTzg0RjZSTnVmNkM3YldVUHhPbmNhWUpHekxTdGVXZ3hQMllTbUVQOGQtV2NXM1o2R2lSYXlEZlR3ZldwM21wT0g3MzA2Z2hlemxmUExXOW91TTFKVnpxVEprWXZrMXdYTU01cnl3eGJqMmVDcnZYd0pGYmdmNGVFekZ0QUNYc0dxeDFrQkE4OHpILS0xRnlfY3cxQzlzUXZZbDFNZ0p4M3Nfam1Venhy?oc=5",
-   "source": "PEI Private Equity",
-   "date": "2026-10-27",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "b58d8e1d5221",
-   "title": "Q3’26 Pulse of Private Equity — Global insights",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14UXlCMmI0WDQzbnJZdVdMMzd0c1dJWXpRODlhVmEzZC1CQWgwX1U4OVRIMGk3TjdIa1pybFViUEZHVTFxQmdFR0pkWEdPVnBoZlpKakQ2ZkFFb1lVbUkyeno0OHdfMi11ZnlGbkhLN0xnX2dDMno4?oc=5",
-   "source": "kpmg.com",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "9aa53471bdf8",
-   "title": "Advent International raises $30 billion, including nearly $27 billion for its 11th flagship buyout fund",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNTWtMLU1NQkdCdHk0ZGJYWGpSbmNtbkFMeFkzUE1lZEh6TU5hMlNQV3hLX1kwcms4eXh2b1N0S0YwSmowRHN4MEtkcXphX0xKc1FzX2JKSnJmRXY1Y3pFU3dtbmFYb0hzeFFGZzhFVzVkWHM3bHFHSC10LWtXc09xZXpHVC1ZWWs0NWh0b0tXRDdxVkhEb0VsQ1JHUGF2cEl5U0FiaTU3ZHZRdkVqMmdZX1dVdTdTLV9aUnpFY2VBSUxHcnhUTFhUWkJWZjFkalFvcTB2ZHRjdW9CcXRVdld6WEFUVmJDbDNRRlY3bTFxbFNfSkxIVGdlcVNudHZXNVg4QUN0bzVaVk9MdVNrbHlHWEV30gGXAkFVX3lxTE5KR0xEMm5OcFFZdU52NEs4anJfN1dWbzBYeUZiQldFVVRmQTZiYlVpZkhXZUxuY29NVGRnTDZIb1RXVHVPck1jSjZhTVJsazBCQURmVlFTVWtmdkNiQkx1TVpFX1A3VjNwUXdoaEoxUHVLd1E2Q2w0YVA3N21vY3lZZjBKQ1lSQlk4YmdPX0xZUm15MHR4SDJ6bkdXRW9ERWp0Nnp1VXVkbHVnTEd2WnZ4T0NNdUJLM1VWbDBTVDdtUVlSc09jOXdVeThDa1JzdmZjemVJSWxQQkJFeC1ORWdYamF1RWpQNmVoV1FQNE5nOURiNmpaVmx1T3NCNWljRnEyanNFeUJySkU3bm1ySGpsSlhXZl82UQ?oc=5",
-   "source": "The Economic Times",
-   "date": "2026-10-27",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "0c4fdcdde6b3",
-   "title": "Affinia advises waste management business on carve-out sale to acquisitive group",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTzZTN01CZjlTNXFkb3gtUTcxbEFHbFBoOVRPUzlEel9JbWlFOFRuclJmY0pqWmRmblhuamFNT2JpbnYtQXJtUklWT3V5aWx6Z2phZFZZRG9wX3F5NmhyQ0FLcXduVERRZk1SUWltcTFPX25jQXg1ckJxYXBkdS14LXVXVEhBTmhPdE5RVTRUQ3FtOHh1eFdsRzJyaFFrUGpud1hId1RJUlpGcDlfUFQ4WVkxRFRyZ2ktS25qLWhBOVA1dm8?oc=5",
-   "source": "Insider Media Ltd",
-   "date": "2026-10-27",
-   "tags": [
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "27f1f3df4850",
-   "title": "Teva telegraphs 61 job cuts amid plans to close 'underutilized' New Jersey plant",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTJaWFZVWTJ6bG9vR2Q4TnVlWEU5c1lqZUM3d3VGcHQwbVVhbFJzcWJRVnQwZjdYeXdkaVVhNUNNNXlEVFVibnhXdDM0TjNNcTU3R0owTlFWVWpQdG1vZzc2ZHpyS3AydV84RXBPbER6cE5CR0dKNVdfUVFzSVFwZ195RE5pV094dHYxWTZsUUR3NF9DSkNhTlhVVTVjYzVSMUpjY0NmWExoRzRkdVM5eQ?oc=5",
-   "source": "Fierce Pharma",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": "NJ",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "5ae26512aa3d",
-   "title": "Teva to cut 61 jobs in Fairfield as it moves manufacturing out of NJ",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FN2gxcFI1UjN4VGlGNmRhbEY4eGp6ekdIcEpWcGozLTQ1TVZ6VkNEUFJfbmZER2hOTE1kaVc0d2gxVzI4ZlNGRmZKRXZWN3ozQzBzYnI2ZXQtLWZ0UGRKMndhVmlNdw?oc=5",
-   "source": "NJBIZ",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "93a73383d6be",
-   "title": "SAP Learning Roadmap: From Beginner to Expert (2026)",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yVGFMUWdSQzN5YzhsUGpJZkc3NGFsenZ1UV81dG5STGhQUGhnTkx1UlplTkZzMzRiRnJzV1BRcTAyLVZXZi0ybFBtWlFISzNqU1JJWjlDdUplU255c0tPdFVkLWJLdw?oc=5",
-   "source": "Coursera",
-   "date": "2026-10-27",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "71e498043957",
-   "title": "Infosys Successfully Delivers Syngenta’s Global SAP S/4HANA Transformation for Crop Protection Business",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVFQ0M1psdzF1RTZrLWI1UF9kTFJ6a19lQlNuSGFvN0w3MHVvQVdfbWRZbndqSVhxOVBNOW5kdHM2SDN0TFRLUGFCeENRN2xZZVB1OEdmZ21OV2NUX0JSMTNkd3FJaVZKVDduSjItS2NmQ1B4N3JkS1FTYUtYdXJUWjR5TXV6dE1VOHdIanpjV1VzYlF5SUE0bjE0QzN0bHlScndYLTI2VUNlYm12V3pPOGR2dExvUmVVT1hIRFVvTkI5bUZwWjA0OWMxUjN0Y0xRQWxia3hFUnlNQQ?oc=5",
-   "source": "PSU Connect",
-   "date": "2026-10-27",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "d0a50202688e",
-   "title": "Infosys completes Syngenta global SAP S/4HANA transformation",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdGU4eTI2LTVCNUtMa2tnX2ZHYmhkeHkzcFN0eGZWN0VBNmtnRm9IN3VXUnJKeE9naWhyVmNhREstaG0yOTFiRmFBMDZSaVR3NlppZklHcmdhVWE3WTdTTWJJSC1Dd2JVeUpZeU40RHdsWlZ1d3JjS01hWDZUQkdJRjU3bVlyZHV2MGwtYTJWQy1Cbzl5dy1JMnBZQ1NialdrYVQydUlDSlNkTkVwMmZuYnNlNG14UWhm?oc=5",
-   "source": "scanx.trade",
-   "date": "2026-10-27",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "3e248a1e20ff",
-   "title": "How private equity can help founder-led succession planning",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYVZ0bE96QldnS2NscVptUlhYZnFlZFlicURxcUd1Z281Vk5aQ1hYY0o3QmdjdmNsWHRobmppOUh2RjV6Sldwak9fVFVkeEJHeFRBVk02ZTBkX1NWUW14M01pMjN6NjhkQ3Vqa0tDTHNxTlZSNEhkcm51a2p2ZndhQk5FaUFaRU9jRTRBaGYyT0ZkUDZLeDNTQksyTlgzUkFzQlJrZ0ZXUjZ4TzRSTmpTR3hfMGViM3RKWFE?oc=5",
-   "source": "Inflexion",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "171e78c6f7ec",
-   "title": "Who Stands to Gain From an Anthropic I.P.O.",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQTJqNWFTVDd0dGZUZEZKRDdFMm9ZTzhhODBZMXQzbGUwRHVjMkJjNlJ1ejcxMjlOMUNDcFNJNDVJYWZMOTVZNXR0M1UyS0V5U0cyOUNfUjFNZ0VTUFprd3BuSXZCM1ZYMnMyMTQ5T21iVkplaFBaMUZkWTJLWHktcEFGRnlFWWh5MTg2UXNZRVNiQlk?oc=5",
-   "source": "The New York Times",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "551315893623",
-   "title": "https://marylandreporter.com/2025/10/25/freedom-bank-wins-an-award-in-dubai",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOTzRYYlJlT1VWQkdENkpZWDU1cEdjSEpZZDlENWdJNnVmZ2ZULWFsUGJCM1cwNmxWZU1tUzhNdnV1OC1GYlo4V3lNYTdjLTR4a3g3SHR2RW11Z2JjODRrdklqdTZaWnJEdUtHRkd4eHZ1QzgyanhoQ21aVk5FNjJaWmwxdVF5UE5GZDF4MnVfU2VkbkVpNHhxVFhLcGdNRVNnNWlqVXgwR2RFdjJfakJRUmgyX0dUNk5ON0NHbUNYVUVqbHpTRXlIWjZ0VW1nZjN1bVU5RlB5N2VnOGhPMnkxTXU2UlRObWNEMTZPODVCNzZ0OVpzQk8tS3dUdnM5SHZoakdPMDNvQzQ2c3RXbG42eDlXaXJ3ZzBTeGNsNjB3MEdvVUZ0MDlfZkFIVmlKd1FQ?oc=5",
-   "source": "MarylandReporter.com",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "8366242863f7",
-   "title": "KKR Carves the Safety Business Out of HOERBIGER",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVko1d2ZqMjdzSlI5UDlwdmdqRF9DcTE4dDNQeFBUU1VDRGtGSEVlRVd5SE5hQ2NqTzkxOEF0Xzc2TTZCbHEyZmdGZ2Rfd2RCbmhwRXpHNFpHVVFZZ2FJdjVSbGRDeVctSFFxUE1oNU9oMlFQN0gxVkI1LUVFYnFDeG8yLUJmUEN6QVlV?oc=5",
-   "source": "Private Equity Professional",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-11-03"
-  },
-  {
-   "id": "a99ac5295654",
-   "title": "Sticking with Windows 10 is getting pricier, and so is moving on",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYi0yLXpNdXFWVzB2U3Fad044SVZvOWFnd09aalBGREpueFViZDZXZlcxV2tRVnliVWtJYzJsN3NuWm9mQmVZQjVHcUN4LS1mejVaZC1UR0ZOeTNPcVlEaXdnSno2YlFLSWdvYm5USWxkR29UckItcjh0RXZKVGJPdmFMT2dRd1hKd0F5SGkybDFpU1AwWE8yRldsYmhuMV9YVGFTbF9R?oc=5",
-   "source": "TechTarget",
-   "date": "2026-10-27",
-   "tags": [],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-11-19"
   }
  ]
 }

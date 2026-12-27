@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T17:12:38+00:00",
- "calls": 4286,
+ "generated": "2026-12-27T17:40:19+00:00",
+ "calls": 2806,
  "sources": [
   {
    "name": "Augury",
@@ -69,7 +69,7 @@
    "name": "Point72",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 5,
+   "jobs": 4,
    "note": ""
   },
   {
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4488,
-   "note": "3,601 of 8,921 boards checked today, 1374 with matching jobs, 45 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=4."
+   "jobs": 4409,
+   "note": "2,193 of 8,921 boards checked today, 1359 with matching jobs, 2 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=4."
   },
   {
    "name": "HN Who’s Hiring",
@@ -139,28 +139,28 @@
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 58,
+   "jobs": 61,
    "note": ""
   },
   {
    "name": "News: groundbreaking facility jobs (Pennsylvania OR \"N",
    "kind": "signals",
    "status": "ok",
-   "jobs": 4,
+   "jobs": 3,
    "note": ""
   },
   {
    "name": "News: \"S/4HANA\" (migration OR \"go-live\" OR implementat",
    "kind": "signals",
-   "status": "ok",
-   "jobs": 8,
-   "note": ""
+   "status": "error",
+   "jobs": 0,
+   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22S%2F4HANA%22+%28migration+OR+%22go-live%22+OR+implementation%29+manufacturer+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
   },
   {
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 15,
+   "jobs": 14,
    "note": ""
   },
   {
