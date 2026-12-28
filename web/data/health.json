@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T17:40:19+00:00",
- "calls": 2806,
+ "generated": "2026-12-28T21:50:42+00:00",
+ "calls": 4535,
  "sources": [
   {
    "name": "Augury",
@@ -34,7 +34,7 @@
    "name": "Formlabs",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 15,
+   "jobs": 11,
    "note": ""
   },
   {
@@ -69,7 +69,7 @@
    "name": "Point72",
    "kind": "greenhouse",
    "status": "ok",
-   "jobs": 4,
+   "jobs": 3,
    "note": ""
   },
   {
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4409,
-   "note": "2,193 of 8,921 boards checked today, 1359 with matching jobs, 2 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=4."
+   "jobs": 4280,
+   "note": "3,914 of 8,921 boards checked today, 1350 with matching jobs, 23 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=5."
   },
   {
    "name": "HN Who’s Hiring",
@@ -139,7 +139,7 @@
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 61,
+   "jobs": 45,
    "note": ""
   },
   {
@@ -152,9 +152,9 @@
   {
    "name": "News: \"S/4HANA\" (migration OR \"go-live\" OR implementat",
    "kind": "signals",
-   "status": "error",
-   "jobs": 0,
-   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22S%2F4HANA%22+%28migration+OR+%22go-live%22+OR+implementation%29+manufacturer+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+   "status": "ok",
+   "jobs": 8,
+   "note": ""
   },
   {
    "name": "News: carve-out manufacturing \"private equity\" when:14",
@@ -167,7 +167,7 @@
    "name": "News: plant \"begins production\" (Pennsylvania OR \"New ",
    "kind": "signals",
    "status": "ok",
-   "jobs": 6,
+   "jobs": 7,
    "note": ""
   }
  ]
