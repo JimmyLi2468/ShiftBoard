@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-29T19:06:40+00:00",
+ "generated": "2026-12-30T18:45:36+00:00",
  "items": [
+  {
+   "id": "9fa544fb54b9",
+   "title": "Arkema Birdsboro Plant Fire Draws Second Alarm",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOalV2YnRSOS1FZkJ6YWVEMERtbTNVNFZWREdvbWFQVW0yQkZwMUVIWjVKb0JoSG5Ob0JSNWQzSGRuN2k3ZmVxZFFHczZRVGhOMm1LM1NaQURJYlp5NGVUNTB1allFazE5bVB2T09HdXRlWDkxTmNmVk1NUXhsMnVDTVR1NnowUXFyS09LS3p5d3Y1alVTNmlTUTJyRTl6MlFzWmNlajc2bTg?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-30",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "ed208c29e24e",
+   "title": "Airbus plans a ten-year process to consolidate its SAP landscape",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZS1lamotOTNOb09Xa2NUTUFmTllNRTAyLV9PQ1haaEQ1ZmdCTDJIWUFtNEpLVVFlVUx1X2k1ZmhxeDVZT3gxeDU3U3UyeExmbjE1SDJoTDZfelNxcDJ1RHdkVGw1Q3VjUjVWUEhGeHlsWDl4RGRhYzZKNUU0UEU2eFRiVHk5bUxOeUhFUzJvYzFIMzZnZ19jRDV4YUZmSzV6ekcwaElWbVlOSlU1clNUTlVLTTdSdw?oc=5",
+   "source": "Techzine Global",
+   "date": "2026-12-30",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "d2e995d77941",
+   "title": "High Life - Activewear Manufacturing Partner",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94MlNSR1lmVnd2LVZwNlpsMWpMLU5ZZzVpSExEWGpIcUltM3BvRXFXaVNfVFlVRkc1eDYwbjJlM2JBekU?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-30",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "565752cd2a1b",
+   "title": "UAE’s pharma ambitions move beyond generics, but manufacturing is still catching up",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLW14R3gtdXhfa2VtY3plT1pwWDZ5azlGUGZySE8wcFVjcm04M2xIZEN6VmJ0eVQ0Q2FlQWRrbS1ZbGllWDEyT3lsbWdHRGhJTS1BTU1lYk1ZSEJSTzR5c3RuNUxtMXhrNXdGYzJUMFhNTEJ6Vkx0NnNhbnN4UkthQmRXR2gtSVNpa1lUX204dDZaT01ITXJNQVJqaG8zdF9XWmNmb3JvemxXa3hMUU1aREVYcDQ5YmRscmc?oc=5",
+   "source": "EnterpriseAM",
+   "date": "2026-12-30",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-30"
+  },
   {
    "id": "fc51960c137b",
    "title": "Where TSMC, Micron and SK hynix Are Building New Chip Fabs",
@@ -61,6 +107,61 @@
    "first_seen": "2026-12-29"
   },
   {
+   "id": "ab4bd317b4dd",
+   "title": "Is the U.S. experiencing a manufacturing renaissance?",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGcl9PZmxxam5LVFFvMk5QeGVhNTJUSDlzVnFWSUFrSHNuemFVcjhPamdHeVowRUFZVXZLblhsb2szNzZ4TkE2UzlaREN1bXF0Z0dtOHo4MkEwRjdCS3BpVERnTUk1Z21tVHFkS045RFcyRm9fN1E?oc=5",
+   "source": "WBUR",
+   "date": "2026-12-29",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "c033cae03da6",
+   "title": "Water Silo Collapse Floods New York Cheese Plant, Injures Three Employees",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWpadWd5NnZrZi1sVjBWTWVNcDhlbVZrcWMwM3Yxem1JUDlmMG9GaExpYkZVRl9MdFdCWC1Xd2ZRQ2hhY1dOTFBaTDJ4R0g1bHp2RzdfWkw1UUt4cE9IYm5tOTdmTF9NN1FVMHJVZmZmT0x2VkxBLUREbWNPZ2swQlo3ZGxMZFVHMVNPelBmbHJvMVA1cTBlS3FDT1lCcG9odGhCOFZB?oc=5",
+   "source": "Dairy Herd",
+   "date": "2026-12-29",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "5fe2e4f6bc8e",
+   "title": "High Performance Systems Expands Tri-State Kitchen and Industrial Epoxy Floors",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVDBRVktlcDNfYWswOFlkMVpfUjc5cjFkbW5tV0E5Z2VOZDNqWk92YkJqczFEalNRcnM1UDVSdzhnaUoxS05kclJyWmNxVFlRMGZwWnk5STlsdGRjeHNBczJiWVNLV19yY2xmTW5yM2FZZzAwOXcxaVNWSkJuUFhzbUZyVnNuZFBXQVNzOUpNWmlHdXJRSUZJNnlpTmpzS0lrUE9zdEZXU0FQQThvTlUwR2xmVl9NbklhcVJfQy1ScGduRTlGQWgyM2hfd25hY2s?oc=5",
+   "source": "The Detroit News",
+   "date": "2026-12-29",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "a5b0451e1089",
+   "title": "32-year-old frozen food maker to shut down factory, move production",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HZnV3T3g4SENQOU9lM3hiX0E4d2wzdTlwT3pybjE0SVFKaldsZk9fUlJPd0l2ZktrYzhaOTdLdnBKVDFCUnV2QWcxZTNmZmtYd3FrNmNCT1V0NGV3ZmpYWktmeXphaGJMSXJkNTdRVUFETXRubS1F?oc=5",
+   "source": "AOL.com",
+   "date": "2026-12-29",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "e1096e5ca67c",
+   "title": "ALTIM TI",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBPRWgzOUFKMl9jUmhESVFraVlYNTVSalZQdmY2MW5UU1RfQmktNDNlWEF6Y2tScHZUVXI2eG56U2YtQQ?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-29",
+   "tags": [],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "562f7a1490d1",
    "title": "Leiters Health to invest $49M in NJ pharmaceutical plant",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBodkVyZ052TzVoRFNnVWI4ZWh0TFhmaVF6amJwSTdGV19EenRELU5YejZXaFlXR2F2VmZ1YlJKck9BM0k2Z3FNMDRfRWwxM21SekIzaVFUVEtfRFhPYVdJd1NTVllJdzhvcW5YbTVuQmE2ajR5YmZVbXBpWQ?oc=5",
@@ -109,6 +210,17 @@
    "first_seen": "2026-12-29"
   },
   {
+   "id": "255866e07e10",
+   "title": "ACI International - Footwear Licensing and Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwSmdkd1NfcWZTbFhuZ0p0dU9yeUtqX1lOLVAta2x2VU9WRVFlUXVHc21uMEp0Y1Zxa2tHU3VqUVRpajhoaUh3NjJnX2JRdw?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-27",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "e526628ef45a",
    "title": "Samsung Electro-Mechanics Begins Production of FC-BGA Samples for NVIDIA Rubin",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNTJqaFR4MEQ4TmRGbXBjaDZQMWZIdUxKaUJvZTc5TlRSNTlOcGFvX0NZTnFDdWtXTjBocndScG5CX1ZiZFZqMG5JWGw3YlZheWM5eTRRdDVzU01VWjR6SXpB?oc=5",
@@ -133,6 +245,17 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-28"
+  },
+  {
+   "id": "55dc0276451e",
+   "title": "Legislative Roundup: Mountain Top project makes state’s 2026 investment list",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdnhlN3RHV0pCM21TQnNEWGNWQ0RzSVdOMEVXa1NZZE55RkxjUjV5bWtlbkYzTjVKMW9nNkdNOXFGTF9UaEdYVVFTekxIeldzcWFRdFdKR1kySTdXRzJEM1M2ZENGYVBWVEpHSXhRRjQzM1dDS05OY01aUXZYa1NQYzFMVEFmMzFmUXVhdkV5QXBnaEtZN3dQZlBsQUVqanFza0luTF9vMW0tbUNYRzd5ZlNLTjFFamx1S3FTbXNIcDA5TlJjYnBvd0RuX3NWc1U4?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-26",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "b1857f2f487f",
@@ -286,6 +409,30 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-27"
+  },
+  {
+   "id": "29ecdcf90178",
+   "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcC13YjVmR256UDBvYWh6T0dKbW1fQ1NpQzRnaFk2djU0eVVPUXRGVGdIZkxyVDFzRkF5R2JCVW1tQnd0eG5PWWNTRGdXWHNWd1BFUy10VG5nMGs5QlVNREprS1VyaHNSV05yYTN5XzNXNTAxVU90bmdkZ3hUVWhjWWlpRU90akR6bGhn?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-23",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "0724a965a027",
+   "title": "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2k2S2t3LUE1d3dWMEh3ZUlhMW1kbWQ1dXhXa29zVjJQamxfcXZUR1ZWRGVtY1lnQklrQkdIMFVZSFYwQUJxbXhLQ21paXpjS0d0Zm91UldfdXZpOFVzcWVCejFCQzFxNk5STzh1QlpqNlJ1ZWFmX0w4NXRDcGVyWExwUU5zS2tleVI4N0o4QzN3eUZnMmxzdUxscm1kQ244RU45YUl3?oc=5",
+   "source": "IndieWire",
+   "date": "2026-12-23",
+   "tags": [
+    "plant opening"
+   ],
+   "state": null,
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "a8759c40bcf2",
@@ -1660,6 +1807,19 @@
    "first_seen": "2026-12-28"
   },
   {
+   "id": "2833e63ac4d8",
+   "title": "Milton Street makes two acquisitions",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2FWZVpZYVFuQnhBaW5pRnAyVXlTM1cwX1VGSEJoOVRBd0RhU3k5TjNGU1R0alZQTGJmQUJCXy1LWDlsS0lNaGlRYTVOR3hsVEh0VWh5aWRvSkxyQlVsZkphTmd0U09YaHF0ZEdCcVdONkp5TzRzQUtXaUNXMkRiRmNMQjM3c00?oc=5",
+   "source": "PEI Private Equity",
+   "date": "2026-12-16",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "01036e2b8137",
    "title": "New York Manufacturing Surges in December",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa2t0b0tZc2pld3oyZ0V4T1U3amlqYnhSMU1NN25jRnNzeUlKX1JDcWpuRkpGWHd2X0t5S3U4bDFuMnNpb0F6aC1kcGRjLXdHRy1wNGRBYjJSR2tYTEl1dmktTGFwN251OGpPV3VSWl9fM1ZXSW1vR3lVeFpfSEdoYjBNcDM3NkhGQjRlZw?oc=5",
@@ -3004,6 +3164,19 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "8de5e8ba8b5e",
+   "title": "Extending SAP S/4HANA® Cloud Public Edition to Vietnam: A Localized, Data-Ready ERP Foundation for CBI’s Growing Manufacturing Operations | Case Studies | ABeam Consulting Vietnam",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UmJ3ekdja1dPNTlqSjBmUWJyVHZ3MUxfT3U2NDVBdjFDeVdYMno4VXBRUFdYblB4c3EzSzZzSVJCaVhZVDlzd3VITUdCaUhnRVR5cW9ULXkxZw?oc=5",
+   "source": "ABeam Consulting",
+   "date": "2026-12-08",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "e0ef2d7a98f2",
@@ -8056,169 +8229,6 @@
    "state": "MS",
    "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
    "first_seen": "2026-11-22"
-  },
-  {
-   "id": "9d98541d2ce9",
-   "title": "Edwards Vacuum Celebrates Grand Opening of New Semiconductor Pump Manufacturing Facility in Basom",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVS0yMWVkTFZFNHZoRWJCblUtbEdaYzN1a0VMbHBfSGlfcFB4cXp2OGhQV0tJak1kdWh1OEhqNl8xWVBYLVJqWU01em5CZWZzVlZGU1o1OFZLZVVEUjRQdjdLSDEwUGNFQXhQb05aNjBSNWFWdXRjY1lnenlNOEtMY3A3ZXVFRkVEZGw3MkpXNWxUWEt5WU9TSWVKZWxxcFMxQXM2bkl3M3YyUi15RERjLTEyNnlvRUdDZFZKRmhHeGtCTXM?oc=5",
-   "source": "The Batavian",
-   "date": "2026-10-30",
-   "tags": [
-    "plant opening"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "df40e89b4a42",
-   "title": "Pittsfield tech hub expansion breaks ground",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWVNVN0lwOGZFbEdUUFVyekE4N21XX3o2dnM5QWtaRks3OWVaN0lTcWY1WENBS1BiN21SNU5fVVBrOFRfSVZSQXkyNGdlMTYwb01jMU9YU1pfUHRLdVJScmt1UjZucUNjUHhXSHdGdGlwZGFLR0g5VlUzMkNfV0FzeVZJYXFxNnNXTkhUMXItSE14djVVNGJ4MDVKZmNSN2ZoS3RZc0liLUU2Mlhnd1d4N0Y4Qk9nSF8tdFMweVFkTTQzVk01UDZiVHlUSzJMLThNcGZwaDRvRHJOc3Nh?oc=5",
-   "source": "Berkshire Eagle",
-   "date": "2026-10-30",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "d49322ec00fd",
-   "title": "New manufacturing site for semiconductor industry opens at STAMP",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNU9faG9OSWdNYXJkSm1yLTNQOXA2OFZCWnB0MHU1MmFCcmF2MkdfVzBCQVRKeFAwMzhOakd4WVlwdU52UmRiN011MW9uQzFOMlZyYkxxN0lzcjJTMWJ0MnNuNF9Pb1p5OGt6QVNRUWVnX21kT3FfbERSUXU3bEhUOVEza0Z0dGhRdVZnNXYzN3llQQ?oc=5",
-   "source": "Orleans Hub",
-   "date": "2026-10-30",
-   "tags": [
-    "plant opening"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "af42f803cd6e",
-   "title": "Kentucky: Maintaining Momentum",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sM0VvbDhpVUlSZHFlY3Q5Q2JwTTRXYVpDNXZBcFpudTRnd2FyUWdQbDFDaE9vSWF6d2lpcnpaRTRFSDRjYkU2MEF6VTZVQk9Ecm5ueUdRTTVoempYQUZ5bVpfRldTTGk3c2pqZkxR?oc=5",
-   "source": "Business Facilities",
-   "date": "2026-10-30",
-   "tags": [],
-   "state": "KY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "5f45e36e5a42",
-   "title": "New Staten Island children’s center groundbreaking caps years of community efforts to save site",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbTNXUUxWVzJWLVA5ZUVDMmFCYUhWbTIzQXFWc2ZjV0IxZVRUWnR1ZlA3eS1wYzZfZC1hTlczNlRuQjdnSDFQRnUzZHhhcDVNY0NBTzFsdnJ2cXRnLVRjTElTWktFUTJzVnBHWlNWLVZBWC0yZWlZV2cwOFlHZVkyNUk1MTZmVU51SWg5ZC03M1hQNGgxS1R1a0p6RUt0N1h3eTg4MmdWQWdpTnNodW12c2VnT1loRzNPaXRscUVhQlJxVVJvSTRXM19OZ29pMmdL?oc=5",
-   "source": "SILive.com",
-   "date": "2026-10-30",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": null,
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "9fa719b280ac",
-   "title": "A Major E-Commerce Company Is Investing $1.3 Billion in Georgia, With 1,000 Jobs Expected",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1lzRlpoeHJFbzhSYUV5eFhWbkxRY3FON1pyWUFLYXpIUUJ1V2l6N2hvV2E0QjlCN3VPcWxwOHpwSEN0Uy00QklYc1hsM0xJUEh5S2Rodjl2cWRkUlRCSDZFOUpjYm1sa2FJbzFQTFAxMGNWaXk2bzhsRzc1d2wyUUNEek9mYmk3TU5IQWU5SDFOWDd1THlHVE5Ccjg5cVFlOHZrLUVQWTFkbVg4SC1UUVhHZXJncEZ3d1JOa3J3ZE82WTFVV2c?oc=5",
-   "source": "WhatNow",
-   "date": "2026-10-30",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "GA",
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "16a5b7611eb1",
-   "title": "SAP Automation Trends 2027: AI & S/4HANA",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcEJOdlF2eUhNdE01Wmpra0xRYTQzR29leXI4V0g3NU1mRjFXWlZyS3pSWmpDMi1ycnV1ZzJmV0FFbEwxR1dwRzBHcFNPS0VRMFhydi1GRTBnM2tHT0Y5Z1Z2NkxKTm5YMDluSW55d0wyVkNLZnlpRWMyM2FTdzFNbWNISGVacFNWWFNVRQ?oc=5",
-   "source": "Precisely",
-   "date": "2026-10-30",
-   "tags": [
-    "s4 migration"
-   ],
-   "state": null,
-   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "12e1a46416ee",
-   "title": "Deal Structure in Medtech M&A Considerations, Part 2: Should Founder Stakeholders Reinvest in Themselves?",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2tyWXhNMjgweUZ4Wm5xZUtIcnUyRlVzbGE1c2JtYm1xWUlYQXNNNkdiWlRqRGlheGdMaGZ1bjNXTFlZMWNSVzhJcmZuUFFfTWpwS3VkOXBKVno3TUxFY2NqRmg4U1hyTDY2d044SlUwVHlTN0Z3RmZLbmt0RHdmOHExUEF5WDBBNjROSEdDSTZ0ejVnbnREQnVEVHp4RFhiZVpXYnRmS3J5S2cxeFo4eEMxMlg3VmFHQ181b0I5MjFsWEZh?oc=5",
-   "source": "Medical Product Outsourcing",
-   "date": "2026-10-30",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "a587428cd958",
-   "title": "Governor Shapiro Secures Historic $1.2 Billion Investment from Chobani to Establish its First Dairy Operation in Pennsylvania and Create 900 Jobs, the Largest Single Investment in Agriculture in Commonwealth History",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVVd0S3NMQVMyeUF5bjM3R2M2UG5iRkplZTJsRDlKd1RENHJYc281RVdpd2RjTTZBUHRNc1FJOE5tR0p1QTVBQnNvNDlqSkxQOHNZTHVNRndibC02Q0hqVnRYNG1IcjJYN0wxa2szU1ZvQlNVc2V2M1htem9wam5RQjg0MkFHaFlXdjNrMUplSkl5TllQX2FRZ09XV1ZkX3BiaTN2cUZtc1BZcXZKMFBUOGlORHNFWEExSHk0Ykl1RFVveXF0Mkc0MkQzY0JMZmF2Z0NHMno1MUREUUk1YjdVdTh1ekw2ellhM1lDZlBjaHVTaUx5QkdkTTlzQ21uUXNQcDNKYVktVTlOLW9zZngtZkRXc1hRS213MzVyODZTaERjNWNKOGx3RzNoOXhzVm8tS2pTbndyTDZZZ1BUalNzTWFpa3l1ekladlJuSw?oc=5",
-   "source": "PA Department of Community & Economic Development (.gov)",
-   "date": "2026-10-30",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-11-03"
-  },
-  {
-   "id": "dee3c9eb18a7",
-   "title": "U. S. Steel Breaks Ground on $1.9 Billion Arkansas Direct Reduced Iron Production Plant",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbG1PYy0tQUd1R3h0LXNSNG1pZ05XTVlKeE9RUlhwQTMzNWRFODVybTF6Q0NtR3pjQVJvY05acnhMMWZBTm1nQUFPX25Ic2FrbDRzZkliM2lkTlJ1Z3ZvSldKZ0lpblZFUjNzYjdKY1Y4SEV2alZac2xOUmowWmtBenRQYVlKYnpRVjNMSnJHX0JfWlY1RUcyZW1IbFFSQnpuOTlWWGxZODBQSjJRSDNaVGJDeUtTTmxkcFZvZnVOV0dKbmxkaTRqamRMQlZDS3k1Umg0MmtOZUpCa1lqcjhr?oc=5",
-   "source": "Business Wire",
-   "date": "2026-10-30",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "AR",
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-11-03"
-  },
-  {
-   "id": "8c9665d6691d",
-   "title": "Shapiro Administration Invests More Than $3.1 Million to Help Boost Manufacturing Innovation Partnerships Across Pennsylvania",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUXJYdTh2TlI0clpnaEVmaUgyRXdCdXVuTFpwYTAycDhab1hHRkNZSVZSMjY3ZUhUZDV3eEFqeUlaOEM0SXFqOV9HWWotdUtzRzVrMDJ6ZlhpeG54VWItcy02VjMySWF1SFgxUFZyUWtsLW9RV1pmX0NTbi1VOURIdlAwY3lBNjRpYXA2bm5uMEpmU3R2QmdmSl9fM1ZBUmRRbnp2Qmo5WERyWmNqOFNkMUNzdEZJY0xNeTJkYTJWMlJ4eXZKRzQ5dEJ2cHVYYmo1RnBGbmlxeWZFcUJNV2swS3BsV0lzTUtFLXc?oc=5",
-   "source": "PA Department of Community & Economic Development (.gov)",
-   "date": "2026-10-30",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-11-05"
-  },
-  {
-   "id": "a0aa1927a598",
-   "title": "In Northumberland County, Governor Shapiro Announces $5.7 Million Investment to Build New Pad-Ready Site, Boost Pennsylvania’s Economic Competitiveness",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQ1dzaVlwclRSTzA0TFJ3MUphMmJUcXMxYndlZXFYS0FNOUFscUJsclpmVlQ0b0NtcXpVOGVLbHlWMG9nUkloNG9udWZMLVhPS2FVUU1WdjlHLXJoRDlHLUZsUWVhdWlDa0M5cFA4djNLSWdkb1QzcjhnS3B6UVJESTlmclFnek9kUnJVbzFXZVdwaTBhYVExTWR4bGM1N0RYcGdJLUxxb2NXcU9raHdhaUpZLW05TVBwSF9JdlhjaUhCMUpvV1VDajdIREJjcWlkTjlrdldXdUwxRWdhOHZQcW1TaGVFZmpWeHZUUFhDS05TTkJWdllrdTYzd092dk1jM1hXNEJhdS0?oc=5",
-   "source": "PA Department of Community & Economic Development (.gov)",
-   "date": "2026-10-30",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "PA",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-11-05"
-  },
-  {
-   "id": "40a93da37b66",
-   "title": "SUNY Chancellor Highlights Quantum and Energy Research at Stony Brook",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU3NDa2xNUDVsWVRuMFZESHQzOFJpbFRUbnZmSGVXcUVMOG1naVk4ZmlZS1dTckZ1OUNScEU1djk0dE8yV29QUDBnVlQ3UEJBbmNETlZHNWdYSFRlM2hueGhFcC04RTl4NE9qNFJ0amxEUFk5QmcwbDJvV3hXY0FWUndFZmFleVBRbTFicQ?oc=5",
-   "source": "The Quantum Insider",
-   "date": "2026-10-30",
-   "tags": [],
-   "state": null,
-   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
-   "first_seen": "2026-11-12"
   }
  ]
 }
