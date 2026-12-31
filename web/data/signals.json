@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-30T18:45:36+00:00",
+ "generated": "2026-12-31T19:00:43+00:00",
  "items": [
+  {
+   "id": "812d120dc0a1",
+   "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFucmZFN29mRU5hc3VwM25oRlFlUGtXMUlHcnNyaVdEa2tYcVJhNm9RSG1oYlNURl8yWTV2MnJQWHNIX3UwY3NwdktPNUN2ekhycFZlVXU0aXJ5aVZncXNWa0todXVuRU9lUlAxSXczdGFrUHI2SlJpMTFKbWVKMzFNNFZMazJ2eU1ZOQ?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-31",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "87fa3b1f70fd",
+   "title": "Renaissance Global - Fine Jewelry Manufacturer",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWtjTjF1QVNVVk9mS3MzbUJQdHN0d2h3WmQyclJqcXVDMlUxeWEwYnh5bnd4UndrbHo2VkZLSUhWeWY4NnFRS3l5dmk4MW4wd2pUTTUzY09IWnlVZlo0VWRhbVVrMXFIQW1NaURnNF83U2x5QnhlekR4bDBZY3d1MQ?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-31",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2026-12-31"
+  },
   {
    "id": "9fa544fb54b9",
    "title": "Arkema Birdsboro Plant Fire Draws Second Alarm",
@@ -46,6 +68,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-30"
+  },
+  {
+   "id": "97f9c80ce25f",
+   "title": "Massachusetts Company Buys Former Hynix Plant",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFI5ZlQ0cXJfR0JjNkNKLW5wbm0wSU9pZTZCRVpzcFdYM3pzVThjR0xteXpFQ2pkMFA0eFlWZTBnMzJtQXhUSEdjTGNBS05IVWM4M3F0T0s3QmdfZmlBNm5paFBfNjhuaHNyZmpjbDdNUHBxb3pzYkluMGh1OWdDZFpUaElJVHZHTWc?oc=5",
+   "source": "Eugene Weekly",
+   "date": "2026-12-30",
+   "tags": [],
+   "state": "MA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "fc51960c137b",
@@ -256,6 +289,17 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-30"
+  },
+  {
+   "id": "24ecb03bc3d5",
+   "title": "ACO - Custom Athletic Uniform Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9OWGx1TFFBaGt2bUc4VE1tQXVsYmljSjNrSm0xN0R3aXo3T3JLOGxJZS16U0IybzMzUzRn?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-26",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "b1857f2f487f",
@@ -801,6 +845,58 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "277afac36881",
+   "title": "Governor Shapiro Secures Over $1 Billion Investment from Johnson & Johnson to Build New Cancer-Fighting Manufacturing Facility in Montgomery County, Creating More Than 500 New Jobs",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPRlh4Sk5PSjVsYjR0bFNNVngzd0xJRXAyUkpOZy05dW9GaFdLaDBnVTZPa2FCMGJTV3E2MGRDcWtWMjZxX2JLZDBaOC1oMU54OUwtRzlEbkJyQmtCWlRzNHhXdjFvOFpUekI4aVh6cWtUSDRfZDFWd3BaSHVGWEFmZ0ExY1N3T1pOZi16d0V3ZDRUdHFzTF9FVkYzQVV0RF9CTHFsWERES3VSY3hUYUFTa2Q1eW9FMVE5eHFZeE9fUjZVWW1laDdpNjQtWEhCWGRPZEljWHlCZ1A4bVdRMEItVlprZGk4YzYyN0ZsUGROY3lHTThLTm16dVF3WVZZQUZVcEVuR05uaV9SekEwZG1lYmlyZEx6NXQtZUVSbUhrYmRIMVdjeGI1Znc2RW9HLXM?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-21",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "8c9665d6691d",
+   "title": "Shapiro Administration Invests More Than $3.1 Million to Help Boost Manufacturing Innovation Partnerships Across Pennsylvania",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUXJYdTh2TlI0clpnaEVmaUgyRXdCdXVuTFpwYTAycDhab1hHRkNZSVZSMjY3ZUhUZDV3eEFqeUlaOEM0SXFqOV9HWWotdUtzRzVrMDJ6ZlhpeG54VWItcy02VjMySWF1SFgxUFZyUWtsLW9RV1pmX0NTbi1VOURIdlAwY3lBNjRpYXA2bm5uMEpmU3R2QmdmSl9fM1ZBUmRRbnp2Qmo5WERyWmNqOFNkMUNzdEZJY0xNeTJkYTJWMlJ4eXZKRzQ5dEJ2cHVYYmo1RnBGbmlxeWZFcUJNV2swS3BsV0lzTUtFLXc?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-21",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "a0aa1927a598",
+   "title": "In Northumberland County, Governor Shapiro Announces $5.7 Million Investment to Build New Pad-Ready Site, Boost Pennsylvania’s Economic Competitiveness",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQ1dzaVlwclRSTzA0TFJ3MUphMmJUcXMxYndlZXFYS0FNOUFscUJsclpmVlQ0b0NtcXpVOGVLbHlWMG9nUkloNG9udWZMLVhPS2FVUU1WdjlHLXJoRDlHLUZsUWVhdWlDa0M5cFA4djNLSWdkb1QzcjhnS3B6UVJESTlmclFnek9kUnJVbzFXZVdwaTBhYVExTWR4bGM1N0RYcGdJLUxxb2NXcU9raHdhaUpZLW05TVBwSF9JdlhjaUhCMUpvV1VDajdIREJjcWlkTjlrdldXdUwxRWdhOHZQcW1TaGVFZmpWeHZUUFhDS05TTkJWdllrdTYzd092dk1jM1hXNEJhdS0?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-21",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "PA",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "8d212aea8096",
+   "title": "Governor Shapiro Secures $43 Million Investment from Lighthouse Electric Company to Expand Operations, Create 968 New Jobs",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRDhUZEo1akR5OWtDZkxQNUpPVzVxV3BTc24xNkN0WlZMdE1Bc1B5NDhKbDZvbUtwN24xSk5uZ1I0R09vWFh1RXVrazVGS3dIX3g2dVhhWlVSUEJHdDg3SGMyVFY3NnBQU0J6OWpUYTN5Nm50UFVUX1lNUDZqNlZRSmNlbHhBbmlfdlg4YTI3OXNhLVB6Nnl5MzZ6OGxIbkY5UVpXQ2FwRmVIY3ppVTNXSjF6bEY2bi1DYWZZLVlUWFRlLVZYN2UtOXJnVTVaak9sVjI3anc0dHRWdWNyYm9FSVQ0aTA?oc=5",
+   "source": "PA Department of Community & Economic Development (.gov)",
+   "date": "2026-12-21",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "d950e517ee8a",
@@ -4069,6 +4165,19 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "4bdd8ae0f4ec",
+   "title": "Skoda Auto Volkswagen India begins production of Virtus facelift ahead of December 11 launch",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNM0s1d01SeS04c0p1OWdJU3ZxRDdFU09nTW53X3dJVjNNTDhadS1rUkRPZ3VLaXlKM3I3eTMzWVZ5RGM1OWdxblBEeDZJSVc3Nm9ERXl0UjZmNWZxTm5ReFI2MnNYaUtPTzk2amtBUHh6eEtEM2xoSTlpaWd2ZEVyTV9aTEZUMWJtYmZCT2hzQWZ3UjR1cHUtWjFzdWk0T0lQalUzemdvVTRQTUNyLUI2cGg3Y3NObVZtZ0FIckZsUGEteGtVTXROa0E5YmFGbkhDMlhGcF9qN0RLdmMzTF8yeng5RHcxMnZjZXZmUkhETk5VUzUzQndZWGVzS3FqZ9IBgwJBVV95cUxOdGVPT1NEZjRFSWVmM1ZiYzl0cmNmV3ZXTjZ0SUtVY1NabWgydlNuNFNhU0lYSWMzZmdnQ0o1UHAzVWdSVnRLbHlUR0hUR2RyOVlEcW4weG1DNTRDdUhqajFINkcyTzFoWFZJRG9tbmJJNTlwSnU3YnllRXBwNlIwVXktemJNaDJVSERiQ243NXFzVWtSU0xKcWtkVmpHaUJmRWZoVkkyVk51RmxyOHlkd2tTbGhzUU5xbjVTZjktTFgzcVJtak53NU9reG80a0s1RmlsamE1T21vWUVCWXN0cEdBdWhHQjhmNkszUy02TnFBWHhvNW1TMnhqeXJhMDBvTVFF?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-03",
+   "tags": [
+    "plant opening"
+   ],
+   "state": null,
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "ac9d29ee88ae",
@@ -8218,17 +8327,6 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "cf91eebae181",
-   "title": "Toyota Mississippi to Begin Corolla Hybrid Production",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOanhjYlR5WkdfWUItaXhlQ2NjU3FjYjNabS1uQUZLX1F4YmtocFE0QVFSaE5XdlRGcGVxOGFnYVI2UV9DNnJtbVpSdGdBLV9fT1ZpcGluQWFYbDRFUFhiYUJRY21TUDE0RHRSeFRLZFRWVVZkQ0pBT2lQV0ZhdS1FbUZnaG51cWlkamNuV2ZLdXo3OF84cmk4aTBsQjI1NEZjRS1QWDN5bHBYWlpN?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-10-31",
-   "tags": [],
-   "state": "MS",
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-11-22"
   }
  ]
 }

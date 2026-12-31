@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T18:45:36+00:00",
- "calls": 4826,
+ "generated": "2026-12-31T19:00:43+00:00",
+ "calls": 4247,
  "sources": [
   {
    "name": "Augury",
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4233,
-   "note": "3,966 of 8,921 boards checked today, 1338 with matching jobs, 25 unreachable. harvest paused: 504 Server Error: Gateway Time-out for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=4."
+   "jobs": 4218,
+   "note": "3,554 of 8,921 boards checked today, 1333 with matching jobs, 40 unreachable. harvest paused: 502 Server Error: Bad Gateway for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=4."
   },
   {
    "name": "HN Who’s Hiring",
@@ -139,7 +139,7 @@
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 52,
+   "jobs": 47,
    "note": ""
   },
   {
@@ -153,14 +153,14 @@
    "name": "News: \"S/4HANA\" (migration OR \"go-live\" OR implementat",
    "kind": "signals",
    "status": "ok",
-   "jobs": 10,
+   "jobs": 8,
    "note": ""
   },
   {
    "name": "News: carve-out manufacturing \"private equity\" when:14",
    "kind": "signals",
    "status": "ok",
-   "jobs": 14,
+   "jobs": 12,
    "note": ""
   },
   {
