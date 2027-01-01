@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-31T19:00:43+00:00",
+ "generated": "2027-01-01T19:12:59+00:00",
  "items": [
+  {
+   "id": "9f7e10cd7a62",
+   "title": "Western New York layoffs fell by more than a third in 2026 - Buffalo Business First",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEUzN0NPTkZGMjFWOWlnRWdQY05ma1RMRWtkOG0xYWtSWjBmaFRFcUFKVWU3eWlxdWtYekN2QUdBc05uTGhXbzVxSVNSTEJlWUMwOUJrWHgwcWE3ZDFBQlpPRVlHem12OVBpSTNDakprR2pyUktyLVJKZlpTTlZzWTFSOXFkRGRmWGlLdXV2V1NUM0VQZmo0?oc=5",
+   "source": "The Business Journals",
+   "date": "2027-01-01",
+   "tags": [],
+   "state": "NY",
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2027-01-01"
+  },
   {
    "id": "812d120dc0a1",
    "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
@@ -22,6 +33,19 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "20d99be48eb3",
+   "title": "Dispute over TSMC Arizona investment figure after Trump Phoenix groundbreaking, X post says",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mTC1YTDFRRV96ZUVVTGJycFdVR1cyLVhHUTV5dWVOZ2RaRUZmRV81b1ZlazlMZ1FPNmYxN0ZrcWdLVHZHWExtbV9LMlZhU0tfTlE?oc=5",
+   "source": "Digg",
+   "date": "2026-12-31",
+   "tags": [
+    "plant announcement"
+   ],
+   "state": "AZ",
+   "query": "groundbreaking facility jobs (Pennsylvania OR \"New Jersey\" OR \"New York\" OR Connecticut) when:14d",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "9fa544fb54b9",
@@ -79,6 +103,17 @@
    "state": "MA",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "ad0803d692d9",
+   "title": "Shelter-In-Place Issued After Fire At Arkema Plant In Berks County",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOalV2YnRSOS1FZkJ6YWVEMERtbTNVNFZWREdvbWFQVW0yQkZwMUVIWjVKb0JoSG5Ob0JSNWQzSGRuN2k3ZmVxZFFHczZRVGhOMm1LM1NaQURJYlp5NGVUNTB1allFazE5bVB2T09HdXRlWDkxTmNmVk1NUXhsMnVDTVR1NnowUXFyS09LS3p5d3Y1alVTNmlTUTJyRTl6MlFzWmNlajc2bTg?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-30",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "fc51960c137b",
@@ -193,6 +228,17 @@
    "state": null,
    "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
    "first_seen": "2026-12-30"
+  },
+  {
+   "id": "3098d90447a2",
+   "title": "NYES - Fashion and Medical Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4yN2JrMktRLWJNbm1tQ1I5YjdNZ0RRN0swX3N5Q1NreWNrZUkySTZYa002ekhXSXFka3V3cQ?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-29",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "562f7a1490d1",
@@ -311,6 +357,17 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-28"
+  },
+  {
+   "id": "fa9be88c28a1",
+   "title": "Don’t buy the doom and gloom — Americans enter 2027 thriving in almost every single way",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWsydzhoZFF4dlQ0ZEhKczRUV1lkU1BNUnVnTGJzSzd4THNQaFQ0MjdSeC03TzFwdWlKamZwZVdGSUxQSXM3TVN6NlUzeENjMTRDaUNIVzlxNlY2cmtNaFhXZ1dPdXE4dWxsbHh3OHBPWC1ZcGk0aWpROVJRRGUtRG9WTDIwdlJrSkpUbjc0bDNSUHBvcFhIWDczWkFtVHBoeXVIVG40X2NHcWo0UXdFRkxMVXJ2UW0tS004QVZickE?oc=5",
+   "source": "New York Post",
+   "date": "2026-12-25",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "5677198396d9",
@@ -538,6 +595,17 @@
    "state": "TX",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "ecc17aa69093",
+   "title": "Kohlberg’s $1.6bn Nelipak exit caps over a decade of PE ownership",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTA0TGFzbXdUUWsxZktMM0ZlOFdzTDBHQXVoUWw4RTZJbWpROVNfVVNWb3FwTmtHZmRYZFZicTd0V1JyTWVPQS1xTXVNeVBzOFhRSVJGRGR0V0FlSXlqcy1oVTlneUpMcnpyZHBYVkVnTFZ5dWd3NFViN0FtSHBsNWZyOGdwVmRxR0lVY1JLRmxMNzVPZVM0VklSTzVYdlBPWjZn?oc=5",
+   "source": "Alternatives Watch",
+   "date": "2026-12-22",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "faf91c06b482",
@@ -897,6 +965,30 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "7305d329fefd",
+   "title": "American Digital - SAP Migration and Managed IT",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NRVBrdk5Tb25wZFhnb3Y0YmJsWWkwVFF3SHVyRW1OZm9peVU3djdpWGhkaUJCUVVwWWlKd1FzYThZSGoxbjFQNEZJcXM?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-21",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "f8aeb9eb1a12",
+   "title": "WestPoint Home - Home and Hospitality Textiles",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rdE0zNmR6QVZWQXdhcGtTOGdfUDNRUTNyZ0g1OVhDaUNwTkJTRXJHaTFnV0tubXU2LU5xVC0wSzFPY1M2Q1hzOHRB?oc=5",
+   "source": "yespress.io",
+   "date": "2026-12-21",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "d950e517ee8a",
@@ -8316,17 +8408,6 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2026-11-04"
-  },
-  {
-   "id": "3f3a00999e5a",
-   "title": "Clearlake’s José E. Feliciano on AI disruption: ‘Everything’s being lumped into the same bucket’",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPR3dlaVdCajNyWHlPRVY4cVEzdkxiZ2ttTDhGTjV4dHdyblRCY1lseV9hbWxqVUN4d1otZVE0Z1VkakRtd3JUSG9rVkxfNHVBRkRsUGMxQ0pVbFVlUVJDdkZVZXo4S0lFbWZ3VnRmUDZ3WFJCcVdHRnNSUUM5eElRdG1wYlpjMzZuZmRkUjQtcmtiWFJwUTJVTEdvbXZXanRyNF9obnZBTHRHQkxOek1rbFF4ckRFZDY1OERQeDdkOWZTNVBuN1hYd2hIZnBVWEFJWXpHMDJ2OC11bjcyZVlaaWtmUXRaMFVHWXNWSXI4YW8xdHZxSHJuczZHbEpKVzl3Xzh4eHBR?oc=5",
-   "source": "PEI Private Equity",
-   "date": "2026-11-01",
-   "tags": [],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-11-02"
   }
  ]
 }
