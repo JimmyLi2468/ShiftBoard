@@ -1,6 +1,19 @@
 {
- "generated": "2027-01-01T19:12:59+00:00",
+ "generated": "2027-01-02T17:37:22+00:00",
  "items": [
+  {
+   "id": "4ea3a423e6be",
+   "title": "Connexions - SAP Cloud ERP Consulting",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5KLVY4T1dfaUppS2RsalRvVGNDVHdrc1VvbWFLRXdnREY5SVFPUU84QzZlWkRTU1ZjRDdXZFZKTWFxN3kw?oc=5",
+   "source": "yespress.io",
+   "date": "2027-01-02",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2027-01-02"
+  },
   {
    "id": "9f7e10cd7a62",
    "title": "Western New York layoffs fell by more than a third in 2026 - Buffalo Business First",
@@ -11,6 +24,87 @@
    "state": "NY",
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2027-01-01"
+  },
+  {
+   "id": "da01b0a5c46a",
+   "title": "Trump raises tariffs on Canadian cars to 35% — one day after signing ban on vehicles from China",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMXpLd2xxYlVnNlFTV3RaV2QtbGdQS2xnLVBhMFJ4M2N4NzJnQzl5RXZiRkZFUXlaTGV5cHpNU21fdkEtemR2TlRvZC1KM2FjU1FWemlFUkl0WVpLZmN4d2tPckw4QjVjSUlOaTFKZ1J2b3dRYjJDSzQ0c0U5SmJyb2h4eV82anZuN0pVUk9oY1h0VFlUZTVldkVtdGZCejc1ZXRtQUpLTTRfT196V2poNUJiLVJ4T1dna1BpNlQ2aWJPclpyY1V3d3dVNHo?oc=5",
+   "source": "New York Post",
+   "date": "2027-01-01",
+   "tags": [],
+   "state": null,
+   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "db6da7760178",
+   "title": "ANG Infotech - SAP Implementation Specialists",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Q3BhbHY5d05EX0d2VFdwRlc5aWk1Tk5FQ1cxTW9qc3dEVDh1alIzWG5kcmNtMjhPZEJGWXlHQjVOd2JkMzAw?oc=5",
+   "source": "yespress.io",
+   "date": "2027-01-01",
+   "tags": [
+    "s4 migration"
+   ],
+   "state": null,
+   "query": "\"S/4HANA\" (migration OR \"go-live\" OR implementation) manufacturer when:30d",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "4193dcb05898",
+   "title": "Charger Investment Partners",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oTlcyT1FBcEJIeXFLR0YtZGxOa2I2RjdyNVBlbWh3SVppb3A1UGYzblJiS2RNdk1QTS1tamR4cXhacklQMW1qeDR1NVp3TW8?oc=5",
+   "source": "yespress.io",
+   "date": "2027-01-01",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "9af5ac721999",
+   "title": "Mill Point Capital",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMVFpFSy1ZcVkzRWZRMXByX3lUZ0VkRjY0Y054QlBTUWlYT2tWZVFUcW1IMVBmV25aM0dLX3pmWUNveDlOQTREOEFkOW9DZFU?oc=5",
+   "source": "yespress.io",
+   "date": "2027-01-01",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "91a8271bcc1c",
+   "title": "Active Thermal Solutions Acquires Key Assets Of Thermal Solutions Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdjBxcmdvWHhqLTRJZDhLTWsxczRUYzhKX0NPR3FZTzNubnR2RTJzQzBBQjJ0OWc1N1FjVTNNU3VsbFpYSHo3M1B2RmkzUlI0TDI2VlZxMXhjZ3RZMmVRNHE2S1k3U0JEaEJIWDlteWZRLWFBSVlydTYxMjlUaGhlRUdJRkZSczFheEFHZ3FxcUw3bm1XbFJzbWE1Ync5bmFY?oc=5",
+   "source": "Pulse 2.0",
+   "date": "2027-01-01",
+   "tags": [
+    "carve-out"
+   ],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "73b53ab24a14",
+   "title": "American Industrial Partners",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XX3lMQnJqcWxCRjNkdzhUVTIyelJfV00xVm8tZEdpU1JXbkYzbXlndF9OeVVORkN6VDM2cU41Z1Z4ZnRmN05xeEhSOVZGaEJp?oc=5",
+   "source": "yespress.io",
+   "date": "2027-01-01",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "00b45f1e1aa9",
+   "title": "KPS Capital Partners - Industrial Private Equity",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iVkVZN2ItQ2xkTHlneTVoMFA3VF9kME00SElvMzItWUJONWswS1ZTNE5UZkxaTkphYVdxeG85SDhhZ3JqYlE?oc=5",
+   "source": "yespress.io",
+   "date": "2027-01-01",
+   "tags": [],
+   "state": null,
+   "query": "carve-out manufacturing \"private equity\" when:14d",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "812d120dc0a1",
@@ -241,6 +335,19 @@
    "first_seen": "2027-01-01"
   },
   {
+   "id": "5659d95ec55d",
+   "title": "Newmont begins production at its Suriname gold mine",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1lxaXV3Mm1MSTBhTVU5Um1wYllOUVNYMGxIOFJhek5seHZDQTNzZmQyaDg0X25sTzhvdnh1SEVZb2JoYkU2RkNmRmxNN1N4b1pIMmI5cE9XVndKNzhka0JRNzVKTEdZNmNnN0hOTDA4encwTU5ZZEZxOXRDaF9fWA?oc=5",
+   "source": "Mining.com",
+   "date": "2026-12-29",
+   "tags": [
+    "plant opening"
+   ],
+   "state": null,
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "562f7a1490d1",
    "title": "Leiters Health to invest $49M in NJ pharmaceutical plant",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBodkVyZ052TzVoRFNnVWI4ZWh0TFhmaVF6amJwSTdGV19EenRELU5YejZXaFlXR2F2VmZ1YlJKck9BM0k2Z3FNMDRfRWwxM21SekIzaVFUVEtfRFhPYVdJd1NTVllJdzhvcW5YbTVuQmE2ajR5YmZVbXBpWQ?oc=5",
@@ -368,6 +475,17 @@
    "state": null,
    "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
    "first_seen": "2027-01-01"
+  },
+  {
+   "id": "0714575baff9",
+   "title": "Key facts: Micron buys 9.6% Wolfspeed stake; pact covers silicon carbide for AI packaging",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcDM0Q0hsZlBEOWpZRDVJd183ZXpsRVpWZTA3bHkzQ2tzOHdfTld2cmxhRVVfMTg0OE9PT2xBanotRllYTjBJeG1MVjl6QVAwNWlwUkxmOURYcXlnMXhiSGYtR3plWWlPRmU2VjRMb0YyTkdtZUZ4QWxuWUtUNExWWW9HcUZDMkRUX3Zad2hhVE9zRUJJN0hKVXFNNlpzT3NHTlExVUN0MzQ2RzRid2tRSjhDSm9zbnNiWWpOTFhQdk1JeGF6QUs0NjZKdEU4cGVYdzVnTll4cXlaX3BYRG9aQ3RB?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-25",
+   "tags": [],
+   "state": null,
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "5677198396d9",
@@ -3532,6 +3650,17 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-12-20"
+  },
+  {
+   "id": "ce367897a016",
+   "title": "Weekly Recap: SK hynix target cuts and Solidigm drops New York NAND plant",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb0Z6OHVEUEVLNlUtV1VqbnJhU0RqQjVMNW05WnBhMXY5bFRBbmw0ZGtHNFVZYWZTSENZRnV0cWVmcHlOdWptRWhxNE9HWnRPTDN0UjNyb1M0STFTdTRPakhTOXNlZk1HcVZUYXplc1BBakc0dHhJMUpkcG9OTDY4aUEtRUdBNWlzaFhuSm9fdkpLMzZnbFcwQy15Wlh4eWdqS1RvOUlRYlkzRzh4THFCUXhTQ3RDLXU3SEs5dFlOVG9fTjY4QTUteU11ckt0azg?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-07",
+   "tags": [],
+   "state": "NY",
+   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "e8262521e642",
@@ -8304,110 +8433,6 @@
    "state": null,
    "query": "carve-out manufacturing \"private equity\" when:14d",
    "first_seen": "2026-11-13"
-  },
-  {
-   "id": "bd0dc3500521",
-   "title": "Edwards Completes $319M New York Semiconductor Pump Plant",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2VTRURiYTZaOWxKdGFBTnp3M0VDeVh3LVlxUnlsd1dMcWxNUV9BNERxekd3QzJHbm9QS0l2MlBBVWxCTkNGYzhhMW1RNm9VdUtCMzR3RHE4b3NyNnhVRzFoZ2ozY3BrR1M4eGtPWjFtTjljMlNrRzZsZnVmeEhMaG1VRFI2YmF2d1R1Q2p3NE5CVnFLYi1qTXRnV251TnJKWnVKNF95amw2VGdpcmMydg?oc=5",
-   "source": "Environmental Leader",
-   "date": "2026-11-02",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "0ef0283cc2f8",
-   "title": "Edwards Vacuum Completes $319M Semiconductor Manufacturing Facility in New York",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWVwZnJ4c0pLZVBnd1NOQ3BOSTBoYURYZ3ZFaEtPWW92MW9Ob1R6aE9Gc0dDTnBYdUh5dGt3VXVSdmVwRFV3eVdCQVAtRUpjVHlPNnpVMS1adDZIZ1pzWWdaM19lUEw0ZWpob1dKYl9RN1cxMVlsNXNHQXRpVDZTSHZTMnFEOXdzVzhnd2F0UTVTa0k1UkxpTndSZ1dwY2k3WWZqUlFSalVmVWJETmltRWJISUh3UTdYMnc?oc=5",
-   "source": "Construction Owners",
-   "date": "2026-11-02",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "35cea6a2888d",
-   "title": "Terrestrial Bio opens its new Boston HQ and manufacturing facility",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZFhkc2dNQ1B1dXVWeDJjNXRGcVpSWDJ1cUY5dTU1YTBEZnkySlZFam8wc2l5VUlJYVJ0cjdNWi1hWWxJLUtFTUVaWTNsaDVCY0c2Z2ZsYmJCeHR5VFBCQS1nYk1aTG9XUElXU2xRTThXcGpBNzEzV3RFR2xwQjMxbXJ6cWxqajVf?oc=5",
-   "source": "The Business Journals",
-   "date": "2026-11-02",
-   "tags": [
-    "plant opening"
-   ],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "b56fd25e6ae6",
-   "title": "Edwards Vacuum Opens $319M New York Factory to Produce Semiconductor Pumps",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWFFpa1JUMXJhdTRXSl9hTWM4Z0JlMnV1TU9zM2pzTUlCb2MybzI5VEI0Y21xZkxqQ3V5XzJIekhGVVdESDdSd09aX3R5UkhKZXFwOFhCUEloNnNXUHQ3b3Ayak82enRvTzVqbU5VYTlzSHh0c3BydS1zWTRwbGJXSldESXdhN2FoUDNCUGlqcXFDM2w3RG1iVktpVXNJVkxGaUVmZmlfTTh5M1lCMUV5bg?oc=5",
-   "source": "Construction Review",
-   "date": "2026-11-02",
-   "tags": [
-    "plant announcement",
-    "plant opening"
-   ],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "20ed8e57b360",
-   "title": "Hexagon Completes $1.45 Billion Acquisition Of Waygate Technologies From Baker Hughes",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlJacjhsODFIY1dTUXJ1UmZ1YUtlRnFEMDlMcjlRYkRZXzJfQzFIVHNXTXRoa2NjS0R5MC03VnJYNUVobk9obG1kdFRqS3lUNjhQWDhXNVpYd25PT3lzVEdSWDZJUXd3emMtUnZzQ2lyakZGNWQ4Qm1EQ2FwN25DTG5Yb3RBeUFkRTFoRVExX01hY1Y3dm9QQVV2cmIwVkZRNXhwbWVqdw?oc=5",
-   "source": "Pulse 2.0",
-   "date": "2026-11-02",
-   "tags": [
-    "plant announcement",
-    "carve-out"
-   ],
-   "state": null,
-   "query": "carve-out manufacturing \"private equity\" when:14d",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "f730ee58a9dd",
-   "title": "Omron Healthcare begins production at first India plant",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTQyelJrMmxlamJJMDRZc1BCbjJpWnFzV2Yya3lkanI5aW1qblFPSmZTME56cEtycUtmdWZpQkRlTHZVOGZxQ29GZTFKUzBqRGdKSkRhWTNIWEM1UWUyU2xXNEpaV2h0aWdXZk9tWk1aVTlEdWNQQkltQk9IRjl3QkZEUXJPdnFBZVlLMDQ4NWVhaXJWaVdERlp4RmllVnJET1lv?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-11-02",
-   "tags": [
-    "plant opening"
-   ],
-   "state": null,
-   "query": "plant \"begins production\" (Pennsylvania OR \"New York\" OR \"New Jersey\" OR Maryland) when:30d",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "4a8beea91f21",
-   "title": "Edwards Vacuum Completes $319M New York Facility",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWVwZnJ4c0pLZVBnd1NOQ3BOSTBoYURYZ3ZFaEtPWW92MW9Ob1R6aE9Gc0dDTnBYdUh5dGt3VXVSdmVwRFV3eVdCQVAtRUpjVHlPNnpVMS1adDZIZ1pzWWdaM19lUEw0ZWpob1dKYl9RN1cxMVlsNXNHQXRpVDZTSHZTMnFEOXdzVzhnd2F0UTVTa0k1UkxpTndSZ1dwY2k3WWZqUlFSalVmVWJETmltRWJISUh3UTdYMnc?oc=5",
-   "source": "Construction Owners",
-   "date": "2026-11-02",
-   "tags": [
-    "plant announcement"
-   ],
-   "state": "NY",
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-11-04"
-  },
-  {
-   "id": "bbe7b4651517",
-   "title": "Layoff Tracker: Vistagen cuts workforce for second time in 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
-   "source": "BioSpace",
-   "date": "2026-11-02",
-   "tags": [],
-   "state": null,
-   "query": "new manufacturing plant (\"New York\" OR \"New Jersey\" OR Connecticut OR Pennsylvania OR Massachusetts OR Maryland) when:14d",
-   "first_seen": "2026-11-04"
   }
  ]
 }

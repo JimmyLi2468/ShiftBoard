@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T19:12:59+00:00",
- "calls": 2807,
+ "generated": "2027-01-02T17:37:22+00:00",
+ "calls": 2664,
  "sources": [
   {
    "name": "Augury",
@@ -125,8 +125,8 @@
    "name": "Board index (Common Crawl)",
    "kind": "index",
    "status": "ok",
-   "jobs": 4101,
-   "note": "2,194 of 8,945 boards checked today, 1311 with matching jobs, 28 unreachable. harvest paused: 400 Client Error: Bad Request for url: https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=%2A.myworkdayjobs.com%2F&output=json&fl=url&page=9."
+   "jobs": 3979,
+   "note": "2,069 of 8,945 boards checked today, 1288 with matching jobs, 2 unreachable. harvest paused: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))."
   },
   {
    "name": "HN Who’s Hiring",
@@ -139,7 +139,7 @@
    "name": "News: new manufacturing plant (\"New York\" OR \"New Jers",
    "kind": "signals",
    "status": "ok",
-   "jobs": 45,
+   "jobs": 46,
    "note": ""
   },
   {
@@ -167,7 +167,7 @@
    "name": "News: plant \"begins production\" (Pennsylvania OR \"New ",
    "kind": "signals",
    "status": "ok",
-   "jobs": 7,
+   "jobs": 10,
    "note": ""
   }
  ]
